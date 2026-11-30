@@ -1500,6 +1500,18 @@
     "createdAt": "2026-07-07T00:35:39.815Z"
   },
   {
+    "id": "version-507M60000002021_20261130_508M60000002080",
+    "lawId": "law-507M60000002021",
+    "versionLabel": "令和八年内閣府令第八十号による改正",
+    "amendmentLawNumber": "令和八年内閣府令第八十号",
+    "amendmentLawTitle": "金融商品取引法第六章の二の規定による課徴金に関する内閣府令の一部を改正する内閣府令",
+    "promulgatedAt": "2026-09-16",
+    "enforcedAt": "2026-11-30",
+    "current": true,
+    "sourceUrl": "https://laws.e-gov.go.jp/law/507M60000002021",
+    "createdAt": "2026-11-30T02:26:11.414Z"
+  },
+  {
     "id": "version-507M60000002022_20250401_000000000000000",
     "lawId": "law-507M60000002022",
     "versionLabel": "制定時",
@@ -1510,6 +1522,18 @@
     "current": true,
     "sourceUrl": "https://laws.e-gov.go.jp/law/507M60000002022",
     "createdAt": "2026-07-07T00:35:39.815Z"
+  },
+  {
+    "id": "version-507M60000002022_20261130_508M60000002081",
+    "lawId": "law-507M60000002022",
+    "versionLabel": "令和八年内閣府令第八十一号による改正",
+    "amendmentLawNumber": "令和八年内閣府令第八十一号",
+    "amendmentLawTitle": "公認会計士法の規定による課徴金に関する内閣府令の一部を改正する内閣府令",
+    "promulgatedAt": "2026-09-16",
+    "enforcedAt": "2026-11-30",
+    "current": true,
+    "sourceUrl": "https://laws.e-gov.go.jp/law/507M60000002022",
+    "createdAt": "2026-11-30T02:26:11.414Z"
   },
   {
     "id": "version-507M60000002058_20250701_000000000000000",
