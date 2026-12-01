@@ -362,6 +362,17 @@
     "updatedAt": "2026-11-27T03:31:15.944Z"
   },
   {
+    "id": "pc-095260970",
+    "title": "都市再生緊急整備地域に関する意見募集について",
+    "ministry": "内閣府",
+    "status": "open",
+    "startAt": "2026-12-01",
+    "endAt": "2026-12-14",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=095260970&Mode=0",
+    "createdAt": "2026-12-01T09:45:42.350Z",
+    "updatedAt": "2026-12-01T09:45:42.350Z"
+  },
+  {
     "id": "pc-110200065",
     "title": "「企業結合審査に関する独占禁止法の運用指針」の改定案に対する意見募集について",
     "ministry": "公正取引委員会",
@@ -3331,6 +3342,17 @@
     "updatedAt": "2026-11-10T03:12:10.570Z"
   },
   {
+    "id": "pc-300080360",
+    "title": "「民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律の施行に伴う関係政令の整備に関する政令案」に関する意見募集",
+    "ministry": "法務省",
+    "status": "open",
+    "startAt": "2026-12-01",
+    "endAt": "2027-01-04",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=300080360&Mode=0",
+    "createdAt": "2026-12-01T09:45:42.350Z",
+    "updatedAt": "2026-12-01T09:45:42.350Z"
+  },
+  {
     "id": "pc-300090077",
     "title": "「情報通信技術の進展等に対応するための刑事訴訟法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令案」について（意見募集）",
     "ministry": "法務省",
@@ -4859,6 +4881,17 @@
     "updatedAt": "2026-11-27T03:31:15.944Z"
   },
   {
+    "id": "pc-495260279",
+    "title": "国民年金システムに関して厚生労働大臣が定める機能要件の標準の細目並びに実装区分及び適合基準日並びに帳票要件の標準の細目並びに実装区分及び適合基準日その他書面の出力に際し必要な事項の一部を改正する件（案）等に関する御意見の募集について",
+    "ministry": "厚生労働省",
+    "status": "open",
+    "startAt": "2026-11-30",
+    "endAt": "2026-12-14",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260279&Mode=0",
+    "createdAt": "2026-12-01T09:45:42.350Z",
+    "updatedAt": "2026-12-01T09:45:42.350Z"
+  },
+  {
     "id": "pc-550004376",
     "title": "農業信用保証保険法施行規則の一部を改正する命令案についての意見・情報の募集について",
     "ministry": "農林水産省",
@@ -5568,6 +5601,17 @@
     "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004448&Mode=0",
     "createdAt": "2026-11-19T02:18:25.489Z",
     "updatedAt": "2026-11-19T02:18:25.489Z"
+  },
+  {
+    "id": "pc-550004449",
+    "title": "植物防疫法施行規則の一部を改正する省令案（台湾産マンゴウの生果実及びベトナム産ザーサイン種ポメロの生果実の輸入解禁関係）等についての意見・情報の募集について",
+    "ministry": "農林水産省",
+    "status": "open",
+    "startAt": "2026-12-01",
+    "endAt": "2026-12-30",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004449&Mode=0",
+    "createdAt": "2026-12-01T09:45:42.350Z",
+    "updatedAt": "2026-12-01T09:45:42.350Z"
   },
   {
     "id": "pc-595126108",
