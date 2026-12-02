@@ -1026,6 +1026,15 @@
     "detectedAt": "2026-11-21T02:00:22.417Z"
   },
   {
+    "id": "change-bill-222-shugiin-978379fe3ca88d89-passedLowerHouseAt-2026-12-02T16:36:27.528Z",
+    "entityType": "bill",
+    "entityId": "bill-222-shugiin-978379fe3ca88d89",
+    "field": "passedLowerHouseAt",
+    "before": null,
+    "after": "2026-12-01",
+    "detectedAt": "2026-12-02T16:36:27.528Z"
+  },
+  {
     "id": "change-bill-222-shugiin-978379fe3ca88d89-status-2026-11-14T01:19:18.500Z",
     "entityType": "bill",
     "entityId": "bill-222-shugiin-978379fe3ca88d89",
@@ -1035,6 +1044,15 @@
     "detectedAt": "2026-11-14T01:19:18.500Z"
   },
   {
+    "id": "change-bill-222-shugiin-978379fe3ca88d89-status-2026-12-02T16:36:27.528Z",
+    "entityType": "bill",
+    "entityId": "bill-222-shugiin-978379fe3ca88d89",
+    "field": "status",
+    "before": "committee_review",
+    "after": "passed_lower_house",
+    "detectedAt": "2026-12-02T16:36:27.528Z"
+  },
+  {
     "id": "change-bill-222-shugiin-978379fe3ca88d89-submittedAt-2026-11-14T01:19:18.500Z",
     "entityType": "bill",
     "entityId": "bill-222-shugiin-978379fe3ca88d89",
@@ -1042,6 +1060,24 @@
     "before": null,
     "after": "2026-11-12",
     "detectedAt": "2026-11-14T01:19:18.500Z"
+  },
+  {
+    "id": "change-bill-222-shugiin-baddb61ccd1b933b-passedLowerHouseAt-2026-12-02T16:36:27.528Z",
+    "entityType": "bill",
+    "entityId": "bill-222-shugiin-baddb61ccd1b933b",
+    "field": "passedLowerHouseAt",
+    "before": null,
+    "after": "2026-12-01",
+    "detectedAt": "2026-12-02T16:36:27.528Z"
+  },
+  {
+    "id": "change-bill-222-shugiin-baddb61ccd1b933b-status-2026-12-02T16:36:27.528Z",
+    "entityType": "bill",
+    "entityId": "bill-222-shugiin-baddb61ccd1b933b",
+    "field": "status",
+    "before": "committee_review",
+    "after": "passed_lower_house",
+    "detectedAt": "2026-12-02T16:36:27.528Z"
   },
   {
     "id": "change-bill-222-shugiin-c2eb98d39746bd2c-passedLowerHouseAt-2026-11-27T03:31:15.951Z",

@@ -498,7 +498,7 @@
     "format": "pdf",
     "source": "内閣官房",
     "createdAt": "2026-10-23T23:44:48.311Z",
-    "updatedAt": "2026-12-01T09:43:26.651Z"
+    "updatedAt": "2026-12-02T16:34:19.078Z"
   },
   {
     "id": "doc-cas-ad09f9c9329e1fe3",
@@ -1034,6 +1034,17 @@
     "updatedAt": "2026-08-18T21:21:47.338Z"
   },
   {
+    "id": "doc-kanpo-17970d2f0df4ac1f",
+    "title": "ビスフェノールＡに対して課する不当廉売関税に関する政令（三六六）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261202/20261202g00261/20261202g002610011f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-02",
+    "createdAt": "2026-12-02T16:34:08.781Z",
+    "updatedAt": "2026-12-02T16:34:08.782Z"
+  },
+  {
     "id": "doc-kanpo-17ac82dde49319b3",
     "title": "恩給給与細則等の一部を改正する省令（総務一〇九）",
     "type": "kanpo",
@@ -1269,7 +1280,7 @@
     "source": "官報",
     "publishedAt": "2026-11-26",
     "createdAt": "2026-11-26T03:22:08.322Z",
-    "updatedAt": "2026-12-01T09:43:16.367Z"
+    "updatedAt": "2026-12-02T16:34:10.483Z"
   },
   {
     "id": "doc-kanpo-2b7a70f9ca1dadaf",
@@ -2379,7 +2390,7 @@
     "source": "官報",
     "publishedAt": "2026-11-27",
     "createdAt": "2026-11-27T03:28:43.291Z",
-    "updatedAt": "2026-12-01T09:43:15.925Z"
+    "updatedAt": "2026-12-02T16:34:10.058Z"
   },
   {
     "id": "doc-kanpo-77e3e4b35cfeed30",
@@ -2579,6 +2590,16 @@
     "createdAt": "2026-10-30T00:36:41.882Z"
   },
   {
+    "id": "doc-kanpo-8cfffa93bef05ac8",
+    "title": "実用発電用原子炉の設置、運転等に関する規則及び研究開発段階発電用原子炉の設置、運転等に関する規則の一部を改正する規則（原子力規制委九）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261202/20261202h01840/20261202h018400001f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-02",
+    "createdAt": "2026-12-02T16:34:08.781Z"
+  },
+  {
     "id": "doc-kanpo-8e0c4b9471c91f00",
     "title": "種苗法の一部を改正する法律（七二）",
     "type": "kanpo",
@@ -2694,6 +2715,16 @@
     "updatedAt": "2026-07-09T22:26:19.503Z"
   },
   {
+    "id": "doc-kanpo-9815f3c526021e68",
+    "title": "商法及び国際海上物品運送法の一部を改正する法律（九〇）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261202/20261202g00261/20261202g002610003f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-02",
+    "createdAt": "2026-12-02T16:34:08.781Z"
+  },
+  {
     "id": "doc-kanpo-9946df24fb9cfb00",
     "title": "経済産業省組織規則の一部を改正する省令（経済産業六六）",
     "type": "kanpo",
@@ -2804,7 +2835,7 @@
     "source": "官報",
     "publishedAt": "2026-11-30",
     "createdAt": "2026-11-30T02:26:15.582Z",
-    "updatedAt": "2026-12-01T09:43:15.483Z"
+    "updatedAt": "2026-12-02T16:34:09.632Z"
   },
   {
     "id": "doc-kanpo-9deddd8458827256",
@@ -3082,6 +3113,17 @@
     "createdAt": "2026-10-14T23:41:06.068Z"
   },
   {
+    "id": "doc-kanpo-af1c79df018fe7e4",
+    "title": "社会福祉法施行令等の一部を改正する政令（三六九）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261202/20261202g00261/20261202g002610013f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-02",
+    "createdAt": "2026-12-02T16:34:08.782Z",
+    "updatedAt": "2026-12-02T16:34:08.782Z"
+  },
+  {
     "id": "doc-kanpo-b066d348c027ab42",
     "title": "人事院規則八―一二（職員の任免）の一部を改正する人事院規則（人事院八－一二－二五）",
     "type": "kanpo",
@@ -3171,6 +3213,16 @@
     "source": "官報",
     "publishedAt": "2026-07-31",
     "createdAt": "2026-07-31T22:03:58.764Z"
+  },
+  {
+    "id": "doc-kanpo-b35fd7405d4577bd",
+    "title": "水酸化カリウムに対して課する不当廉売関税に関する政令の一部を改正する政令（三六七）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261202/20261202g00261/20261202g002610012f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-02",
+    "createdAt": "2026-12-02T16:34:08.782Z"
   },
   {
     "id": "doc-kanpo-b5347c0351cdf802",
@@ -4186,7 +4238,7 @@
     "source": "官報",
     "publishedAt": "2026-11-25",
     "createdAt": "2026-11-25T03:56:44.650Z",
-    "updatedAt": "2026-12-01T09:43:16.809Z"
+    "updatedAt": "2026-12-02T16:34:10.908Z"
   },
   {
     "id": "doc-kanpo-ecb137963cb8f5a5",
@@ -4207,7 +4259,7 @@
     "source": "官報",
     "publishedAt": "2026-11-27",
     "createdAt": "2026-11-27T03:28:43.291Z",
-    "updatedAt": "2026-12-01T09:43:15.925Z"
+    "updatedAt": "2026-12-02T16:34:10.058Z"
   },
   {
     "id": "doc-kanpo-ee2afabd8042600a",
@@ -6144,6 +6196,17 @@
     "createdAt": "2026-07-07T00:38:34.794Z"
   },
   {
+    "id": "doc-kokkai-81fd58654b467dd8",
+    "billId": "bill-222-sangiin-dc1da4a58422661c",
+    "title": "第222回国会 衆議院 本会議 第6号 (2026-10-30)",
+    "type": "minutes",
+    "url": "https://kokkai.ndl.go.jp/txt/122205254X00620261030",
+    "format": "html",
+    "source": "国会会議録検索システム",
+    "publishedAt": "2026-10-30",
+    "createdAt": "2026-12-02T16:36:17.572Z"
+  },
+  {
     "id": "doc-kokkai-825fd4a2407d455f",
     "billId": "bill-221-shugiin-dd01c57f8d20200e",
     "title": "第221回国会 衆議院 法務委員会 第23号 (2026-07-24)",
@@ -7220,6 +7283,17 @@
     "source": "国会会議録検索システム",
     "publishedAt": "2026-07-24",
     "createdAt": "2026-10-06T01:42:10.567Z"
+  },
+  {
+    "id": "doc-kokkai-fa403a74ed9375ce",
+    "billId": "bill-222-sangiin-8804df8bf3434c4b",
+    "title": "第222回国会 衆議院 本会議 第6号 (2026-10-30)",
+    "type": "minutes",
+    "url": "https://kokkai.ndl.go.jp/txt/122205254X00620261030",
+    "format": "html",
+    "source": "国会会議録検索システム",
+    "publishedAt": "2026-10-30",
+    "createdAt": "2026-12-02T16:36:14.304Z"
   },
   {
     "id": "doc-kokkai-fce7989d26e4996d",

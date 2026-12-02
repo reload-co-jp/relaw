@@ -4560,6 +4560,18 @@
     "createdAt": "2026-07-07T00:35:39.817Z"
   },
   {
+    "id": "version-508RJNJ09154000_20261118_000000000000000",
+    "lawId": "law-508RJNJ09154000",
+    "versionLabel": "制定時",
+    "amendmentLawNumber": null,
+    "amendmentLawTitle": null,
+    "promulgatedAt": "2026-11-18",
+    "enforcedAt": "2026-11-18",
+    "current": true,
+    "sourceUrl": "https://laws.e-gov.go.jp/law/508RJNJ09154000",
+    "createdAt": "2026-12-02T16:34:03.889Z"
+  },
+  {
     "id": "version-508RJNJ10017000_20261001_000000000000000",
     "lawId": "law-508RJNJ10017000",
     "versionLabel": "制定時",
