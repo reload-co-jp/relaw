@@ -50,7 +50,7 @@
     "status": "expired",
     "submittedAt": "2025-11-19",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/220/meisai/m220090219002.htm",
-    "updatedAt": "2026-12-02T16:34:43.303Z"
+    "updatedAt": "2026-12-03T20:51:58.105Z"
   },
   {
     "id": "bill-219-sangiin-6be4b454ee392ea0",
@@ -1668,7 +1668,7 @@
     "status": "committee_review",
     "submittedAt": "2026-11-20",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222007.htm",
-    "updatedAt": "2026-12-02T16:35:47.214Z"
+    "updatedAt": "2026-12-03T20:53:20.093Z"
   },
   {
     "id": "bill-221-sangiin-aa450085671c87c1",
@@ -1698,7 +1698,7 @@
     "status": "committee_review",
     "submittedAt": "2026-07-16",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221036.htm",
-    "updatedAt": "2026-12-02T16:35:44.584Z"
+    "updatedAt": "2026-12-03T20:53:16.710Z"
   },
   {
     "id": "bill-221-sangiin-cfd8684a9e216fa5",
@@ -1743,7 +1743,7 @@
     "status": "committee_review",
     "submittedAt": "2026-07-16",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221037.htm",
-    "updatedAt": "2026-12-02T16:35:44.913Z"
+    "updatedAt": "2026-12-03T20:53:17.131Z"
   },
   {
     "id": "bill-221-sangiin-fdf3bf98cb6d5d37",
@@ -1758,7 +1758,7 @@
     "status": "committee_review",
     "submittedAt": "2026-07-16",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221034.htm",
-    "updatedAt": "2026-12-02T16:35:43.927Z"
+    "updatedAt": "2026-12-03T20:53:15.864Z"
   },
   {
     "id": "bill-221-shugiin-01a48ba35812b8a9",
@@ -1860,7 +1860,7 @@
     "proposerType": "representative",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221006.htm",
-    "updatedAt": "2026-12-02T16:35:38.985Z",
+    "updatedAt": "2026-12-03T20:53:09.524Z",
     "proposerName": "森ようすけ君 外2名",
     "submittedAt": "2026-03-27"
   },
@@ -1970,7 +1970,7 @@
     "proposerType": "councillor",
     "status": "expired",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221100221014.htm",
-    "updatedAt": "2026-12-02T16:35:26.305Z",
+    "updatedAt": "2026-12-03T20:52:53.118Z",
     "proposerName": "小西洋之君 外3名",
     "submittedAt": "2026-07-07"
   },
@@ -2004,7 +2004,7 @@
     "proposerType": "councillor",
     "status": "expired",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221100221012.htm",
-    "updatedAt": "2026-12-02T16:35:25.647Z",
+    "updatedAt": "2026-12-03T20:52:52.276Z",
     "proposerName": "石川博崇君 外3名",
     "submittedAt": "2026-06-30"
   },
@@ -2019,7 +2019,7 @@
     "proposerType": "councillor",
     "status": "rejected",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221100221018.htm",
-    "updatedAt": "2026-12-02T16:35:27.623Z",
+    "updatedAt": "2026-12-03T20:52:54.816Z",
     "proposerName": "奥村祥大君 外3名",
     "submittedAt": "2026-07-15",
     "summary": "本法律案の内容は次のとおりである。 一、特別区の設置についての住民投票の期日の告示の日から当該期日までの期間と関係市町村及び関係道府県の議会の議員の一般選挙及び長の選挙（以下「特定選挙」という。）の期日の告示の日から当該期日までの期間とは、重複してはならないものとし、そのために必要な事項は、政令で定める。 二、一の政令は、特定選挙が公職選挙法の規定により選挙を行うべき期間内に必ず行われ、かつ、特別区の設置についての住民投票ができる限り住民投票を行うべき期間内に行われるよう定める。 三、この法律は、公布日から起算して三箇月以内で政令で定める日から施行する。"
@@ -2216,7 +2216,7 @@
     "proposerType": "representative",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221031.htm",
-    "updatedAt": "2026-12-02T16:35:42.937Z",
+    "updatedAt": "2026-12-03T20:53:14.597Z",
     "proposerName": "鈴木義弘君 外3名",
     "submittedAt": "2026-07-15"
   },
@@ -2250,7 +2250,7 @@
     "proposerType": "representative",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221016.htm",
-    "updatedAt": "2026-12-02T16:35:40.305Z",
+    "updatedAt": "2026-12-03T20:53:11.210Z",
     "proposerName": "田中健君 外2名",
     "submittedAt": "2026-06-16"
   },
@@ -2489,7 +2489,7 @@
     "proposerType": "representative",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221030.htm",
-    "updatedAt": "2026-12-02T16:35:42.608Z",
+    "updatedAt": "2026-12-03T20:53:14.171Z",
     "proposerName": "鈴木義弘君 外3名",
     "submittedAt": "2026-07-15"
   },
@@ -2652,7 +2652,7 @@
     "proposerType": "representative",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221028.htm",
-    "updatedAt": "2026-12-02T16:35:42.279Z",
+    "updatedAt": "2026-12-03T20:53:13.750Z",
     "proposerName": "加藤勝信君 外10名",
     "submittedAt": "2026-06-24"
   },
@@ -2686,7 +2686,7 @@
     "proposerType": "representative",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221017.htm",
-    "updatedAt": "2026-12-02T16:35:40.635Z",
+    "updatedAt": "2026-12-03T20:53:11.631Z",
     "proposerName": "田中健君 外2名",
     "submittedAt": "2026-06-16"
   },
@@ -2701,7 +2701,7 @@
     "proposerType": "representative",
     "status": "promulgated",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221009.htm",
-    "updatedAt": "2026-12-02T16:35:12.099Z",
+    "updatedAt": "2026-12-03T20:52:34.940Z",
     "proposerName": "西村智奈美君 外3名",
     "submittedAt": "2026-05-15",
     "summary": "本法律案は、近年における刑事事件の再審の手続をめぐる諸事情に鑑み、同手続が非常救済手続としてより適切に機能するようにするため、再審の手続等に関する規定の整備を行おうとするものであり、その主な内容は次のとおりである。 一、審判開始の決定をした裁判所は、一定の要件の下で、検察官に対し、再審の請求の理由に関連すると認められる証拠の提出を命じなければならないこととするとともに、再審の請求の手続において謄写された検察官提出証拠の複製等の適正管理及び目的外使用の禁止に関する規定を整備する。 二、再審開始の決定等に対しては、当該決定等が取り消されるべきものと認めるに足りる十分な根拠がある場合に限り、即時抗告等をすることができることとするとともに、政府は、再審開始の決定等があったときは、遅滞なく、その旨並びに検察官が当該決定等に対する即時抗告等をしたかどうか及び当該即時抗告等をした場合におけるその理由を公表する。 三、通常審における判決等に関与した裁判官を一定の範囲で再審の請求の手続及び再審公判から除斥するとともに、再審の請求についての決定に関与した裁判官を一定の範囲で再審公判から除斥する。 四、再審の請求を受けた裁判所は、遅滞なく、その請求について調査しなければならないこととし、当該裁判所は、調査の結果に基づいて、再審の請求を棄却する決定若しくは再審開始の決定又は審判開始の決定をしなければならないこととするとともに、再審請求者等は、審判開始の決定をした裁判所に対し、事実の取調べを請求することができることとし、当該裁判所は、審理終結日及び決定日を定めた上、それらの日を再審請求者等に通知しなければならない。 五、再審開始の決定が確定した事件について、無罪の判決が確定したときは、一定の範囲で、その再審の請求の手続に要した費用の補償をする。 六、この法律は、一部の規定を除き、公布の日から起算して一年を超えない範囲内において政令で定める日から施行する。 なお、本法律案は、衆議院において、この法律の施行後に行われる検討の対象に例示として「再審の請求の手続における証拠の目的外使用の禁止に関する制度及び検察官が保管する証拠の一覧表に関する制度」を追加し、任意での証拠の提出又は開示に係る運用上の措置の適切な実施を附則に追加する修正が行われた。",
@@ -2738,7 +2738,7 @@
     "proposerType": "representative",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221035.htm",
-    "updatedAt": "2026-12-02T16:35:44.255Z",
+    "updatedAt": "2026-12-03T20:53:16.284Z",
     "proposerName": "古川元久君 外3名",
     "submittedAt": "2026-07-16"
   },
@@ -2897,7 +2897,7 @@
     "proposerType": "representative",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221002.htm",
-    "updatedAt": "2026-12-02T16:35:38.657Z",
+    "updatedAt": "2026-12-03T20:53:09.104Z",
     "proposerName": "伊佐進一君 外2名",
     "submittedAt": "2026-03-10"
   },
@@ -3078,7 +3078,7 @@
     "proposerType": "representative",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221019.htm",
-    "updatedAt": "2026-12-02T16:35:40.964Z",
+    "updatedAt": "2026-12-03T20:53:12.057Z",
     "proposerName": "橋本幹彦君 外3名",
     "submittedAt": "2026-06-23"
   },
@@ -3129,7 +3129,7 @@
     "proposerType": "representative",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221012.htm",
-    "updatedAt": "2026-12-02T16:35:39.645Z",
+    "updatedAt": "2026-12-03T20:53:10.365Z",
     "proposerName": "長谷川淳二君 外9名",
     "submittedAt": "2026-06-10"
   },
@@ -3216,7 +3216,7 @@
     "proposerType": "representative",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221032.htm",
-    "updatedAt": "2026-12-02T16:35:43.266Z",
+    "updatedAt": "2026-12-03T20:53:15.020Z",
     "proposerName": "鈴木義弘君 外3名",
     "submittedAt": "2026-07-15"
   },
@@ -3323,7 +3323,7 @@
     "proposerType": "representative",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221033.htm",
-    "updatedAt": "2026-12-02T16:35:43.598Z",
+    "updatedAt": "2026-12-03T20:53:15.441Z",
     "proposerName": "鈴木義弘君 外3名",
     "submittedAt": "2026-07-15"
   },
@@ -3338,7 +3338,7 @@
     "proposerType": "representative",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221007.htm",
-    "updatedAt": "2026-12-02T16:35:39.316Z",
+    "updatedAt": "2026-12-03T20:53:09.944Z",
     "proposerName": "濵地雅一君 外3名",
     "submittedAt": "2026-04-20"
   },
@@ -3422,7 +3422,7 @@
     "proposerType": "representative",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221020.htm",
-    "updatedAt": "2026-12-02T16:35:41.294Z",
+    "updatedAt": "2026-12-03T20:53:12.479Z",
     "proposerName": "西岡義高君 外3名",
     "submittedAt": "2026-06-23"
   },
@@ -3437,7 +3437,7 @@
     "proposerType": "representative",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221021.htm",
-    "updatedAt": "2026-12-02T16:35:41.623Z",
+    "updatedAt": "2026-12-03T20:53:12.900Z",
     "proposerName": "河井昭成君 外3名",
     "submittedAt": "2026-06-23"
   },
@@ -3452,7 +3452,7 @@
     "proposerType": "representative",
     "status": "rejected",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221003.htm",
-    "updatedAt": "2026-12-02T16:35:10.116Z",
+    "updatedAt": "2026-12-03T20:52:32.398Z",
     "proposerName": "橋本幹彦君 外2名",
     "submittedAt": "2026-03-10"
   },
@@ -3734,7 +3734,7 @@
     "status": "committee_review",
     "submittedAt": "2026-11-18",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222005.htm",
-    "updatedAt": "2026-12-02T16:35:46.557Z"
+    "updatedAt": "2026-12-03T20:53:19.243Z"
   },
   {
     "id": "bill-222-sangiin-4ace47251fe8ed9e",
@@ -3768,7 +3768,7 @@
     "status": "committee_review",
     "submittedAt": "2026-10-06",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222001.htm",
-    "updatedAt": "2026-12-02T16:35:45.241Z"
+    "updatedAt": "2026-12-03T20:53:17.553Z"
   },
   {
     "id": "bill-222-sangiin-5f3e8f18fb6b11b5",
@@ -3817,7 +3817,7 @@
     "status": "committee_review",
     "submittedAt": "2026-11-20",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222006.htm",
-    "updatedAt": "2026-12-02T16:35:46.887Z"
+    "updatedAt": "2026-12-03T20:53:19.666Z"
   },
   {
     "id": "bill-222-sangiin-7ce93c6bd8bc5825",
@@ -3845,13 +3845,16 @@
     "dietSession": 222,
     "submittedSession": 222,
     "submittedNumber": 15,
-    "status": "passed_lower_house",
+    "status": "passed_diet",
     "submittedAt": "2026-10-16",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222080222015.htm",
-    "updatedAt": "2026-11-11T01:01:31.225Z",
+    "updatedAt": "2026-12-03T20:53:02.752Z",
     "billNumber": "第222回国会 閣法第15号",
     "proposerType": "cabinet",
-    "passedLowerHouseAt": "2026-11-10"
+    "passedLowerHouseAt": "2026-11-10",
+    "summary": "本法律案の主な内容は次のとおりである。 一、被害切迫者に対する被害を防止するための措置に関する規定の整備 警察官は、重大犯罪が行われ、又は実行に着手されたことを認めた場合において、同種の重大犯罪により被害が発生することとなると判断すべき具体的な事実が認められ、その被害切迫者が特定されているなどの場合には、当該被害切迫者に対して、直ちに当該被害切迫者において当該被害が拡大し、又は発生することを防止するために必要な措置をとらなければならないこととする。 二、被害防止電子計算機調査に関する規定の整備 １ 警察庁長官が警察官のうちから指名する被害防止電子計算機調査官は、重大犯罪が行われ、又は実行に着手されたことを認めた場合において、当該重大犯罪が数人の共謀により行われ、又は実行に着手されたと認められるなどのときは、犯人間の相互連絡又は被害切迫者への連絡に用いたと認められる合理的な理由のある電子計算機に電気通信回線を介して接続して、当該電子計算機に記録された電磁的記録のうち、一の措置をとるために必要な情報に係るものを複写し、これを取得することができることとする。なお、あらかじめ、地方裁判所又は簡易裁判所の裁判官の許可を得なければならないこととする。 ２ １の措置等に際し、裁判官の許可に係る電磁的記録に該当しないもの又はこれに係る情報を取り扱った場合において、当該電磁的記録又は情報を一の措置の実施に当たる警察官その他の者に提供してはならないこととするとともに、当該措置等が終了したときは、国家公安委員会規則で定めるところにより、直ちに、当該電磁的記録の全てを消去しなければならないこととする。 ３ １の措置を実施したときは、一定の場合を除き、遅滞なく、当該措置の対象となった電子計算機を特定するために必要な事項等を当該電子計算機の使用者に通知するものとする。 ４ 被害防止電子計算機調査官がとった処置については、順序を経て所属の公安委員会に報告しなければならないこととするとともに、当該報告を受けた公安委員会は、当該報告に係る処置が適切に行われたかどうかを確認するなどするものとする。 三、施行期日 この法律は、公布の日から起算して六月を超えない範囲内において政令で定める日から施行する。",
+    "passedUpperHouseAt": "2026-12-02",
+    "enactedAt": "2026-12-02"
   },
   {
     "id": "bill-222-sangiin-8daed5a4768566d0",
@@ -3866,7 +3869,7 @@
     "status": "committee_review",
     "submittedAt": "2026-11-24",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222008.htm",
-    "updatedAt": "2026-12-02T16:35:47.556Z"
+    "updatedAt": "2026-12-03T20:53:20.513Z"
   },
   {
     "id": "bill-222-sangiin-90629d88a370196e",
@@ -3894,16 +3897,17 @@
     "dietSession": 222,
     "submittedSession": 222,
     "submittedNumber": 21,
-    "status": "passed_diet",
+    "status": "promulgated",
     "submittedAt": "2026-10-23",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222080222021.htm",
-    "updatedAt": "2026-11-26T03:23:46.568Z",
+    "updatedAt": "2026-12-03T20:53:05.292Z",
     "billNumber": "第222回国会 閣法第21号",
     "proposerType": "cabinet",
     "passedLowerHouseAt": "2026-11-10",
     "summary": "本法律案は、近年の情報通信技術の進展に伴う電子商取引の拡大に対応するため、倉荷証券、船荷証券及び複合運送証券に代わる電磁的記録である電子倉荷証券記録、電子船荷証券記録及び電子複合運送証券記録に関する制度の創設等の措置を講じようとするものであり、その主な内容は次のとおりである。 一、商法の一部改正 １ 電子船荷証券記録に関する制度の創設 ア 「電子船荷証券記録」、「電子船荷証券記録の支配」及び「電子船荷証券記録の提供」の定義を定めるとともに、電子船荷証券記録の作成及び管理のために用いられる情報処理システムの要件を定める。 イ 運送人又は船長は、船荷証券の交付に代えて、荷送人又は傭船者の承諾を得て、電子船荷証券記録の提供をすることができる。 ウ 電子船荷証券記録上の権利の譲渡又は質入れに関する効力要件等を定める。 エ 電子船荷証券記録上の権利を有する者は、電子船荷証券記録の支配に係る権限を有する者に対し、電子船荷証券記録の提供を請求することができる。 オ 運送人又は船長は、船荷証券の所持人又は電子船荷証券記録の支配に係る権限を有する者の承諾を得て、それぞれ船荷証券から電子船荷証券記録への転換又は電子船荷証券記録から船荷証券への転換をすることができる。 ２ 電子倉荷証券記録及び電子複合運送証券記録に関する制度の創設 電子倉荷証券記録及び電子複合運送証券記録について、電子船荷証券記録と同様の規定を設ける。 二、国際海上物品運送法の一部改正 運送品の一部滅失等があった場合における荷受人等の運送人に対する通知について、電磁的方法によることができる旨の規定を設ける。 三、施行期日 この法律は、原則として、公布の日から起算して一年を超えない範囲内において政令で定める日から施行する。",
     "passedUpperHouseAt": "2026-11-25",
-    "enactedAt": "2026-11-25"
+    "enactedAt": "2026-11-25",
+    "promulgatedAt": "2026-12-02"
   },
   {
     "id": "bill-222-sangiin-a6c86252e3a988b8",
@@ -3918,7 +3922,7 @@
     "status": "committee_review",
     "submittedAt": "2026-11-13",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222004.htm",
-    "updatedAt": "2026-12-02T16:35:46.229Z"
+    "updatedAt": "2026-12-03T20:53:18.820Z"
   },
   {
     "id": "bill-222-sangiin-b5349b1f70e00feb",
@@ -3971,7 +3975,7 @@
     "status": "committee_review",
     "submittedAt": "2026-10-30",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222002.htm",
-    "updatedAt": "2026-12-02T16:35:45.570Z"
+    "updatedAt": "2026-12-03T20:53:17.976Z"
   },
   {
     "id": "bill-222-sangiin-dc1da4a58422661c",
@@ -4018,7 +4022,7 @@
     "proposerType": "councillor",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222009.htm",
-    "updatedAt": "2026-12-02T16:35:47.887Z",
+    "updatedAt": "2026-12-03T20:53:20.934Z",
     "proposerName": "石川博崇君 外2名",
     "submittedAt": "2026-11-25"
   },
@@ -4046,11 +4050,14 @@
     "submittedNumber": 12,
     "billNumber": "第222回国会 閣法第12号",
     "proposerType": "cabinet",
-    "status": "passed_lower_house",
+    "status": "passed_diet",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222080222012.htm",
-    "updatedAt": "2026-11-11T01:01:30.060Z",
+    "updatedAt": "2026-12-03T20:53:01.477Z",
     "submittedAt": "2026-10-13",
-    "passedLowerHouseAt": "2026-11-10"
+    "passedLowerHouseAt": "2026-11-10",
+    "summary": "本法律案の主な内容は次のとおりである。 一 定義 我が国に輸入される原油、石油製品及び液化天然ガスであってその安定的な輸送を確保することが特に必要なものとして政令で定める国を原産地又は船積地とするものを「特定国産原油等」とする。 二 交付金制度の創設 １ 特定国産原油等を対象物品とする外国政府等により講じられる貨物保険契約及び船舶保険契約についての再保険の引受けを禁止する措置により、当該貨物保険契約及び船舶保険契約の締結又は継続が困難となることに対応して、当該貨物保険契約又は船舶保険契約の保険者に対し、当該保険者がこれらの契約に基づく債務の履行として支払う金銭の金額が当該保険者が再保険共同行為により共同して支払うことを約した金銭の金額を上回る場合において、政府が交付金を交付する制度を設ける。 ２ 政府は、一会計年度内において、当該交付金の金額の総額が会計年度ごとに国会の議決を経た金額を超えない範囲内で、これらの保険契約の履行を確保するための契約（特定海上財物保険履行確保契約）を締結するものとする。 三 施行期日等 １ この法律は、公布の日から起算して三月を超えない範囲内において政令で定める日から施行する。 ２ 令和八年度において政府が特定海上財物保険履行確保契約を締結する場合には、その特定海上財物保険履行確保契約交付金の金額の総額が八千九百十三億三千八百八十万九千六百八十五円を超えない範囲内において、これをするものとする。",
+    "passedUpperHouseAt": "2026-12-02",
+    "enactedAt": "2026-12-02"
   },
   {
     "id": "bill-222-shugiin-3f3b2d2174275f42",
@@ -4063,7 +4070,7 @@
     "proposerType": "representative",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221024.htm",
-    "updatedAt": "2026-12-02T16:35:41.950Z",
+    "updatedAt": "2026-12-03T20:53:13.324Z",
     "proposerName": "西岡義高君 外1名",
     "submittedAt": "2026-06-24"
   },
@@ -4078,7 +4085,7 @@
     "proposerType": "councillor",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222003.htm",
-    "updatedAt": "2026-12-02T16:35:45.900Z",
+    "updatedAt": "2026-12-03T20:53:18.398Z",
     "proposerName": "浜口誠君 外2名",
     "submittedAt": "2026-11-11"
   },
@@ -4171,11 +4178,14 @@
     "submittedNumber": 11,
     "billNumber": "第222回国会 閣法第11号",
     "proposerType": "cabinet",
-    "status": "passed_lower_house",
+    "status": "passed_diet",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222080222011.htm",
-    "updatedAt": "2026-11-11T01:01:29.670Z",
+    "updatedAt": "2026-12-03T20:53:01.051Z",
     "submittedAt": "2026-10-13",
-    "passedLowerHouseAt": "2026-11-10"
+    "passedLowerHouseAt": "2026-11-10",
+    "summary": "本法律案の主な内容は次のとおりである。 一 原油精製業者等及び国の責務 １ 原油精製業者等は、その事業の実施に関し、指定水路を通過する原油等の輸送が著しく困難となった場合に指定石油製品の安定的な供給の確保に生ずる影響を考慮し、適切な措置を講ずるように努めるとともに、指定石油製品の安定的な供給の確保のための施策に協力しなければならない。 ２ 国は、原油精製業者等が行う原油等の安定的な輸送の確保のための指定水路の利用の合理化の取組の促進に関する施策その他の指定石油製品の安定的な供給の確保を図る上で必要な施策を総合的に策定し、及び実施するように努めなければならない。 二 実施指針 経済産業大臣は、原油等の安定的な輸送の確保のための指定水路の利用の合理化の促進の実施に関する指針を定める。 三 指定水路利用合理化計画の認定等 １ 指定水路利用合理化計画の認定等に関する規定を整備するとともに、経済産業大臣は、認定事業者がその認定計画に従って行う指定水路利用の合理化の取組に要する費用に充てるための交付金を交付すること等の指定水路利用合理化促進業務を行う。 ２ 独立行政法人エネルギー・金属鉱物資源機構は、交付金の交付に要する費用等に充てるため、原油精製業者等から、毎年度、納付金を徴収し、原油精製業者等は、納付金を納付する義務を負う。 ３ 納付金の金額等、納付金の納付等、納付金に関する特例、納付金の延納、徴収金の督促及び滞納処分等の納付金その他徴収金に関する規定を整備する。 四 施行期日 この法律は、一部の規定を除き、公布の日から起算して六月を超えない範囲内において政令で定める日から施行する。",
+    "passedUpperHouseAt": "2026-12-02",
+    "enactedAt": "2026-12-02"
   },
   {
     "id": "bill-222-shugiin-cbe682b3b50d4d8e",
