@@ -3146,6 +3146,19 @@
     "updatedAt": "2026-11-26T03:22:02.044Z"
   },
   {
+    "id": "law-508CO0000000356",
+    "title": "防衛省の職員の給与等に関する法律第四条第一項の学生及び生徒に支給する第二種初任給調整手当の特例に関する政令",
+    "titleKana": "ぼうえいしょうのしょくいんのきゅうよとうにかんするほうりつだいよんじょうだいいっこうのがくせいおよびせいとにしきゅうするだいにしゅしょにんきゅうちょうせいてあてのとくれいにかんするせいれい",
+    "lawNumber": "令和八年政令第三百五十六号",
+    "lawType": "cabinet_order",
+    "status": "in_force",
+    "promulgatedAt": "2026-11-20",
+    "egovLawId": "508CO0000000356",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/508CO0000000356",
+    "createdAt": "2026-12-04T10:30:26.647Z",
+    "updatedAt": "2026-12-04T10:30:26.647Z"
+  },
+  {
     "id": "law-508M60000002016",
     "title": "一時保護委託者の登録等に関する基準",
     "titleKana": "いちじほごいたくしゃのとうろくとうにかんするきじゅん",
@@ -4249,6 +4262,19 @@
     "sourceUrl": "https://laws.e-gov.go.jp/law/508M60001FCA001",
     "createdAt": "2026-07-07T00:35:39.817Z",
     "updatedAt": "2026-07-07T00:35:39.817Z"
+  },
+  {
+    "id": "law-508M60002000027",
+    "title": "防衛省の職員の俸給の切替えに関する省令",
+    "titleKana": "ぼうえいしょうのしょくいんのほうきゅうのきりかえにかんするしょうれい",
+    "lawNumber": "令和八年防衛省令第二十七号",
+    "lawType": "ministerial_ordinance",
+    "status": "in_force",
+    "promulgatedAt": "2026-11-20",
+    "egovLawId": "508M60002000027",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/508M60002000027",
+    "createdAt": "2026-12-04T10:30:26.649Z",
+    "updatedAt": "2026-12-04T10:30:26.649Z"
   },
   {
     "id": "law-508M60002001001",

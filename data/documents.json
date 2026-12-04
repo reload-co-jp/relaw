@@ -498,7 +498,7 @@
     "format": "pdf",
     "source": "内閣官房",
     "createdAt": "2026-10-23T23:44:48.311Z",
-    "updatedAt": "2026-12-03T20:51:29.206Z"
+    "updatedAt": "2026-12-04T10:30:48.142Z"
   },
   {
     "id": "doc-cas-ad09f9c9329e1fe3",
@@ -1042,7 +1042,7 @@
     "source": "官報",
     "publishedAt": "2026-12-02",
     "createdAt": "2026-12-02T16:34:08.781Z",
-    "updatedAt": "2026-12-03T20:51:17.469Z"
+    "updatedAt": "2026-12-04T10:30:37.199Z"
   },
   {
     "id": "doc-kanpo-17ac82dde49319b3",
@@ -1280,7 +1280,7 @@
     "source": "官報",
     "publishedAt": "2026-11-26",
     "createdAt": "2026-11-26T03:22:08.322Z",
-    "updatedAt": "2026-12-03T20:51:19.326Z"
+    "updatedAt": "2026-12-04T10:30:39.112Z"
   },
   {
     "id": "doc-kanpo-2b7a70f9ca1dadaf",
@@ -2332,6 +2332,17 @@
     "createdAt": "2026-09-10T22:56:15.036Z"
   },
   {
+    "id": "doc-kanpo-6fc84e0beab10c8b",
+    "title": "執行官の手数料及び費用に関する規則の一部を改正する規則（最高裁一五）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261204/20261204g00263/20261204g002630002f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-04",
+    "createdAt": "2026-12-04T10:30:36.245Z",
+    "updatedAt": "2026-12-04T10:30:36.245Z"
+  },
+  {
     "id": "doc-kanpo-71cc4c2c0813b08b",
     "title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律第二条第十五項に規定する指定薬物及び同法第七十六条の四に規定する医療等の用途を定める省令の一部を改正する省令（厚生労働一三一）",
     "type": "kanpo",
@@ -2390,7 +2401,7 @@
     "source": "官報",
     "publishedAt": "2026-11-27",
     "createdAt": "2026-11-27T03:28:43.291Z",
-    "updatedAt": "2026-12-03T20:51:18.862Z"
+    "updatedAt": "2026-12-04T10:30:38.635Z"
   },
   {
     "id": "doc-kanpo-77e3e4b35cfeed30",
@@ -2835,7 +2846,7 @@
     "source": "官報",
     "publishedAt": "2026-11-30",
     "createdAt": "2026-11-30T02:26:15.582Z",
-    "updatedAt": "2026-12-03T20:51:18.397Z"
+    "updatedAt": "2026-12-04T10:30:38.157Z"
   },
   {
     "id": "doc-kanpo-9deddd8458827256",
@@ -3121,7 +3132,7 @@
     "source": "官報",
     "publishedAt": "2026-12-02",
     "createdAt": "2026-12-02T16:34:08.782Z",
-    "updatedAt": "2026-12-03T20:51:17.469Z"
+    "updatedAt": "2026-12-04T10:30:37.199Z"
   },
   {
     "id": "doc-kanpo-b066d348c027ab42",
@@ -3890,6 +3901,16 @@
     "createdAt": "2026-07-07T00:36:45.787Z"
   },
   {
+    "id": "doc-kanpo-dab7068687b62ec9",
+    "title": "土壌汚染対策法施行規則の一部を改正する省令（環境二九）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261204/20261204g00263/20261204g002630008f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-04",
+    "createdAt": "2026-12-04T10:30:36.245Z"
+  },
+  {
     "id": "doc-kanpo-dac6ec971583a319",
     "title": "旅客自動車運送事業運輸規則及び国土交通省の所管する法令に係る民間事業者等が行う書面の保存等における情報通信の技術の利用に関する法律施行規則の一部を改正する省令（同八三）",
     "type": "kanpo",
@@ -4259,7 +4280,7 @@
     "source": "官報",
     "publishedAt": "2026-11-27",
     "createdAt": "2026-11-27T03:28:43.291Z",
-    "updatedAt": "2026-12-03T20:51:18.863Z"
+    "updatedAt": "2026-12-04T10:30:38.635Z"
   },
   {
     "id": "doc-kanpo-ee2afabd8042600a",

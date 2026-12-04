@@ -618,6 +618,17 @@
     "updatedAt": "2026-11-20T02:03:02.595Z"
   },
   {
+    "id": "pc-141000249",
+    "title": "児童扶養手当システムに関して内閣総理大臣が定める機能要件の標準の細目並びに実装区分及び適合基準日並びに帳票要件の標準の実装区分及び適合基準日並びに様式及び細目の一部を改正する件（案）に関する御意見の募集について",
+    "ministry": "こども家庭庁",
+    "status": "open",
+    "startAt": "2026-12-03",
+    "endAt": "2026-12-16",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=141000249&Mode=0",
+    "createdAt": "2026-12-04T10:33:09.783Z",
+    "updatedAt": "2026-12-04T10:33:09.783Z"
+  },
+  {
     "id": "pc-145210712",
     "title": "電波法施行規則の一部を改正する省令案等に係る意見募集 ー公共ブロードバンド移動通信システムの周波数拡張に係る制度整備ー",
     "ministry": "総務省",
@@ -2309,6 +2320,17 @@
     "updatedAt": "2026-11-05T01:19:15.691Z"
   },
   {
+    "id": "pc-170000252",
+    "title": "元自衛官の再任用に関する訓令の一部を改正する訓令案に関する意見の募集について",
+    "ministry": "防衛省",
+    "status": "open",
+    "startAt": "2026-12-04",
+    "endAt": "2027-01-05",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=170000252&Mode=0",
+    "createdAt": "2026-12-04T10:33:09.783Z",
+    "updatedAt": "2026-12-04T10:33:09.783Z"
+  },
+  {
     "id": "pc-185001500",
     "title": "令和９年度医学部定員増に係る省令等の一部改正に関するパブリックコメント（意見公募手続）の実施について",
     "ministry": "文部科学省",
@@ -2926,6 +2948,17 @@
     "updatedAt": "2026-11-20T02:03:02.595Z"
   },
   {
+    "id": "pc-195260085",
+    "title": "国及び独立行政法人等における温室効果ガス等の排出の削減に配慮した契約の推進に関する基本方針の改定案に対する意見募集（パブリック・コメント）について",
+    "ministry": "環境省",
+    "status": "open",
+    "startAt": "2026-12-04",
+    "endAt": "2027-01-05",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=195260085&Mode=0",
+    "createdAt": "2026-12-04T10:33:09.782Z",
+    "updatedAt": "2026-12-04T10:33:09.782Z"
+  },
+  {
     "id": "pc-198026102",
     "title": "運転責任者に係る基準等に関する規程の改正案に対する意見公募について",
     "ministry": "原子力規制庁",
@@ -3297,6 +3330,17 @@
     "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=240000133&Mode=0",
     "createdAt": "2026-10-29T00:38:19.247Z",
     "updatedAt": "2026-10-29T00:38:19.247Z"
+  },
+  {
+    "id": "pc-240000135",
+    "title": "「個人情報の保護に関する法律に係る英国域内から英国十分性認定により移転を受けた個人データの取扱いに関する補完的ルール（案）」に関する意見募集について",
+    "ministry": "個人情報保護委員会",
+    "status": "open",
+    "startAt": "2026-12-03",
+    "endAt": "2027-01-03",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=240000135&Mode=0",
+    "createdAt": "2026-12-04T10:33:09.783Z",
+    "updatedAt": "2026-12-04T10:33:09.783Z"
   },
   {
     "id": "pc-290608071",
@@ -4913,6 +4957,27 @@
     "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260279&Mode=0",
     "createdAt": "2026-12-01T09:45:42.350Z",
     "updatedAt": "2026-12-01T09:45:42.350Z"
+  },
+  {
+    "id": "pc-495260281",
+    "title": "「特定個人情報保護評価書（全項目評価書）（案）」に関する御意見の募集について",
+    "ministry": "厚生労働省",
+    "status": "open",
+    "startAt": "2026-12-04",
+    "endAt": "2027-01-04",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260281&Mode=0",
+    "createdAt": "2026-12-04T10:33:09.783Z",
+    "updatedAt": "2026-12-04T10:33:09.783Z"
+  },
+  {
+    "id": "pc-495260283",
+    "title": "「確定拠出年金制度について」及び「確定給付企業年金制度について」の一部改正案及び「確定拠出年金の企業型年金に係る規約の承認基準等について」及び「確定給付企業年金の規約の承認及び認可の基準等について」の一部改正案に関する御意見募集（パブリックコメント）について",
+    "status": "open",
+    "startAt": "2026-12-03",
+    "endAt": "2027-01-01",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260283&Mode=0",
+    "createdAt": "2026-12-04T10:33:09.783Z",
+    "updatedAt": "2026-12-04T10:33:09.783Z"
   },
   {
     "id": "pc-550004376",
