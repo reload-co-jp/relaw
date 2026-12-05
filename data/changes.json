@@ -306,6 +306,24 @@
     "detectedAt": "2026-11-25T03:59:20.087Z"
   },
   {
+    "id": "change-bill-222-sangiin-1d61dfc890624cf6-billNumber-2026-12-05T02:48:00.279Z",
+    "entityType": "bill",
+    "entityId": "bill-222-sangiin-1d61dfc890624cf6",
+    "field": "billNumber",
+    "before": "第222回国会 参法第5号",
+    "after": "第222回国会 参法第10号",
+    "detectedAt": "2026-12-05T02:48:00.279Z"
+  },
+  {
+    "id": "change-bill-222-sangiin-1d61dfc890624cf6-submittedAt-2026-12-05T02:48:00.279Z",
+    "entityType": "bill",
+    "entityId": "bill-222-sangiin-1d61dfc890624cf6",
+    "field": "submittedAt",
+    "before": "2026-11-18",
+    "after": "2026-12-04",
+    "detectedAt": "2026-12-05T02:48:00.279Z"
+  },
+  {
     "id": "change-bill-222-sangiin-4ace47251fe8ed9e-enactedAt-2026-11-12T02:09:08.967Z",
     "entityType": "bill",
     "entityId": "bill-222-sangiin-4ace47251fe8ed9e",

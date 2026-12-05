@@ -50,7 +50,7 @@
     "status": "expired",
     "submittedAt": "2025-11-19",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/220/meisai/m220090219002.htm",
-    "updatedAt": "2026-12-04T10:31:16.469Z"
+    "updatedAt": "2026-12-05T02:46:05.118Z"
   },
   {
     "id": "bill-219-sangiin-6be4b454ee392ea0",
@@ -1668,7 +1668,7 @@
     "status": "committee_review",
     "submittedAt": "2026-11-20",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222007.htm",
-    "updatedAt": "2026-12-04T10:32:31.800Z"
+    "updatedAt": "2026-12-05T02:47:18.283Z"
   },
   {
     "id": "bill-221-sangiin-aa450085671c87c1",
@@ -1698,7 +1698,7 @@
     "status": "committee_review",
     "submittedAt": "2026-07-16",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221036.htm",
-    "updatedAt": "2026-12-04T10:32:28.797Z"
+    "updatedAt": "2026-12-05T02:47:15.266Z"
   },
   {
     "id": "bill-221-sangiin-cfd8684a9e216fa5",
@@ -1743,7 +1743,7 @@
     "status": "committee_review",
     "submittedAt": "2026-07-16",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221037.htm",
-    "updatedAt": "2026-12-04T10:32:29.170Z"
+    "updatedAt": "2026-12-05T02:47:15.643Z"
   },
   {
     "id": "bill-221-sangiin-fdf3bf98cb6d5d37",
@@ -1758,7 +1758,7 @@
     "status": "committee_review",
     "submittedAt": "2026-07-16",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221034.htm",
-    "updatedAt": "2026-12-04T10:32:28.035Z"
+    "updatedAt": "2026-12-05T02:47:14.513Z"
   },
   {
     "id": "bill-221-shugiin-01a48ba35812b8a9",
@@ -1860,7 +1860,7 @@
     "proposerType": "representative",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221006.htm",
-    "updatedAt": "2026-12-04T10:32:22.375Z",
+    "updatedAt": "2026-12-05T02:47:08.864Z",
     "proposerName": "森ようすけ君 外2名",
     "submittedAt": "2026-03-27"
   },
@@ -1970,7 +1970,7 @@
     "proposerType": "councillor",
     "status": "expired",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221100221014.htm",
-    "updatedAt": "2026-12-04T10:32:07.320Z",
+    "updatedAt": "2026-12-05T02:46:54.326Z",
     "proposerName": "小西洋之君 外3名",
     "submittedAt": "2026-07-07"
   },
@@ -2004,7 +2004,7 @@
     "proposerType": "councillor",
     "status": "expired",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221100221012.htm",
-    "updatedAt": "2026-12-04T10:32:06.539Z",
+    "updatedAt": "2026-12-05T02:46:53.574Z",
     "proposerName": "石川博崇君 外3名",
     "submittedAt": "2026-06-30"
   },
@@ -2019,7 +2019,7 @@
     "proposerType": "councillor",
     "status": "rejected",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221100221018.htm",
-    "updatedAt": "2026-12-04T10:32:08.882Z",
+    "updatedAt": "2026-12-05T02:46:55.838Z",
     "proposerName": "奥村祥大君 外3名",
     "submittedAt": "2026-07-15",
     "summary": "本法律案の内容は次のとおりである。 一、特別区の設置についての住民投票の期日の告示の日から当該期日までの期間と関係市町村及び関係道府県の議会の議員の一般選挙及び長の選挙（以下「特定選挙」という。）の期日の告示の日から当該期日までの期間とは、重複してはならないものとし、そのために必要な事項は、政令で定める。 二、一の政令は、特定選挙が公職選挙法の規定により選挙を行うべき期間内に必ず行われ、かつ、特別区の設置についての住民投票ができる限り住民投票を行うべき期間内に行われるよう定める。 三、この法律は、公布日から起算して三箇月以内で政令で定める日から施行する。"
@@ -2216,7 +2216,7 @@
     "proposerType": "representative",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221031.htm",
-    "updatedAt": "2026-12-04T10:32:26.913Z",
+    "updatedAt": "2026-12-05T02:47:13.387Z",
     "proposerName": "鈴木義弘君 外3名",
     "submittedAt": "2026-07-15"
   },
@@ -2250,7 +2250,7 @@
     "proposerType": "representative",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221016.htm",
-    "updatedAt": "2026-12-04T10:32:23.920Z",
+    "updatedAt": "2026-12-05T02:47:10.371Z",
     "proposerName": "田中健君 外2名",
     "submittedAt": "2026-06-16"
   },
@@ -2489,7 +2489,7 @@
     "proposerType": "representative",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221030.htm",
-    "updatedAt": "2026-12-04T10:32:26.540Z",
+    "updatedAt": "2026-12-05T02:47:13.010Z",
     "proposerName": "鈴木義弘君 外3名",
     "submittedAt": "2026-07-15"
   },
@@ -2652,7 +2652,7 @@
     "proposerType": "representative",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221028.htm",
-    "updatedAt": "2026-12-04T10:32:26.165Z",
+    "updatedAt": "2026-12-05T02:47:12.634Z",
     "proposerName": "加藤勝信君 外10名",
     "submittedAt": "2026-06-24"
   },
@@ -2686,7 +2686,7 @@
     "proposerType": "representative",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221017.htm",
-    "updatedAt": "2026-12-04T10:32:24.295Z",
+    "updatedAt": "2026-12-05T02:47:10.755Z",
     "proposerName": "田中健君 外2名",
     "submittedAt": "2026-06-16"
   },
@@ -2701,7 +2701,7 @@
     "proposerType": "representative",
     "status": "promulgated",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221009.htm",
-    "updatedAt": "2026-12-04T10:31:50.537Z",
+    "updatedAt": "2026-12-05T02:46:38.059Z",
     "proposerName": "西村智奈美君 外3名",
     "submittedAt": "2026-05-15",
     "summary": "本法律案は、近年における刑事事件の再審の手続をめぐる諸事情に鑑み、同手続が非常救済手続としてより適切に機能するようにするため、再審の手続等に関する規定の整備を行おうとするものであり、その主な内容は次のとおりである。 一、審判開始の決定をした裁判所は、一定の要件の下で、検察官に対し、再審の請求の理由に関連すると認められる証拠の提出を命じなければならないこととするとともに、再審の請求の手続において謄写された検察官提出証拠の複製等の適正管理及び目的外使用の禁止に関する規定を整備する。 二、再審開始の決定等に対しては、当該決定等が取り消されるべきものと認めるに足りる十分な根拠がある場合に限り、即時抗告等をすることができることとするとともに、政府は、再審開始の決定等があったときは、遅滞なく、その旨並びに検察官が当該決定等に対する即時抗告等をしたかどうか及び当該即時抗告等をした場合におけるその理由を公表する。 三、通常審における判決等に関与した裁判官を一定の範囲で再審の請求の手続及び再審公判から除斥するとともに、再審の請求についての決定に関与した裁判官を一定の範囲で再審公判から除斥する。 四、再審の請求を受けた裁判所は、遅滞なく、その請求について調査しなければならないこととし、当該裁判所は、調査の結果に基づいて、再審の請求を棄却する決定若しくは再審開始の決定又は審判開始の決定をしなければならないこととするとともに、再審請求者等は、審判開始の決定をした裁判所に対し、事実の取調べを請求することができることとし、当該裁判所は、審理終結日及び決定日を定めた上、それらの日を再審請求者等に通知しなければならない。 五、再審開始の決定が確定した事件について、無罪の判決が確定したときは、一定の範囲で、その再審の請求の手続に要した費用の補償をする。 六、この法律は、一部の規定を除き、公布の日から起算して一年を超えない範囲内において政令で定める日から施行する。 なお、本法律案は、衆議院において、この法律の施行後に行われる検討の対象に例示として「再審の請求の手続における証拠の目的外使用の禁止に関する制度及び検察官が保管する証拠の一覧表に関する制度」を追加し、任意での証拠の提出又は開示に係る運用上の措置の適切な実施を附則に追加する修正が行われた。",
@@ -2738,7 +2738,7 @@
     "proposerType": "representative",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221035.htm",
-    "updatedAt": "2026-12-04T10:32:28.408Z",
+    "updatedAt": "2026-12-05T02:47:14.889Z",
     "proposerName": "古川元久君 外3名",
     "submittedAt": "2026-07-16"
   },
@@ -2897,7 +2897,7 @@
     "proposerType": "representative",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221002.htm",
-    "updatedAt": "2026-12-04T10:32:21.988Z",
+    "updatedAt": "2026-12-05T02:47:08.489Z",
     "proposerName": "伊佐進一君 外2名",
     "submittedAt": "2026-03-10"
   },
@@ -3078,7 +3078,7 @@
     "proposerType": "representative",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221019.htm",
-    "updatedAt": "2026-12-04T10:32:24.669Z",
+    "updatedAt": "2026-12-05T02:47:11.131Z",
     "proposerName": "橋本幹彦君 外3名",
     "submittedAt": "2026-06-23"
   },
@@ -3129,7 +3129,7 @@
     "proposerType": "representative",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221012.htm",
-    "updatedAt": "2026-12-04T10:32:23.155Z",
+    "updatedAt": "2026-12-05T02:47:09.619Z",
     "proposerName": "長谷川淳二君 外9名",
     "submittedAt": "2026-06-10"
   },
@@ -3216,7 +3216,7 @@
     "proposerType": "representative",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221032.htm",
-    "updatedAt": "2026-12-04T10:32:27.287Z",
+    "updatedAt": "2026-12-05T02:47:13.763Z",
     "proposerName": "鈴木義弘君 外3名",
     "submittedAt": "2026-07-15"
   },
@@ -3323,7 +3323,7 @@
     "proposerType": "representative",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221033.htm",
-    "updatedAt": "2026-12-04T10:32:27.661Z",
+    "updatedAt": "2026-12-05T02:47:14.137Z",
     "proposerName": "鈴木義弘君 外3名",
     "submittedAt": "2026-07-15"
   },
@@ -3338,7 +3338,7 @@
     "proposerType": "representative",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221007.htm",
-    "updatedAt": "2026-12-04T10:32:22.768Z",
+    "updatedAt": "2026-12-05T02:47:09.242Z",
     "proposerName": "濵地雅一君 外3名",
     "submittedAt": "2026-04-20"
   },
@@ -3422,7 +3422,7 @@
     "proposerType": "representative",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221020.htm",
-    "updatedAt": "2026-12-04T10:32:25.043Z",
+    "updatedAt": "2026-12-05T02:47:11.507Z",
     "proposerName": "西岡義高君 外3名",
     "submittedAt": "2026-06-23"
   },
@@ -3437,7 +3437,7 @@
     "proposerType": "representative",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221021.htm",
-    "updatedAt": "2026-12-04T10:32:25.417Z",
+    "updatedAt": "2026-12-05T02:47:11.882Z",
     "proposerName": "河井昭成君 外3名",
     "submittedAt": "2026-06-23"
   },
@@ -3452,7 +3452,7 @@
     "proposerType": "representative",
     "status": "rejected",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221003.htm",
-    "updatedAt": "2026-12-04T10:31:48.191Z",
+    "updatedAt": "2026-12-05T02:46:35.791Z",
     "proposerName": "橋本幹彦君 外2名",
     "submittedAt": "2026-03-10"
   },
@@ -3722,19 +3722,34 @@
     "passedLowerHouseAt": "2026-11-24"
   },
   {
+    "id": "bill-222-sangiin-1c17b9cc4e19812a",
+    "title": "国籍法の一部を改正する法律案",
+    "createdAt": "2026-12-05T02:47:20.166Z",
+    "dietSession": 222,
+    "submittedSession": 222,
+    "submittedNumber": 12,
+    "billNumber": "第222回国会 参法第12号",
+    "proposerType": "councillor",
+    "proposerName": "神谷宗幣君 外4名",
+    "status": "committee_review",
+    "submittedAt": "2026-12-04",
+    "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222012.htm",
+    "updatedAt": "2026-12-05T02:47:20.166Z"
+  },
+  {
     "id": "bill-222-sangiin-1d61dfc890624cf6",
     "title": "特別児童扶養手当等の支給に関する法律の一部を改正する法律案",
     "createdAt": "2026-11-19T02:17:46.683Z",
     "dietSession": 222,
     "submittedSession": 222,
-    "submittedNumber": 5,
-    "billNumber": "第222回国会 参法第5号",
+    "submittedNumber": 10,
+    "billNumber": "第222回国会 参法第10号",
     "proposerType": "councillor",
-    "proposerName": "小林さやか君 外1名",
+    "proposerName": "石橋通宏君 外11名",
     "status": "committee_review",
-    "submittedAt": "2026-11-18",
-    "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222005.htm",
-    "updatedAt": "2026-12-04T10:32:31.054Z"
+    "submittedAt": "2026-12-04",
+    "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222010.htm",
+    "updatedAt": "2026-12-05T02:47:19.411Z"
   },
   {
     "id": "bill-222-sangiin-4ace47251fe8ed9e",
@@ -3768,7 +3783,7 @@
     "status": "committee_review",
     "submittedAt": "2026-10-06",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222001.htm",
-    "updatedAt": "2026-12-04T10:32:29.544Z"
+    "updatedAt": "2026-12-05T02:47:16.018Z"
   },
   {
     "id": "bill-222-sangiin-5f3e8f18fb6b11b5",
@@ -3817,7 +3832,7 @@
     "status": "committee_review",
     "submittedAt": "2026-11-20",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222006.htm",
-    "updatedAt": "2026-12-04T10:32:31.427Z"
+    "updatedAt": "2026-12-05T02:47:17.906Z"
   },
   {
     "id": "bill-222-sangiin-7ce93c6bd8bc5825",
@@ -3869,7 +3884,7 @@
     "status": "committee_review",
     "submittedAt": "2026-11-24",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222008.htm",
-    "updatedAt": "2026-12-04T10:32:32.222Z"
+    "updatedAt": "2026-12-05T02:47:18.659Z"
   },
   {
     "id": "bill-222-sangiin-90629d88a370196e",
@@ -3922,7 +3937,7 @@
     "status": "committee_review",
     "submittedAt": "2026-11-13",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222004.htm",
-    "updatedAt": "2026-12-04T10:32:30.665Z"
+    "updatedAt": "2026-12-05T02:47:17.151Z"
   },
   {
     "id": "bill-222-sangiin-b5349b1f70e00feb",
@@ -3963,6 +3978,21 @@
     "promulgatedAt": "2026-11-20"
   },
   {
+    "id": "bill-222-sangiin-c9c3117e102af70d",
+    "title": "児童扶養手当法の一部を改正する等の法律案",
+    "createdAt": "2026-12-05T02:47:19.786Z",
+    "dietSession": 222,
+    "submittedSession": 222,
+    "submittedNumber": 11,
+    "billNumber": "第222回国会 参法第11号",
+    "proposerType": "councillor",
+    "proposerName": "山内佳菜子君 外10名",
+    "status": "committee_review",
+    "submittedAt": "2026-12-04",
+    "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222011.htm",
+    "updatedAt": "2026-12-05T02:47:19.786Z"
+  },
+  {
     "id": "bill-222-sangiin-d9cc12edd2d5182e",
     "title": "消費税の税率を当分の間の措置として引き下げる等のために講ずべき措置に関する法律案",
     "createdAt": "2026-10-31T00:24:01.720Z",
@@ -3975,7 +4005,7 @@
     "status": "committee_review",
     "submittedAt": "2026-10-30",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222002.htm",
-    "updatedAt": "2026-12-04T10:32:29.917Z"
+    "updatedAt": "2026-12-05T02:47:16.395Z"
   },
   {
     "id": "bill-222-sangiin-dc1da4a58422661c",
@@ -4022,7 +4052,7 @@
     "proposerType": "councillor",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222009.htm",
-    "updatedAt": "2026-12-04T10:32:32.596Z",
+    "updatedAt": "2026-12-05T02:47:19.035Z",
     "proposerName": "石川博崇君 外2名",
     "submittedAt": "2026-11-25"
   },
@@ -4070,7 +4100,7 @@
     "proposerType": "representative",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221024.htm",
-    "updatedAt": "2026-12-04T10:32:25.791Z",
+    "updatedAt": "2026-12-05T02:47:12.259Z",
     "proposerName": "西岡義高君 外1名",
     "submittedAt": "2026-06-24"
   },
@@ -4085,7 +4115,7 @@
     "proposerType": "councillor",
     "status": "committee_review",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222003.htm",
-    "updatedAt": "2026-12-04T10:32:30.291Z",
+    "updatedAt": "2026-12-05T02:47:16.772Z",
     "proposerName": "浜口誠君 外2名",
     "submittedAt": "2026-11-11"
   },

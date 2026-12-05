@@ -2088,6 +2088,28 @@
     "updatedAt": "2026-12-02T16:36:27.518Z"
   },
   {
+    "id": "pc-155261038",
+    "title": "「船員法関係手数料令及び地方公共団体の手数料の標準に関する政令の一部を改正する政令案」に関する意見募集について",
+    "ministry": "国土交通省",
+    "status": "open",
+    "startAt": "2026-12-04",
+    "endAt": "2027-01-03",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261038&Mode=0",
+    "createdAt": "2026-12-05T02:48:00.273Z",
+    "updatedAt": "2026-12-05T02:48:00.273Z"
+  },
+  {
+    "id": "pc-155261039",
+    "title": "「船員法第百四条第一項の規定により市町村が処理する事務に関する政令の一部を改正する政令案」に関する意見募集について",
+    "ministry": "国土交通省",
+    "status": "open",
+    "startAt": "2026-12-04",
+    "endAt": "2027-01-03",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261039&Mode=0",
+    "createdAt": "2026-12-05T02:48:00.273Z",
+    "updatedAt": "2026-12-05T02:48:00.273Z"
+  },
+  {
     "id": "pc-155261105",
     "title": "「国土交通省関係経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律に基づく特定社会基盤事業者等に関する省令の一部を改正する省令案」に関する意見募集について",
     "ministry": "国土交通省",
@@ -3220,6 +3242,17 @@
     "relatedLawTitle": "金融庁関係国家戦略特別区域法第二十六条に規定する政令等規制事業に係る内閣府令の特例に関する措置を定める内閣府令",
     "createdAt": "2026-11-28T03:07:24.543Z",
     "updatedAt": "2026-11-28T03:07:24.543Z"
+  },
+  {
+    "id": "pc-225026073",
+    "title": "「スタートアップ企業向け融資の持続的・安定的な発展に向けた考え方」（案）の公表について",
+    "ministry": "金融庁",
+    "status": "open",
+    "startAt": "2026-12-04",
+    "endAt": "2027-01-03",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=225026073&Mode=0",
+    "createdAt": "2026-12-05T02:48:00.273Z",
+    "updatedAt": "2026-12-05T02:48:00.273Z"
   },
   {
     "id": "pc-235030052",
@@ -4980,6 +5013,17 @@
     "updatedAt": "2026-12-04T10:33:09.783Z"
   },
   {
+    "id": "pc-495260284",
+    "title": "結核医療の基準の一部を改正する件（案）について",
+    "ministry": "厚生労働省",
+    "status": "open",
+    "startAt": "2026-12-05",
+    "endAt": "2027-01-04",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260284&Mode=0",
+    "createdAt": "2026-12-05T02:48:00.273Z",
+    "updatedAt": "2026-12-05T02:48:00.273Z"
+  },
+  {
     "id": "pc-550004376",
     "title": "農業信用保証保険法施行規則の一部を改正する命令案についての意見・情報の募集について",
     "ministry": "農林水産省",
@@ -6328,6 +6372,28 @@
     "updatedAt": "2026-11-26T03:24:38.308Z"
   },
   {
+    "id": "pc-595320125",
+    "title": "「令和８年度「干しのり」「無糖の味付けのり」及び「のりの調製品（無糖の味付けのりを除く。）」の輸入割当てについて（案）」に対する意見公募について",
+    "ministry": "経済産業省",
+    "status": "open",
+    "startAt": "2026-12-04",
+    "endAt": "2027-01-04",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320125&Mode=0",
+    "createdAt": "2026-12-05T02:48:00.273Z",
+    "updatedAt": "2026-12-05T02:48:00.273Z"
+  },
+  {
+    "id": "pc-595320126",
+    "title": "「セキュア・ソフトウェア開発フレームワーク導入ガイダンス（案）」等に対する意見公募について",
+    "ministry": "経済産業省",
+    "status": "open",
+    "startAt": "2026-12-04",
+    "endAt": "2027-01-17",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320126&Mode=0",
+    "createdAt": "2026-12-05T02:48:00.273Z",
+    "updatedAt": "2026-12-05T02:48:00.273Z"
+  },
+  {
     "id": "pc-620226018",
     "title": "ベースロード市場ガイドライン（案）に対する意見募集",
     "ministry": "経済産業省",
@@ -6636,6 +6702,17 @@
     "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=640230105&Mode=0",
     "createdAt": "2026-11-05T01:19:15.691Z",
     "updatedAt": "2026-11-05T01:19:15.691Z"
+  },
+  {
+    "id": "pc-665261201",
+    "title": "通訳案内士法施行規則の一部を改正する省令案に関する意見募集について",
+    "ministry": "観光庁",
+    "status": "open",
+    "startAt": "2026-12-05",
+    "endAt": "2027-01-03",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=665261201&Mode=0",
+    "createdAt": "2026-12-05T02:48:00.273Z",
+    "updatedAt": "2026-12-05T02:48:00.273Z"
   },
   {
     "id": "pc-670000138",
