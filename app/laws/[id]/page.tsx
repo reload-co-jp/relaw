@@ -1,4 +1,5 @@
 import { FC } from "react"
+import { InArticleAd } from "components/elements/in-article-ad"
 import Link from "next/link"
 import { notFound } from "next/navigation"
 import {
@@ -239,6 +240,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
           </div>
         </div>
       </Section>
+      <InArticleAd />
       <Section title="基本情報" id="info">
         <div className="detail-panel">
           <DetailGrid
