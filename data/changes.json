@@ -1296,6 +1296,15 @@
     "detectedAt": "2026-11-10T03:12:10.578Z"
   },
   {
+    "id": "change-law-508M60000008057-status-2026-12-08T07:01:33.791Z",
+    "entityType": "law",
+    "entityId": "law-508M60000008057",
+    "field": "status",
+    "before": "in_force",
+    "after": "repealed",
+    "detectedAt": "2026-12-08T07:01:33.791Z"
+  },
+  {
     "id": "change-law-508M60000040049-title-2026-11-12T02:09:08.967Z",
     "entityType": "law",
     "entityId": "law-508M60000040049",

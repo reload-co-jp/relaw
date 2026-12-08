@@ -498,7 +498,7 @@
     "format": "pdf",
     "source": "内閣官房",
     "createdAt": "2026-10-23T23:44:48.311Z",
-    "updatedAt": "2026-12-07T02:15:10.287Z"
+    "updatedAt": "2026-12-08T06:59:03.669Z"
   },
   {
     "id": "doc-cas-ad09f9c9329e1fe3",
@@ -1042,7 +1042,7 @@
     "source": "官報",
     "publishedAt": "2026-12-02",
     "createdAt": "2026-12-02T16:34:08.781Z",
-    "updatedAt": "2026-12-07T02:15:00.681Z"
+    "updatedAt": "2026-12-08T06:58:50.892Z"
   },
   {
     "id": "doc-kanpo-17ac82dde49319b3",
@@ -2340,7 +2340,7 @@
     "source": "官報",
     "publishedAt": "2026-12-04",
     "createdAt": "2026-12-04T10:30:36.245Z",
-    "updatedAt": "2026-12-07T02:14:59.844Z"
+    "updatedAt": "2026-12-08T06:58:49.938Z"
   },
   {
     "id": "doc-kanpo-71cc4c2c0813b08b",
@@ -2846,7 +2846,7 @@
     "source": "官報",
     "publishedAt": "2026-11-30",
     "createdAt": "2026-11-30T02:26:15.582Z",
-    "updatedAt": "2026-12-07T02:15:01.519Z"
+    "updatedAt": "2026-12-08T06:58:51.845Z"
   },
   {
     "id": "doc-kanpo-9deddd8458827256",
@@ -3132,7 +3132,7 @@
     "source": "官報",
     "publishedAt": "2026-12-02",
     "createdAt": "2026-12-02T16:34:08.782Z",
-    "updatedAt": "2026-12-07T02:15:00.681Z"
+    "updatedAt": "2026-12-08T06:58:50.892Z"
   },
   {
     "id": "doc-kanpo-b066d348c027ab42",
@@ -4686,6 +4686,17 @@
     "source": "国会会議録検索システム",
     "publishedAt": "2026-06-30",
     "createdAt": "2026-07-07T00:38:41.027Z"
+  },
+  {
+    "id": "doc-kokkai-03d355927a816de5",
+    "billId": "bill-222-cas-d94020c8875e09ca",
+    "title": "第222回国会 衆議院 本会議 第7号 (2026-11-06)",
+    "type": "minutes",
+    "url": "https://kokkai.ndl.go.jp/txt/122205254X00720261106",
+    "format": "html",
+    "source": "国会会議録検索システム",
+    "publishedAt": "2026-11-06",
+    "createdAt": "2026-12-08T07:01:14.051Z"
   },
   {
     "id": "doc-kokkai-063fd08158826b70",
@@ -6965,6 +6976,17 @@
     "createdAt": "2026-11-05T01:18:56.038Z"
   },
   {
+    "id": "doc-kokkai-cef46bdd024aa023",
+    "billId": "bill-222-shugiin-2c8aa1987c606e45",
+    "title": "第222回国会 衆議院 文部科学委員会 第5号 (2026-12-01)",
+    "type": "minutes",
+    "url": "https://kokkai.ndl.go.jp/txt/122205124X00520261201",
+    "format": "html",
+    "source": "国会会議録検索システム",
+    "publishedAt": "2026-12-01",
+    "createdAt": "2026-12-08T07:01:27.263Z"
+  },
+  {
     "id": "doc-kokkai-cf5c3a92f639d87d",
     "billId": "bill-221-shugiin-94ca35289fa8a2ac",
     "title": "第221回国会 衆議院 地域活性化・こども政策・デジタル社会形成に関する特別委員会 第6号 (2026-05-12)",
@@ -7040,6 +7062,17 @@
     "source": "国会会議録検索システム",
     "publishedAt": "2026-10-21",
     "createdAt": "2026-10-30T00:38:21.433Z"
+  },
+  {
+    "id": "doc-kokkai-d78af80bb24ccc40",
+    "billId": "bill-222-sangiin-5f3e8f18fb6b11b5",
+    "title": "第222回国会 衆議院 本会議 第7号 (2026-11-06)",
+    "type": "minutes",
+    "url": "https://kokkai.ndl.go.jp/txt/122205254X00720261106",
+    "format": "html",
+    "source": "国会会議録検索システム",
+    "publishedAt": "2026-11-06",
+    "createdAt": "2026-12-08T07:01:18.914Z"
   },
   {
     "id": "doc-kokkai-d8b72d18de2a4684",
@@ -7359,6 +7392,17 @@
     "source": "国会会議録検索システム",
     "publishedAt": "2026-10-30",
     "createdAt": "2026-12-02T16:36:14.304Z"
+  },
+  {
+    "id": "doc-kokkai-fc443b22322956df",
+    "billId": "bill-222-cas-d94020c8875e09ca",
+    "title": "第222回国会 衆議院 財務金融委員会 第3号 (2026-10-23)",
+    "type": "minutes",
+    "url": "https://kokkai.ndl.go.jp/txt/122204376X00320261023",
+    "format": "html",
+    "source": "国会会議録検索システム",
+    "publishedAt": "2026-10-23",
+    "createdAt": "2026-12-08T07:01:14.051Z"
   },
   {
     "id": "doc-kokkai-fce7989d26e4996d",
@@ -9893,6 +9937,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:49:15.302Z"
+  },
+  {
+    "id": "doc-sangiin-76ff54857fa46b55",
+    "billId": "bill-222-sangiin-c9c3117e102af70d",
+    "title": "提出法律案",
+    "type": "bill_text",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/t1002220112220.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-08T07:00:51.642Z"
   },
   {
     "id": "doc-sangiin-77378cd28c64abfa",
@@ -12526,6 +12580,16 @@
     "createdAt": "2026-07-24T22:05:20.110Z"
   },
   {
+    "id": "doc-sangiin-f3a859bc5f7ad283",
+    "billId": "bill-222-sangiin-1d61dfc890624cf6",
+    "title": "提出法律案",
+    "type": "bill_text",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/t1002220102220.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-08T07:00:51.257Z"
+  },
+  {
     "id": "doc-sangiin-f3be97451700c007",
     "billId": "bill-219-shugiin-1ea907194e5c794e",
     "title": "提出法律案",
@@ -12604,6 +12668,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:48:51.166Z"
+  },
+  {
+    "id": "doc-sangiin-fb24afe198e7907f",
+    "billId": "bill-222-sangiin-1c17b9cc4e19812a",
+    "title": "提出法律案",
+    "type": "bill_text",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/t1002220122220.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-08T07:00:52.027Z"
   },
   {
     "id": "doc-sangiin-fbfb6f451337bc60",
