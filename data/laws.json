@@ -3017,8 +3017,8 @@
   },
   {
     "id": "law-508CO0000000254",
-    "title": "溶融亜鉛めっき鋼帯及び鋼板に対して課する暫定的な不当廉売関税に関する政令",
-    "titleKana": "ようゆうあえんめっきこうたいおよびこうばんにたいしてかするざんていてきなふとうれんばいかんぜいにかんするせいれい",
+    "title": "溶融亜鉛めっき鋼帯及び鋼板に対して課する不当廉売関税に関する政令",
+    "titleKana": "ようゆうあえんめっきこうたいおよびこうばんにたいしてかするふとうれんばいかんぜいにかんするせいれい",
     "lawNumber": "令和八年政令第二百五十四号",
     "lawType": "cabinet_order",
     "status": "in_force",
@@ -3026,7 +3026,7 @@
     "egovLawId": "508CO0000000254",
     "sourceUrl": "https://laws.e-gov.go.jp/law/508CO0000000254",
     "createdAt": "2026-08-20T21:25:38.859Z",
-    "updatedAt": "2026-08-20T21:25:38.859Z"
+    "updatedAt": "2026-12-10T09:11:46.783Z"
   },
   {
     "id": "law-508CO0000000259",
@@ -3183,6 +3183,19 @@
     "sourceUrl": "https://laws.e-gov.go.jp/law/508CO0000000356",
     "createdAt": "2026-12-04T10:30:26.647Z",
     "updatedAt": "2026-12-04T10:30:26.647Z"
+  },
+  {
+    "id": "law-508CO0000000360",
+    "title": "重要品種の育成及びその種苗の生産の振興に関する法律施行令",
+    "titleKana": "じゅうようひんしゅのいくせいおよびそのしゅびょうのせいさんのしんこうにかんするほうりつしこうれい",
+    "lawNumber": "令和八年政令第三百六十号",
+    "lawType": "cabinet_order",
+    "status": "in_force",
+    "promulgatedAt": "2026-11-27",
+    "egovLawId": "508CO0000000360",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/508CO0000000360",
+    "createdAt": "2026-12-10T09:11:46.783Z",
+    "updatedAt": "2026-12-10T09:11:46.783Z"
   },
   {
     "id": "law-508M60000002016",
@@ -3885,6 +3898,19 @@
     "sourceUrl": "https://laws.e-gov.go.jp/law/508M60000110002",
     "createdAt": "2026-07-07T00:35:39.816Z",
     "updatedAt": "2026-07-07T00:35:39.816Z"
+  },
+  {
+    "id": "law-508M60000200076",
+    "title": "重要品種の育成及びその種苗の生産の振興に関する法律施行規則",
+    "titleKana": "じゅうようひんしゅのいくせいおよびそのしゅびょうのせいさんのしんこうにかんするほうりつしこうきそく",
+    "lawNumber": "令和八年農林水産省令第七十六号",
+    "lawType": "ministerial_ordinance",
+    "status": "in_force",
+    "promulgatedAt": "2026-11-30",
+    "egovLawId": "508M60000200076",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/508M60000200076",
+    "createdAt": "2026-12-10T09:11:46.784Z",
+    "updatedAt": "2026-12-10T09:11:46.784Z"
   },
   {
     "id": "law-508M60000240004",

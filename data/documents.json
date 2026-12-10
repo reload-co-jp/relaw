@@ -498,7 +498,7 @@
     "format": "pdf",
     "source": "内閣官房",
     "createdAt": "2026-10-23T23:44:48.311Z",
-    "updatedAt": "2026-12-09T05:19:27.694Z"
+    "updatedAt": "2026-12-10T09:12:15.011Z"
   },
   {
     "id": "doc-cas-ad09f9c9329e1fe3",
@@ -710,7 +710,7 @@
     "source": "官報",
     "publishedAt": "2026-12-09",
     "createdAt": "2026-12-09T05:19:16.512Z",
-    "updatedAt": "2026-12-09T05:19:16.512Z"
+    "updatedAt": "2026-12-10T09:12:01.977Z"
   },
   {
     "id": "doc-kanpo-03e7fd119be86ace",
@@ -1063,7 +1063,7 @@
     "source": "官報",
     "publishedAt": "2026-12-02",
     "createdAt": "2026-12-02T16:34:08.781Z",
-    "updatedAt": "2026-12-09T05:19:18.901Z"
+    "updatedAt": "2026-12-10T09:12:04.413Z"
   },
   {
     "id": "doc-kanpo-17ac82dde49319b3",
@@ -2311,6 +2311,17 @@
     "createdAt": "2026-07-07T00:36:45.474Z"
   },
   {
+    "id": "doc-kanpo-6dd147f09b26c0ab",
+    "title": "高等学校等就学支援金の支給に関する法律施行規則の一部を改正する省令（文部科学三三）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261210/20261210h01846/20261210h018460002f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-10",
+    "createdAt": "2026-12-10T09:12:01.489Z",
+    "updatedAt": "2026-12-10T09:12:01.489Z"
+  },
+  {
     "id": "doc-kanpo-6ea29e0a0882f7e9",
     "title": "特定技能雇用契約及び一号特定技能外国人支援計画の基準等を定める省令の一部を改正する省令（法務五〇）",
     "type": "kanpo",
@@ -2381,7 +2392,7 @@
     "source": "官報",
     "publishedAt": "2026-12-04",
     "createdAt": "2026-12-04T10:30:36.245Z",
-    "updatedAt": "2026-12-09T05:19:17.947Z"
+    "updatedAt": "2026-12-10T09:12:03.439Z"
   },
   {
     "id": "doc-kanpo-71cc4c2c0813b08b",
@@ -2839,6 +2850,16 @@
     "createdAt": "2026-07-30T22:04:23.774Z"
   },
   {
+    "id": "doc-kanpo-9b2c90e57ce3f2b8",
+    "title": "南極地域の環境の保護に関する法律施行規則の一部を改正する省令（環境三〇）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261210/20261210g00267/20261210g002670018f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-10",
+    "createdAt": "2026-12-10T09:12:01.489Z"
+  },
+  {
     "id": "doc-kanpo-9c84367213a1a6f7",
     "title": "令和八年熊本地震による災害についての総合法律支援法第三十条第一項第四号の規定による指定等に関する政令（二六一）",
     "type": "kanpo",
@@ -3173,7 +3194,7 @@
     "source": "官報",
     "publishedAt": "2026-12-02",
     "createdAt": "2026-12-02T16:34:08.782Z",
-    "updatedAt": "2026-12-09T05:19:18.901Z"
+    "updatedAt": "2026-12-10T09:12:04.413Z"
   },
   {
     "id": "doc-kanpo-b066d348c027ab42",
@@ -3481,6 +3502,16 @@
     "createdAt": "2026-10-22T23:53:11.789Z"
   },
   {
+    "id": "doc-kanpo-bf06f699a5d1fea3",
+    "title": "経済産業省生産動態統計調査規則の一部を改正する省令（経済産業八七）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261210/20261210g00267/20261210g002670001f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-10",
+    "createdAt": "2026-12-10T09:12:01.489Z"
+  },
+  {
     "id": "doc-kanpo-bf413a0f9ee223aa",
     "title": "地域経済牽引事業の促進による地域の成長発展の基盤強化に関する法律第十二条の四に規定する承認地域経済牽引事業用地整備に関する省令（経済産業八〇）",
     "type": "kanpo",
@@ -3692,7 +3723,7 @@
     "source": "官報",
     "publishedAt": "2026-12-09",
     "createdAt": "2026-12-09T05:19:16.512Z",
-    "updatedAt": "2026-12-09T05:19:16.512Z"
+    "updatedAt": "2026-12-10T09:12:01.977Z"
   },
   {
     "id": "doc-kanpo-ce1e79f6cef6aadf",
@@ -5904,6 +5935,17 @@
     "createdAt": "2026-07-30T22:06:38.989Z"
   },
   {
+    "id": "doc-kokkai-599c4de22f54ff23",
+    "billId": "bill-222-shugiin-610d548176f67d68",
+    "title": "第222回国会 衆議院 国土交通委員会 第4号 (2026-11-25)",
+    "type": "minutes",
+    "url": "https://kokkai.ndl.go.jp/txt/122204319X00420261125",
+    "format": "html",
+    "source": "国会会議録検索システム",
+    "publishedAt": "2026-11-25",
+    "createdAt": "2026-12-10T09:14:47.150Z"
+  },
+  {
     "id": "doc-kokkai-5a772475ff8de27f",
     "billId": "bill-221-shugiin-bcf1f1dc9f4a1fa1",
     "title": "第221回国会 衆議院 議院運営委員会 第39号 (2026-07-24)",
@@ -7557,6 +7599,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:48:57.509Z"
+  },
+  {
+    "id": "doc-sangiin-051258c8d608985e",
+    "billId": "bill-222-shugiin-2c8aa1987c606e45",
+    "title": "提出法律案",
+    "type": "bill_text",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/t0902220072220.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-10T09:13:51.343Z"
   },
   {
     "id": "doc-sangiin-0536d7bc32d43c79",
@@ -10041,6 +10093,16 @@
     "createdAt": "2026-07-17T21:54:06.855Z"
   },
   {
+    "id": "doc-sangiin-77f69e0f1a50f2a2",
+    "billId": "bill-222-shugiin-cbe682b3b50d4d8e",
+    "title": "議案要旨",
+    "type": "summary",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/580222130.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-10T09:13:45.262Z"
+  },
+  {
     "id": "doc-sangiin-7819e7473406a78c",
     "billId": "bill-221-shugiin-229a14dd24fc7402",
     "title": "提出法律案",
@@ -10711,6 +10773,16 @@
     "createdAt": "2026-07-07T04:48:53.685Z"
   },
   {
+    "id": "doc-sangiin-94dd57116164f181",
+    "billId": "bill-222-shugiin-baddb61ccd1b933b",
+    "title": "議案要旨",
+    "type": "summary",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/59022260.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-10T09:13:50.943Z"
+  },
+  {
     "id": "doc-sangiin-951febcf35163571",
     "billId": "bill-221-shugiin-f77c391b584d5af4",
     "title": "提出法律案",
@@ -11190,6 +11262,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:48:51.887Z"
+  },
+  {
+    "id": "doc-sangiin-afee6278801cd718",
+    "billId": "bill-222-sangiin-cfd8684a9e216fa5",
+    "title": "提出法律案",
+    "type": "bill_text",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/t1002220132220.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-10T09:14:05.572Z"
   },
   {
     "id": "doc-sangiin-b0513ac49d2b6424",

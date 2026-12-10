@@ -3144,6 +3144,18 @@
     "createdAt": "2026-08-20T21:25:38.859Z"
   },
   {
+    "id": "version-508CO0000000254_20261203_508CO0000000365",
+    "lawId": "law-508CO0000000254",
+    "versionLabel": "令和八年政令第三百六十五号による改正",
+    "amendmentLawNumber": "令和八年政令第三百六十五号",
+    "amendmentLawTitle": "溶融亜鉛めっき鋼帯及び鋼板に対して課する暫定的な不当廉売関税に関する政令の一部を改正する政令",
+    "promulgatedAt": "2026-12-02",
+    "enforcedAt": "2026-12-03",
+    "current": true,
+    "sourceUrl": "https://laws.e-gov.go.jp/law/508CO0000000254",
+    "createdAt": "2026-12-10T09:11:46.783Z"
+  },
+  {
     "id": "version-508CO0000000259_20260807_000000000000000",
     "lawId": "law-508CO0000000259",
     "versionLabel": "制定時",
@@ -3310,6 +3322,18 @@
     "current": true,
     "sourceUrl": "https://laws.e-gov.go.jp/law/508CO0000000356",
     "createdAt": "2026-12-04T10:30:26.647Z"
+  },
+  {
+    "id": "version-508CO0000000360_20261201_000000000000000",
+    "lawId": "law-508CO0000000360",
+    "versionLabel": "制定時",
+    "amendmentLawNumber": null,
+    "amendmentLawTitle": null,
+    "promulgatedAt": "2026-11-27",
+    "enforcedAt": "2026-12-01",
+    "current": true,
+    "sourceUrl": "https://laws.e-gov.go.jp/law/508CO0000000360",
+    "createdAt": "2026-12-10T09:11:46.783Z"
   },
   {
     "id": "version-508M60000002016_20261001_000000000000000",
@@ -4054,6 +4078,18 @@
     "current": true,
     "sourceUrl": "https://laws.e-gov.go.jp/law/508M60000110002",
     "createdAt": "2026-07-07T00:35:39.816Z"
+  },
+  {
+    "id": "version-508M60000200076_20261201_000000000000000",
+    "lawId": "law-508M60000200076",
+    "versionLabel": "制定時",
+    "amendmentLawNumber": null,
+    "amendmentLawTitle": null,
+    "promulgatedAt": "2026-11-30",
+    "enforcedAt": "2026-12-01",
+    "current": true,
+    "sourceUrl": "https://laws.e-gov.go.jp/law/508M60000200076",
+    "createdAt": "2026-12-10T09:11:46.784Z"
   },
   {
     "id": "version-508M60000240004_20270401_000000000000000",
