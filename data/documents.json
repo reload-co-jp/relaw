@@ -498,7 +498,7 @@
     "format": "pdf",
     "source": "内閣官房",
     "createdAt": "2026-10-23T23:44:48.311Z",
-    "updatedAt": "2026-12-10T09:12:15.011Z"
+    "updatedAt": "2026-12-11T10:46:33.629Z"
   },
   {
     "id": "doc-cas-ad09f9c9329e1fe3",
@@ -710,7 +710,7 @@
     "source": "官報",
     "publishedAt": "2026-12-09",
     "createdAt": "2026-12-09T05:19:16.512Z",
-    "updatedAt": "2026-12-10T09:12:01.977Z"
+    "updatedAt": "2026-12-11T10:46:23.193Z"
   },
   {
     "id": "doc-kanpo-03e7fd119be86ace",
@@ -1116,6 +1116,16 @@
     "source": "官報",
     "publishedAt": "2026-07-24",
     "createdAt": "2026-07-24T22:03:16.531Z"
+  },
+  {
+    "id": "doc-kanpo-1b3202f71299c986",
+    "title": "指定自動車教習所等の教習の基準の細目に関する規則及び指定自動車教習所等の教習の基準の細目に関する規則の一部を改正する規則の一部を改正する規則（国家公安委二二）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261211/20261211h01847/20261211h018470006f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-11",
+    "createdAt": "2026-12-11T10:46:22.250Z"
   },
   {
     "id": "doc-kanpo-1c16643c10c49cd2",
@@ -2319,7 +2329,7 @@
     "source": "官報",
     "publishedAt": "2026-12-10",
     "createdAt": "2026-12-10T09:12:01.489Z",
-    "updatedAt": "2026-12-10T09:12:01.489Z"
+    "updatedAt": "2026-12-11T10:46:22.721Z"
   },
   {
     "id": "doc-kanpo-6ea29e0a0882f7e9",
@@ -2392,7 +2402,7 @@
     "source": "官報",
     "publishedAt": "2026-12-04",
     "createdAt": "2026-12-04T10:30:36.245Z",
-    "updatedAt": "2026-12-10T09:12:03.439Z"
+    "updatedAt": "2026-12-11T10:46:24.605Z"
   },
   {
     "id": "doc-kanpo-71cc4c2c0813b08b",
@@ -2548,6 +2558,16 @@
     "publishedAt": "2026-06-30",
     "createdAt": "2026-07-07T00:36:45.475Z",
     "updatedAt": "2026-07-08T22:04:49.166Z"
+  },
+  {
+    "id": "doc-kanpo-7fc1ca912872dc0d",
+    "title": "商標法施行規則の一部を改正する省令（経済産業八八）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261211/20261211h01847/20261211h018470004f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-11",
+    "createdAt": "2026-12-11T10:46:22.250Z"
   },
   {
     "id": "doc-kanpo-81a44bbcf8cefcc8",
@@ -3442,6 +3462,16 @@
     "updatedAt": "2026-08-16T21:17:35.614Z"
   },
   {
+    "id": "doc-kanpo-bcf248b5f642b448",
+    "title": "労働者災害補償保険法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令（三七六）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261211/20261211h01847/20261211h018470003f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-11",
+    "createdAt": "2026-12-11T10:46:22.249Z"
+  },
+  {
     "id": "doc-kanpo-bd20e63c64932dc0",
     "title": "中小企業信用保険法施行規則の一部を改正する省令（経済産業八四）",
     "type": "kanpo",
@@ -3723,7 +3753,17 @@
     "source": "官報",
     "publishedAt": "2026-12-09",
     "createdAt": "2026-12-09T05:19:16.512Z",
-    "updatedAt": "2026-12-10T09:12:01.977Z"
+    "updatedAt": "2026-12-11T10:46:23.193Z"
+  },
+  {
+    "id": "doc-kanpo-ce0eb31980c22d9b",
+    "title": "高圧ガス保安法等の一部を改正する法律の一部の施行に伴う関係政令の整理等に関する政令（三七五）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261211/20261211h01847/20261211h018470002f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-11",
+    "createdAt": "2026-12-11T10:46:22.249Z"
   },
   {
     "id": "doc-kanpo-ce1e79f6cef6aadf",
@@ -4322,6 +4362,16 @@
     "publishedAt": "2026-07-31",
     "createdAt": "2026-07-31T22:03:58.764Z",
     "updatedAt": "2026-08-11T21:43:23.538Z"
+  },
+  {
+    "id": "doc-kanpo-ea666fcab1af8581",
+    "title": "経済産業省関係産業競争力強化法施行規則の一部を改正する省令（同八九）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261211/20261211h01847/20261211h018470005f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-11",
+    "createdAt": "2026-12-11T10:46:22.250Z"
   },
   {
     "id": "doc-kanpo-eb40fc5c5af7712f",
@@ -8773,6 +8823,16 @@
     "createdAt": "2026-12-03T20:53:06.989Z"
   },
   {
+    "id": "doc-sangiin-3756cdd941d2baad",
+    "billId": "bill-222-shugiin-c510f5a58fc7a0ff",
+    "title": "成立法律",
+    "type": "result",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/s0802220112220.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-11T10:48:03.547Z"
+  },
+  {
     "id": "doc-sangiin-379c3b00a2b18c51",
     "billId": "bill-221-shugiin-0b8a8c7f0619dce1",
     "title": "議案要旨",
@@ -9201,6 +9261,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:49:14.584Z"
+  },
+  {
+    "id": "doc-sangiin-4969563870960652",
+    "billId": "bill-222-sangiin-8804df8bf3434c4b",
+    "title": "成立法律",
+    "type": "result",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/s0802220152220.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-11T10:48:05.210Z"
   },
   {
     "id": "doc-sangiin-4b2d8cf2e2e5f873",
@@ -11844,6 +11914,16 @@
     "createdAt": "2026-07-07T04:48:50.661Z"
   },
   {
+    "id": "doc-sangiin-c76a13cd79e649ca",
+    "billId": "bill-222-shugiin-3dc68adcad738b86",
+    "title": "成立法律",
+    "type": "result",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/s0802220122220.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-11T10:48:03.972Z"
+  },
+  {
     "id": "doc-sangiin-c778371c9cfe409b",
     "billId": "bill-221-shugiin-571a71dccedfd753",
     "title": "成立法律",
@@ -11992,6 +12072,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:49:21.852Z"
+  },
+  {
+    "id": "doc-sangiin-ce27a47b836fbe59",
+    "billId": "bill-222-sangiin-de3e1103ad32d3f2",
+    "title": "提出法律案",
+    "type": "bill_text",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/t1002220142220.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-11T10:48:25.176Z"
   },
   {
     "id": "doc-sangiin-cee174175647b275",

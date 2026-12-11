@@ -460,6 +460,28 @@
     "updatedAt": "2026-11-06T01:24:12.861Z"
   },
   {
+    "id": "pc-120260030",
+    "title": "「犯罪被害者等給付金の支給等による犯罪被害者等の支援に関する法律施行令の一部を改正する政令案」に対する意見の募集について",
+    "ministry": "警察庁",
+    "status": "open",
+    "startAt": "2026-12-11",
+    "endAt": "2027-01-10",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=120260030&Mode=0",
+    "createdAt": "2026-12-11T10:49:06.087Z",
+    "updatedAt": "2026-12-11T10:49:06.087Z"
+  },
+  {
+    "id": "pc-120260031",
+    "title": "「犯罪被害給付制度事務処理要領の改正案」に対する意見の募集について",
+    "ministry": "警察庁",
+    "status": "open",
+    "startAt": "2026-12-11",
+    "endAt": "2027-01-10",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=120260031&Mode=0",
+    "createdAt": "2026-12-11T10:49:06.087Z",
+    "updatedAt": "2026-12-11T10:49:06.087Z"
+  },
+  {
     "id": "pc-141000231",
     "title": "児童福祉法施行規則及びこども家庭庁の所管する法律の規定に基づく立入検査等の際に携帯する職員の身分を示す証明書の様式の特例に関する内閣府令の一部を改正する内閣府令案に関する御意見の募集について",
     "ministry": "こども家庭庁",
@@ -627,6 +649,17 @@
     "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=141000249&Mode=0",
     "createdAt": "2026-12-04T10:33:09.783Z",
     "updatedAt": "2026-12-04T10:33:09.783Z"
+  },
+  {
+    "id": "pc-141000250",
+    "title": "児童手当システムに関して内閣総理大臣が定める機能要件の標準の細目並びに実装区分及び適合基準日並びに帳票要件の標準の実装区分及び適合基準日並びに書面の出力に際し必要な事項及び内閣総理大臣が認める地方公共団体の児童手当システムに係る機能要件の標準又は帳票要件の標準の経過措置及び内閣総理大臣が認める地方公共団体の一部を改正する告示(案）に関する御意見の募集について",
+    "ministry": "こども家庭庁",
+    "status": "open",
+    "startAt": "2026-12-10",
+    "endAt": "2026-12-24",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=141000250&Mode=0",
+    "createdAt": "2026-12-11T10:49:06.088Z",
+    "updatedAt": "2026-12-11T10:49:06.088Z"
   },
   {
     "id": "pc-145210712",
@@ -1733,6 +1766,17 @@
     "updatedAt": "2026-11-14T01:19:18.492Z"
   },
   {
+    "id": "pc-155260732",
+    "title": "特定個人情報保護評価書（全項目評価書）（案）に対する意見募集について",
+    "ministry": "国土交通省",
+    "status": "open",
+    "startAt": "2026-12-10",
+    "endAt": "2027-01-09",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155260732&Mode=0",
+    "createdAt": "2026-12-11T10:49:06.088Z",
+    "updatedAt": "2026-12-11T10:49:06.088Z"
+  },
+  {
     "id": "pc-155260814",
     "title": "筑波観光鉄道株式会社の鉄道事業の旅客運賃上限変更認可申請について",
     "ministry": "国土交通省",
@@ -2505,6 +2549,18 @@
     "billId": "bill-221-shugiin-7dcb74ca384a6d94",
     "createdAt": "2026-11-03T02:47:44.817Z",
     "updatedAt": "2026-11-03T02:47:44.817Z"
+  },
+  {
+    "id": "pc-185001518",
+    "title": "学校教育法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令案に対する意見募集について",
+    "ministry": "文部科学省",
+    "status": "open",
+    "startAt": "2026-12-11",
+    "endAt": "2027-01-11",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=185001518&Mode=0",
+    "billId": "bill-221-shugiin-571a71dccedfd753",
+    "createdAt": "2026-12-11T10:49:06.088Z",
+    "updatedAt": "2026-12-11T10:49:06.088Z"
   },
   {
     "id": "pc-195260024",
@@ -5189,6 +5245,28 @@
     "updatedAt": "2026-12-09T05:21:53.842Z"
   },
   {
+    "id": "pc-495260298",
+    "title": "生活保護システム及びレセプト管理システムに関して厚生労働大臣が定める機能要件の標準の細目並びに実装区分及び適合基準日並びに帳票要件の標準の細目並びに実装区分及び適合基準日その他書面の出力に際し必要な事項の一部を改正する件について",
+    "ministry": "厚生労働省",
+    "status": "open",
+    "startAt": "2026-12-11",
+    "endAt": "2027-01-13",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260298&Mode=0",
+    "createdAt": "2026-12-11T10:49:06.088Z",
+    "updatedAt": "2026-12-11T10:49:06.088Z"
+  },
+  {
+    "id": "pc-495260300",
+    "title": "健康保険法施行規則の一部を改正する省令案及び健康保険法施行規則附則第一条の十一の規定により読み替えられた同令第百三十五条の二の二第二項第一号及び第百三十五条の七第一号イの規定に基づき厚生労働大臣が定める額（案）について（概要）",
+    "ministry": "厚生労働省",
+    "status": "open",
+    "startAt": "2026-12-10",
+    "endAt": "2027-01-09",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260300&Mode=0",
+    "createdAt": "2026-12-11T10:49:06.088Z",
+    "updatedAt": "2026-12-11T10:49:06.088Z"
+  },
+  {
     "id": "pc-550004376",
     "title": "農業信用保証保険法施行規則の一部を改正する命令案についての意見・情報の募集について",
     "ministry": "農林水産省",
@@ -6559,6 +6637,16 @@
     "updatedAt": "2026-12-05T02:48:00.273Z"
   },
   {
+    "id": "pc-595320128",
+    "title": "旧簡易ガスみなしガス小売事業者の指定旧供給地点の指定の解除（近畿経済産業局所管分）（令和８年１１月報告分）に対する意見公募要領",
+    "status": "open",
+    "startAt": "2026-12-11",
+    "endAt": "2027-01-11",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320128&Mode=0",
+    "createdAt": "2026-12-11T10:49:06.087Z",
+    "updatedAt": "2026-12-11T10:49:06.087Z"
+  },
+  {
     "id": "pc-595320129",
     "title": "デジタルガバナンス・コード4.0～AI時代における企業価値向上に向けて～（案）に対する意見公募要領について",
     "ministry": "経済産業省",
@@ -6568,6 +6656,28 @@
     "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320129&Mode=0",
     "createdAt": "2026-12-10T09:14:49.131Z",
     "updatedAt": "2026-12-10T09:14:49.131Z"
+  },
+  {
+    "id": "pc-595320130",
+    "title": "経済連携協定に基づく特定原産地証明書の発給等に関する法律施行令の一部を改正する政令案に対する意見募集について",
+    "ministry": "経済産業省",
+    "status": "open",
+    "startAt": "2026-12-11",
+    "endAt": "2027-01-11",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320130&Mode=0",
+    "createdAt": "2026-12-11T10:49:06.088Z",
+    "updatedAt": "2026-12-11T10:49:06.088Z"
+  },
+  {
+    "id": "pc-595320133",
+    "title": "J－クレジット制度文書の改定案に対する意見の募集について",
+    "ministry": "経済産業省",
+    "status": "open",
+    "startAt": "2026-12-10",
+    "endAt": "2026-12-24",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320133&Mode=0",
+    "createdAt": "2026-12-11T10:49:06.088Z",
+    "updatedAt": "2026-12-11T10:49:06.088Z"
   },
   {
     "id": "pc-620226018",
