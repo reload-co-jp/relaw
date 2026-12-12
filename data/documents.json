@@ -498,7 +498,7 @@
     "format": "pdf",
     "source": "内閣官房",
     "createdAt": "2026-10-23T23:44:48.311Z",
-    "updatedAt": "2026-12-11T10:46:33.629Z"
+    "updatedAt": "2026-12-12T10:52:52.658Z"
   },
   {
     "id": "doc-cas-ad09f9c9329e1fe3",
@@ -710,7 +710,7 @@
     "source": "官報",
     "publishedAt": "2026-12-09",
     "createdAt": "2026-12-09T05:19:16.512Z",
-    "updatedAt": "2026-12-11T10:46:23.193Z"
+    "updatedAt": "2026-12-12T10:52:43.281Z"
   },
   {
     "id": "doc-kanpo-03e7fd119be86ace",
@@ -2329,7 +2329,7 @@
     "source": "官報",
     "publishedAt": "2026-12-10",
     "createdAt": "2026-12-10T09:12:01.489Z",
-    "updatedAt": "2026-12-11T10:46:22.721Z"
+    "updatedAt": "2026-12-12T10:52:42.854Z"
   },
   {
     "id": "doc-kanpo-6ea29e0a0882f7e9",
@@ -2402,7 +2402,7 @@
     "source": "官報",
     "publishedAt": "2026-12-04",
     "createdAt": "2026-12-04T10:30:36.245Z",
-    "updatedAt": "2026-12-11T10:46:24.605Z"
+    "updatedAt": "2026-12-12T10:52:44.557Z"
   },
   {
     "id": "doc-kanpo-71cc4c2c0813b08b",
@@ -3753,7 +3753,7 @@
     "source": "官報",
     "publishedAt": "2026-12-09",
     "createdAt": "2026-12-09T05:19:16.512Z",
-    "updatedAt": "2026-12-11T10:46:23.193Z"
+    "updatedAt": "2026-12-12T10:52:43.281Z"
   },
   {
     "id": "doc-kanpo-ce0eb31980c22d9b",
@@ -5556,6 +5556,17 @@
     "createdAt": "2026-07-07T00:38:01.714Z"
   },
   {
+    "id": "doc-kokkai-3ae1cf83a3bceb15",
+    "billId": "bill-221-shugiin-738becd622201f8c",
+    "title": "第222回国会 衆議院 政治改革に関する特別委員会 第5号 (2026-11-17)",
+    "type": "minutes",
+    "url": "https://kokkai.ndl.go.jp/txt/122204575X00520261117",
+    "format": "html",
+    "source": "国会会議録検索システム",
+    "publishedAt": "2026-11-17",
+    "createdAt": "2026-12-12T10:54:24.285Z"
+  },
+  {
     "id": "doc-kokkai-3bf5eb1b0c8c1148",
     "billId": "bill-221-shugiin-426ee0047ccd63e6",
     "title": "第222回国会 衆議院 総務委員会 第1号 (2026-10-22)",
@@ -6049,6 +6060,17 @@
     "source": "国会会議録検索システム",
     "publishedAt": "2026-10-21",
     "createdAt": "2026-10-31T00:24:30.213Z"
+  },
+  {
+    "id": "doc-kokkai-5e16ef7bd67bdf47",
+    "billId": "bill-221-shugiin-bcf1f1dc9f4a1fa1",
+    "title": "第222回国会 衆議院 政治改革に関する特別委員会 第4号 (2026-11-13)",
+    "type": "minutes",
+    "url": "https://kokkai.ndl.go.jp/txt/122204575X00420261113",
+    "format": "html",
+    "source": "国会会議録検索システム",
+    "publishedAt": "2026-11-13",
+    "createdAt": "2026-12-12T10:54:28.071Z"
   },
   {
     "id": "doc-kokkai-5f6b0492c4fd48b0",
@@ -7591,6 +7613,17 @@
     "createdAt": "2026-08-27T00:29:59.397Z"
   },
   {
+    "id": "doc-kokkai-fea96f0ae755dbcd",
+    "billId": "bill-222-shugiin-978379fe3ca88d89",
+    "title": "第222回国会 衆議院 政治改革に関する特別委員会 第5号 (2026-11-17)",
+    "type": "minutes",
+    "url": "https://kokkai.ndl.go.jp/txt/122204575X00520261117",
+    "format": "html",
+    "source": "国会会議録検索システム",
+    "publishedAt": "2026-11-17",
+    "createdAt": "2026-12-12T10:54:45.849Z"
+  },
+  {
     "id": "doc-sangiin-0194c7e7eb4cb4ae",
     "billId": "bill-219-shugiin-ed456e1fb6bc8d63",
     "title": "議案要旨",
@@ -7619,6 +7652,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:48:28.514Z"
+  },
+  {
+    "id": "doc-sangiin-0439c8c4d05936eb",
+    "billId": "bill-222-cas-401e58fe20de6075",
+    "title": "議案要旨",
+    "type": "summary",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/580222190.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-12T10:54:02.517Z"
   },
   {
     "id": "doc-sangiin-04462c0bc9c9751b",
@@ -7960,6 +8003,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:49:20.404Z"
+  },
+  {
+    "id": "doc-sangiin-10badd3464d5d31c",
+    "billId": "bill-222-shugiin-c2eb98d39746bd2c",
+    "title": "議案要旨",
+    "type": "summary",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/59022240.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-12T10:54:04.341Z"
   },
   {
     "id": "doc-sangiin-10be7781d91441e6",
@@ -9163,6 +9216,16 @@
     "createdAt": "2026-11-26T03:23:46.568Z"
   },
   {
+    "id": "doc-sangiin-455b33376a6866aa",
+    "billId": "bill-222-cas-0f2cf1a7f7ef3b3a",
+    "title": "議案要旨",
+    "type": "summary",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/580222200.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-12T10:54:02.822Z"
+  },
+  {
     "id": "doc-sangiin-455f305b5bcd6938",
     "billId": "bill-221-shugiin-0c41b35e8e33dd19",
     "title": "提出法律案",
@@ -9973,6 +10036,16 @@
     "createdAt": "2026-07-07T04:49:11.898Z"
   },
   {
+    "id": "doc-sangiin-69fb44071e601bb0",
+    "billId": "bill-222-sangiin-dc1da4a58422661c",
+    "title": "議案要旨",
+    "type": "summary",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/580222170.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-12T10:54:01.906Z"
+  },
+  {
     "id": "doc-sangiin-6af1746b3c6ef70a",
     "billId": "bill-219-shugiin-5a5ec28fa0326c09",
     "title": "衆議院厚生労働委員会の修正案（可決）",
@@ -10311,6 +10384,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:49:16.021Z"
+  },
+  {
+    "id": "doc-sangiin-7f0d74a6d1daa379",
+    "billId": "bill-222-sangiin-054775081ea50f13",
+    "title": "議案要旨",
+    "type": "summary",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/580222180.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-12T10:54:02.211Z"
   },
   {
     "id": "doc-sangiin-7f480066a562d74f",
@@ -12532,6 +12615,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:49:30.137Z"
+  },
+  {
+    "id": "doc-sangiin-e56cfc49dd4f5ff4",
+    "billId": "bill-222-shugiin-610d548176f67d68",
+    "title": "議案要旨",
+    "type": "summary",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/59022250.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-12T10:54:04.647Z"
   },
   {
     "id": "doc-sangiin-e5783bc070843771",

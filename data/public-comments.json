@@ -2032,6 +2032,17 @@
     "updatedAt": "2026-11-21T02:00:22.412Z"
   },
   {
+    "id": "pc-155260942",
+    "title": "道路運送車両法施行規則の一部を改正する省令案に関する意見募集について",
+    "ministry": "国土交通省",
+    "status": "open",
+    "startAt": "2026-12-11",
+    "endAt": "2027-01-11",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155260942&Mode=0",
+    "createdAt": "2026-12-12T10:54:46.362Z",
+    "updatedAt": "2026-12-12T10:54:46.362Z"
+  },
+  {
     "id": "pc-155261027",
     "title": "「船員法施行規則等の一部を改正する省令案」に関する意見募集について",
     "ministry": "国土交通省",
@@ -3606,6 +3617,19 @@
     "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=300080360&Mode=0",
     "createdAt": "2026-12-01T09:45:42.350Z",
     "updatedAt": "2026-12-01T09:45:42.350Z"
+  },
+  {
+    "id": "pc-300080361",
+    "title": "「譲渡担保契約及び所有権留保契約に関する法律及び譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律の施行に伴う関係政令の整備等に関する政令案」に関する意見募集について",
+    "ministry": "法務省",
+    "status": "open",
+    "startAt": "2026-12-12",
+    "endAt": "2027-01-12",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=300080361&Mode=0",
+    "lawId": "law-507AC0000000056",
+    "relatedLawTitle": "譲渡担保契約及び所有権留保契約に関する法律",
+    "createdAt": "2026-12-12T10:54:46.361Z",
+    "updatedAt": "2026-12-12T10:54:46.361Z"
   },
   {
     "id": "pc-300090077",
@@ -5212,6 +5236,17 @@
     "updatedAt": "2026-12-08T07:01:33.783Z"
   },
   {
+    "id": "pc-495260288",
+    "title": "指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令案に関する意見募集について",
+    "ministry": "厚生労働省",
+    "status": "open",
+    "startAt": "2026-12-11",
+    "endAt": "2027-01-10",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260288&Mode=0",
+    "createdAt": "2026-12-12T10:54:46.362Z",
+    "updatedAt": "2026-12-12T10:54:46.362Z"
+  },
+  {
     "id": "pc-495260289",
     "title": "食品衛生法施行規則に係る情報通信技術を活用した行政の推進等に関する省令案に関する御意見の募集について",
     "ministry": "厚生労働省",
@@ -5256,6 +5291,17 @@
     "updatedAt": "2026-12-11T10:49:06.088Z"
   },
   {
+    "id": "pc-495260299",
+    "title": "指定登録施設介護支援等の事業の人員及び運営並びに指定登録施設介護予防支援等に係る介護予防のための効果的な支援の方法に関する基準（仮称）案に関する御意見の募集について",
+    "ministry": "厚生労働省",
+    "status": "open",
+    "startAt": "2026-12-11",
+    "endAt": "2027-01-10",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260299&Mode=0",
+    "createdAt": "2026-12-12T10:54:46.362Z",
+    "updatedAt": "2026-12-12T10:54:46.362Z"
+  },
+  {
     "id": "pc-495260300",
     "title": "健康保険法施行規則の一部を改正する省令案及び健康保険法施行規則附則第一条の十一の規定により読み替えられた同令第百三十五条の二の二第二項第一号及び第百三十五条の七第一号イの規定に基づき厚生労働大臣が定める額（案）について（概要）",
     "ministry": "厚生労働省",
@@ -5265,6 +5311,17 @@
     "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260300&Mode=0",
     "createdAt": "2026-12-11T10:49:06.088Z",
     "updatedAt": "2026-12-11T10:49:06.088Z"
+  },
+  {
+    "id": "pc-495260301",
+    "title": "高齢者の医療の確保に関する法律による保険者の前期高齢者交付金等の額の算定等に関する省令の一部を改正する省令案に関する意見募集について",
+    "ministry": "厚生労働省",
+    "status": "open",
+    "startAt": "2026-12-11",
+    "endAt": "2027-01-11",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260301&Mode=0",
+    "createdAt": "2026-12-12T10:54:46.362Z",
+    "updatedAt": "2026-12-12T10:54:46.362Z"
   },
   {
     "id": "pc-550004376",
@@ -6669,6 +6726,17 @@
     "updatedAt": "2026-12-11T10:49:06.088Z"
   },
   {
+    "id": "pc-595320131",
+    "title": "発電用火力設備の技術基準の解釈の一部を改正する規程",
+    "ministry": "経済産業省",
+    "status": "open",
+    "startAt": "2026-12-11",
+    "endAt": "2027-01-09",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320131&Mode=0",
+    "createdAt": "2026-12-12T10:54:46.362Z",
+    "updatedAt": "2026-12-12T10:54:46.362Z"
+  },
+  {
     "id": "pc-595320133",
     "title": "J－クレジット制度文書の改定案に対する意見の募集について",
     "ministry": "経済産業省",
@@ -6922,6 +6990,18 @@
     "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=620340107&Mode=0",
     "createdAt": "2026-12-10T09:14:49.131Z",
     "updatedAt": "2026-12-10T09:14:49.131Z"
+  },
+  {
+    "id": "pc-620340108",
+    "title": "「電気事業法に基づく経済産業大臣の処分に係る審査基準等の一部を改正する訓令​（案）」に対する意見の募集について",
+    "ministry": "資源エネルギー庁",
+    "status": "open",
+    "startAt": "2026-12-11",
+    "endAt": "2027-01-10",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=620340108&Mode=0",
+    "billId": "bill-221-shugiin-507b23f3c61af710",
+    "createdAt": "2026-12-12T10:54:46.362Z",
+    "updatedAt": "2026-12-12T10:54:46.362Z"
   },
   {
     "id": "pc-630300000",
