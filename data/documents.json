@@ -498,7 +498,7 @@
     "format": "pdf",
     "source": "内閣官房",
     "createdAt": "2026-10-23T23:44:48.311Z",
-    "updatedAt": "2026-12-14T09:21:15.297Z"
+    "updatedAt": "2026-12-15T15:16:03.367Z"
   },
   {
     "id": "doc-cas-ad09f9c9329e1fe3",
@@ -710,7 +710,7 @@
     "source": "官報",
     "publishedAt": "2026-12-09",
     "createdAt": "2026-12-09T05:19:16.512Z",
-    "updatedAt": "2026-12-14T09:21:05.505Z"
+    "updatedAt": "2026-12-15T15:15:54.445Z"
   },
   {
     "id": "doc-kanpo-03e7fd119be86ace",
@@ -1197,6 +1197,16 @@
     "source": "官報",
     "publishedAt": "2026-06-30",
     "createdAt": "2026-07-07T00:36:45.475Z"
+  },
+  {
+    "id": "doc-kanpo-207b947b38790e1d",
+    "title": "飼料及び飼料添加物の成分規格等に関する省令の一部を改正する省令（農林水産七七）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261215/20261215g00270/20261215g002700005f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-15",
+    "createdAt": "2026-12-15T15:15:52.361Z"
   },
   {
     "id": "doc-kanpo-209bfaa04a3929c4",
@@ -2339,7 +2349,7 @@
     "source": "官報",
     "publishedAt": "2026-12-10",
     "createdAt": "2026-12-10T09:12:01.489Z",
-    "updatedAt": "2026-12-14T09:21:05.040Z"
+    "updatedAt": "2026-12-15T15:15:53.924Z"
   },
   {
     "id": "doc-kanpo-6ea29e0a0882f7e9",
@@ -2980,6 +2990,16 @@
     "source": "官報",
     "publishedAt": "2026-10-20",
     "createdAt": "2026-10-20T00:06:25.379Z"
+  },
+  {
+    "id": "doc-kanpo-a03034696477dcc4",
+    "title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令（厚生労働一六二）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261215/20261215g00270/20261215g002700001f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-15",
+    "createdAt": "2026-12-15T15:15:52.361Z"
   },
   {
     "id": "doc-kanpo-a1acee33d6b9e113",
@@ -3783,7 +3803,7 @@
     "source": "官報",
     "publishedAt": "2026-12-09",
     "createdAt": "2026-12-09T05:19:16.512Z",
-    "updatedAt": "2026-12-14T09:21:05.505Z"
+    "updatedAt": "2026-12-15T15:15:54.445Z"
   },
   {
     "id": "doc-kanpo-ce0eb31980c22d9b",
@@ -7467,6 +7487,17 @@
     "createdAt": "2026-07-07T00:38:02.557Z"
   },
   {
+    "id": "doc-kokkai-ed7270889b266436",
+    "billId": "bill-222-shugiin-978379fe3ca88d89",
+    "title": "第222回国会 衆議院 政治改革に関する特別委員会 第6号 (2026-11-18)",
+    "type": "minutes",
+    "url": "https://kokkai.ndl.go.jp/txt/122204575X00620261118",
+    "format": "html",
+    "source": "国会会議録検索システム",
+    "publishedAt": "2026-11-18",
+    "createdAt": "2026-12-15T15:18:22.141Z"
+  },
+  {
     "id": "doc-kokkai-ed8f8240a67f5a8f",
     "billId": "bill-221-shugiin-3a0b7ec63fd223f5",
     "title": "第221回国会 衆議院 議院運営委員会 第28号 (2026-06-11)",
@@ -10606,6 +10637,16 @@
     "createdAt": "2026-07-07T04:49:26.429Z"
   },
   {
+    "id": "doc-sangiin-86b633f51012cd9f",
+    "billId": "bill-222-sangiin-d9cc12edd2d5182e",
+    "title": "議案要旨",
+    "type": "summary",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/510022220.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-15T15:17:45.510Z"
+  },
+  {
     "id": "doc-sangiin-875dbca0d34879ec",
     "billId": "bill-219-shugiin-cbfd5f01f7cc469a",
     "title": "提出法律案",
@@ -12307,6 +12348,16 @@
     "createdAt": "2026-07-10T22:02:51.399Z"
   },
   {
+    "id": "doc-sangiin-d1d31bf6e7fd6ba1",
+    "billId": "bill-222-shugiin-610b3412dfcc25ea",
+    "title": "議案要旨",
+    "type": "summary",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/510022230.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-15T15:17:45.899Z"
+  },
+  {
     "id": "doc-sangiin-d26c72d18fd760aa",
     "billId": "bill-221-shugiin-5151a3a6ba683d23",
     "title": "成立法律",
@@ -12605,6 +12656,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:49:24.998Z"
+  },
+  {
+    "id": "doc-sangiin-e281ff2944b3c8e8",
+    "billId": "bill-222-sangiin-8daed5a4768566d0",
+    "title": "議案要旨",
+    "type": "summary",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/510022280.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-15T15:17:47.866Z"
   },
   {
     "id": "doc-sangiin-e35019f3e6a72087",
@@ -12945,6 +13006,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-24T22:05:20.110Z"
+  },
+  {
+    "id": "doc-sangiin-f2fcd5302e968b70",
+    "billId": "bill-222-cas-d94020c8875e09ca",
+    "title": "議案要旨",
+    "type": "summary",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/58022210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-15T15:17:25.387Z"
   },
   {
     "id": "doc-sangiin-f3a859bc5f7ad283",

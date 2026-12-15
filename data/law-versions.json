@@ -3372,6 +3372,18 @@
     "createdAt": "2026-12-10T09:11:46.783Z"
   },
   {
+    "id": "version-508CO0000000362_20261127_000000000000000",
+    "lawId": "law-508CO0000000362",
+    "versionLabel": "制定時",
+    "amendmentLawNumber": null,
+    "amendmentLawTitle": null,
+    "promulgatedAt": "2026-11-27",
+    "enforcedAt": "2026-11-27",
+    "current": true,
+    "sourceUrl": "https://laws.e-gov.go.jp/law/508CO0000000362",
+    "createdAt": "2026-12-15T15:15:46.518Z"
+  },
+  {
     "id": "version-508M60000002016_20261001_000000000000000",
     "lawId": "law-508M60000002016",
     "versionLabel": "制定時",
