@@ -1,4 +1,5 @@
 import { FC } from "react"
+import { InArticleAd } from "components/elements/in-article-ad"
 import Link from "next/link"
 import {
   getBills,
@@ -148,6 +149,8 @@ const Page: FC = () => {
           }))}
         />
       </Section>
+
+      <InArticleAd />
 
       <Section
         id="public-comments"
