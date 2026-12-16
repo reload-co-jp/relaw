@@ -1,3 +1,4 @@
+import { InArticleAd } from "components/elements/in-article-ad"
 import { FC } from "react"
 import { getUpcomingLaws } from "lib/data"
 import { pageMetadata } from "lib/seo"
@@ -23,6 +24,7 @@ const Page: FC = () => {
         ]}
       />
       <Section title="施行予定の法令一覧" count={laws.length} titleAs="h1">
+        <InArticleAd />
         <LawList laws={laws} />
       </Section>
     </>

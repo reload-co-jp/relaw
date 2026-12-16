@@ -1,3 +1,4 @@
+import { InArticleAd } from "components/elements/in-article-ad"
 import { FC } from "react"
 import { getLaws } from "lib/data"
 import { Section } from "components/elements/section"
@@ -32,6 +33,7 @@ const Page: FC = () => {
           placeholder="法令名・法令番号・キーワード"
           type="law"
         />
+        <InArticleAd />
         <LawList laws={laws} />
       </Section>
     </>

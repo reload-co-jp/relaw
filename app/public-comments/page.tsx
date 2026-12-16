@@ -1,3 +1,4 @@
+import { InArticleAd } from "components/elements/in-article-ad"
 import { FC } from "react"
 import { getPublicComments } from "lib/data"
 import { Section } from "components/elements/section"
@@ -39,6 +40,7 @@ const Page: FC = () => {
           placeholder="案件名・省庁・キーワード"
           type="pc"
         />
+        <InArticleAd />
         <PublicCommentList comments={comments} />
       </Section>
     </>

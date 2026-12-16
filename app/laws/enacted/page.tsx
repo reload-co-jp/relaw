@@ -1,3 +1,4 @@
+import { InArticleAd } from "components/elements/in-article-ad"
 import { FC } from "react"
 import { getLawsByPromulgationYear } from "lib/data"
 import { lawTypeLabels } from "lib/labels"
@@ -24,6 +25,7 @@ const Page: FC = () => {
         ]}
       />
       <Section title="公布された法令一覧（年別）" titleAs="h1">
+        <InArticleAd />
         <EntryList
           entries={years.map(([year, laws]) => ({
             id: year,

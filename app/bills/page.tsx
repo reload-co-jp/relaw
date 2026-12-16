@@ -1,3 +1,4 @@
+import { InArticleAd } from "components/elements/in-article-ad"
 import { FC } from "react"
 import { getBills, getSessions } from "lib/data"
 import { Section } from "components/elements/section"
@@ -30,6 +31,7 @@ const Page: FC = () => {
           placeholder="法案名・議案番号・提出者・キーワード"
           type="bill"
         />
+        <InArticleAd />
         <BillList bills={bills} />
       </Section>
     </>
