@@ -1,3 +1,4 @@
+import { InArticleAd } from "components/elements/in-article-ad"
 import { FC } from "react"
 import { notFound } from "next/navigation"
 import { getLawsByEnforcementMonth } from "lib/data"
@@ -51,6 +52,7 @@ const Page: FC<{ params: Params }> = async ({ params }) => {
           }
         })}
       />
+      <InArticleAd />
       <LawsByType laws={laws} />
     </>
   )

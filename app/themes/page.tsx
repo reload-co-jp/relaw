@@ -1,3 +1,4 @@
+import { InArticleAd } from "components/elements/in-article-ad"
 import { FC } from "react"
 import { getBills, getLaws } from "lib/data"
 import { pageMetadata } from "lib/seo"
@@ -20,6 +21,7 @@ const Page: FC = () => {
     <>
       <Breadcrumbs items={[{ name: "テーマ別", path: "/themes/" }]} />
       <Section title="テーマ別の法令・法案一覧" titleAs="h1">
+        <InArticleAd />
         <EntryList
           entries={themes.map((theme) => ({
             id: theme.slug,

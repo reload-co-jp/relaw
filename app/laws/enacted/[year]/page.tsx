@@ -1,3 +1,4 @@
+import { InArticleAd } from "components/elements/in-article-ad"
 import { FC } from "react"
 import { notFound } from "next/navigation"
 import { getLawsByPromulgationYear } from "lib/data"
@@ -46,6 +47,7 @@ const Page: FC<{ params: Promise<{ year: string }> }> = async ({ params }) => {
           href: `/laws/enacted/${item}/`,
         }))}
       />
+      <InArticleAd />
       <LawsByType laws={laws} />
     </>
   )

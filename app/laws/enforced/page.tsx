@@ -1,3 +1,4 @@
+import { InArticleAd } from "components/elements/in-article-ad"
 import { FC } from "react"
 import { getLawsByEnforcementMonth } from "lib/data"
 import { pageMetadata } from "lib/seo"
@@ -23,6 +24,7 @@ const Page: FC = () => {
         ]}
       />
       <Section title="施行された法令一覧（月別）" titleAs="h1">
+        <InArticleAd />
         <EntryList
           entries={months.map(([key, laws]) => {
             const [year, month] = key.split("-")

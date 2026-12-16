@@ -137,6 +137,7 @@ const SessionPage: FC<{ session: number }> = ({ session }) => {
           href: `/bills/${item}/`,
         }))}
       />
+      <InArticleAd />
       {groups.map((group) => (
         <Section
           key={group.title}
