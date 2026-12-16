@@ -498,7 +498,7 @@
     "format": "pdf",
     "source": "内閣官房",
     "createdAt": "2026-10-23T23:44:48.311Z",
-    "updatedAt": "2026-12-15T15:16:03.367Z"
+    "updatedAt": "2026-12-16T09:25:50.890Z"
   },
   {
     "id": "doc-cas-ad09f9c9329e1fe3",
@@ -710,7 +710,7 @@
     "source": "官報",
     "publishedAt": "2026-12-09",
     "createdAt": "2026-12-09T05:19:16.512Z",
-    "updatedAt": "2026-12-15T15:15:54.445Z"
+    "updatedAt": "2026-12-16T09:25:42.935Z"
   },
   {
     "id": "doc-kanpo-03e7fd119be86ace",
@@ -939,6 +939,17 @@
     "source": "官報",
     "publishedAt": "2026-08-03",
     "createdAt": "2026-08-03T22:07:53.359Z"
+  },
+  {
+    "id": "doc-kanpo-13c1ccbab6418d28",
+    "title": "地域における医療及び介護の総合的な確保の促進に関する法律施行令の一部を改正する政令（三八一）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261216/20261216g00271/20261216g002710005f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-16",
+    "createdAt": "2026-12-16T09:25:40.729Z",
+    "updatedAt": "2026-12-16T09:25:40.729Z"
   },
   {
     "id": "doc-kanpo-1408dff1da229f0c",
@@ -1752,6 +1763,17 @@
     "createdAt": "2026-09-16T23:32:22.551Z"
   },
   {
+    "id": "doc-kanpo-4bae9af3e042b807",
+    "title": "冷凍保安規則等の一部を改正する省令（経済産業九二）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261216/20261216g00271/20261216g002710006f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-16",
+    "createdAt": "2026-12-16T09:25:40.729Z",
+    "updatedAt": "2026-12-16T09:25:40.729Z"
+  },
+  {
     "id": "doc-kanpo-4c44bd5216155fad",
     "title": "電気通信事業法施行規則及び第二号基礎的電気通信役務の提供に係る第二種交付金及び第二種負担金算定等規則の一部を改正する省令（同八五）",
     "type": "kanpo",
@@ -2349,7 +2371,7 @@
     "source": "官報",
     "publishedAt": "2026-12-10",
     "createdAt": "2026-12-10T09:12:01.489Z",
-    "updatedAt": "2026-12-15T15:15:53.924Z"
+    "updatedAt": "2026-12-16T09:25:42.495Z"
   },
   {
     "id": "doc-kanpo-6ea29e0a0882f7e9",
@@ -3368,6 +3390,17 @@
     "createdAt": "2026-12-02T16:34:08.782Z"
   },
   {
+    "id": "doc-kanpo-b3727c35cc8b329f",
+    "title": "公益通報者保護法別表第八号の法律を定める政令の一部を改正する政令（三七八）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261216/20261216g00271/20261216g002710004f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-16",
+    "createdAt": "2026-12-16T09:25:40.728Z",
+    "updatedAt": "2026-12-16T09:25:40.729Z"
+  },
+  {
     "id": "doc-kanpo-b5347c0351cdf802",
     "title": "建築基準法施行規則の一部を改正する省令（国土交通八五）",
     "type": "kanpo",
@@ -3420,6 +3453,16 @@
     "updatedAt": "2026-08-05T22:11:33.446Z"
   },
   {
+    "id": "doc-kanpo-b6f86f69b4862066",
+    "title": "下水道法第四十条第二項の規定により地方環境事務所長に委任する権限を定める省令の一部を改正する省令の一部を改正する省令（同三二）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261216/20261216h01850/20261216h018500002f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-16",
+    "createdAt": "2026-12-16T09:25:40.728Z"
+  },
+  {
     "id": "doc-kanpo-b7ace23d7d72f94b",
     "title": "溶融亜鉛めっき鋼帯及び鋼板に対して課する暫定的な不当廉売関税に関する政令（二五四）",
     "type": "kanpo",
@@ -3469,6 +3512,17 @@
     "source": "官報",
     "publishedAt": "2026-06-30",
     "createdAt": "2026-07-07T00:36:45.475Z"
+  },
+  {
+    "id": "doc-kanpo-bafe3776de2c242d",
+    "title": "下水道法第四十条第二項の規定により地方環境局長に委任する権限を定める省令の一部を改正する省令（環境三一）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261216/20261216h01850/20261216h018500001f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-16",
+    "createdAt": "2026-12-16T09:25:40.728Z",
+    "updatedAt": "2026-12-16T09:25:40.728Z"
   },
   {
     "id": "doc-kanpo-bb05a2788ee74b7e",
@@ -3803,7 +3857,7 @@
     "source": "官報",
     "publishedAt": "2026-12-09",
     "createdAt": "2026-12-09T05:19:16.512Z",
-    "updatedAt": "2026-12-15T15:15:54.445Z"
+    "updatedAt": "2026-12-16T09:25:42.935Z"
   },
   {
     "id": "doc-kanpo-ce0eb31980c22d9b",
@@ -3937,6 +3991,16 @@
     "source": "官報",
     "publishedAt": "2026-08-04",
     "createdAt": "2026-08-04T22:09:52.704Z"
+  },
+  {
+    "id": "doc-kanpo-d4368547bb3ac93c",
+    "title": "独立行政法人エネルギー・金属鉱物資源機構法の一部を改正する法律（九四）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261216/20261216g00271/20261216g002710002f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-16",
+    "createdAt": "2026-12-16T09:25:40.728Z"
   },
   {
     "id": "doc-kanpo-d46f3293d95675e4",
