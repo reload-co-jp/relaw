@@ -2,6 +2,7 @@ import { FC } from "react"
 import { notFound } from "next/navigation"
 import { getBills, getLaws } from "lib/data"
 import { absoluteUrl, pageMetadata } from "lib/seo"
+import { InArticleAd } from "components/elements/in-article-ad"
 import { WatchButton } from "components/elements/watch-button"
 import { getTheme, getThemeItems, themes } from "lib/themes"
 import { Breadcrumbs, LinkChips } from "components/elements/breadcrumbs"
@@ -90,6 +91,7 @@ const Page: FC<{ params: Params }> = async ({ params }) => {
         <EmptyMessage>該当する法令・法案なし</EmptyMessage>
       )}
       <LawsByType laws={laws} suffix={`（${theme.name}）`} />
+      {(laws.length > 0 || bills.length > 0) && <InArticleAd />}
       {bills.length > 0 && (
         <Section title={`${theme.name}に関する法案`} count={bills.length}>
           <BillList bills={bills} />
