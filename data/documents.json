@@ -498,7 +498,7 @@
     "format": "pdf",
     "source": "内閣官房",
     "createdAt": "2026-10-23T23:44:48.311Z",
-    "updatedAt": "2026-12-16T09:25:50.890Z"
+    "updatedAt": "2026-12-17T01:42:26.136Z"
   },
   {
     "id": "doc-cas-ad09f9c9329e1fe3",
@@ -710,7 +710,7 @@
     "source": "官報",
     "publishedAt": "2026-12-09",
     "createdAt": "2026-12-09T05:19:16.512Z",
-    "updatedAt": "2026-12-16T09:25:42.935Z"
+    "updatedAt": "2026-12-17T01:42:18.154Z"
   },
   {
     "id": "doc-kanpo-03e7fd119be86ace",
@@ -949,7 +949,7 @@
     "source": "官報",
     "publishedAt": "2026-12-16",
     "createdAt": "2026-12-16T09:25:40.729Z",
-    "updatedAt": "2026-12-16T09:25:40.729Z"
+    "updatedAt": "2026-12-17T01:42:15.763Z"
   },
   {
     "id": "doc-kanpo-1408dff1da229f0c",
@@ -1053,6 +1053,16 @@
     "source": "官報",
     "publishedAt": "2026-09-18",
     "createdAt": "2026-09-18T23:00:47.240Z"
+  },
+  {
+    "id": "doc-kanpo-16a31b7d1fbc49cf",
+    "title": "酒税の保全及び酒類業組合等に関する法律施行規則の一部を改正する省令（財務六七）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261217/20261217h01851/20261217h018510002f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-17",
+    "createdAt": "2026-12-17T01:42:15.284Z"
   },
   {
     "id": "doc-kanpo-17148ca81d144784",
@@ -1771,7 +1781,7 @@
     "source": "官報",
     "publishedAt": "2026-12-16",
     "createdAt": "2026-12-16T09:25:40.729Z",
-    "updatedAt": "2026-12-16T09:25:40.729Z"
+    "updatedAt": "2026-12-17T01:42:15.763Z"
   },
   {
     "id": "doc-kanpo-4c44bd5216155fad",
@@ -2138,6 +2148,16 @@
     "createdAt": "2026-09-18T23:00:47.240Z"
   },
   {
+    "id": "doc-kanpo-60b79ec85dc729ce",
+    "title": "特別交付税に関する省令の一部を改正する省令（総務一二九）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261217/20261217g00272/20261217g002720001f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-17",
+    "createdAt": "2026-12-17T01:42:15.285Z"
+  },
+  {
     "id": "doc-kanpo-6127c3570927b114",
     "title": "裁判官の報酬等に関する法律の一部を改正する法律（八四）",
     "type": "kanpo",
@@ -2371,7 +2391,7 @@
     "source": "官報",
     "publishedAt": "2026-12-10",
     "createdAt": "2026-12-10T09:12:01.489Z",
-    "updatedAt": "2026-12-16T09:25:42.495Z"
+    "updatedAt": "2026-12-17T01:42:17.677Z"
   },
   {
     "id": "doc-kanpo-6ea29e0a0882f7e9",
@@ -3398,7 +3418,7 @@
     "source": "官報",
     "publishedAt": "2026-12-16",
     "createdAt": "2026-12-16T09:25:40.728Z",
-    "updatedAt": "2026-12-16T09:25:40.729Z"
+    "updatedAt": "2026-12-17T01:42:15.763Z"
   },
   {
     "id": "doc-kanpo-b5347c0351cdf802",
@@ -3522,7 +3542,7 @@
     "source": "官報",
     "publishedAt": "2026-12-16",
     "createdAt": "2026-12-16T09:25:40.728Z",
-    "updatedAt": "2026-12-16T09:25:40.728Z"
+    "updatedAt": "2026-12-17T01:42:15.763Z"
   },
   {
     "id": "doc-kanpo-bb05a2788ee74b7e",
@@ -3857,7 +3877,7 @@
     "source": "官報",
     "publishedAt": "2026-12-09",
     "createdAt": "2026-12-09T05:19:16.512Z",
-    "updatedAt": "2026-12-16T09:25:42.935Z"
+    "updatedAt": "2026-12-17T01:42:18.154Z"
   },
   {
     "id": "doc-kanpo-ce0eb31980c22d9b",
@@ -8080,6 +8100,16 @@
     "createdAt": "2026-07-07T04:48:49.014Z"
   },
   {
+    "id": "doc-sangiin-0f2fef9a91245b53",
+    "billId": "bill-222-sangiin-b7563f499c140ba9",
+    "title": "提出法律案",
+    "type": "bill_text",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/t1002220152220.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-17T01:44:09.937Z"
+  },
+  {
     "id": "doc-sangiin-0f5b1490b96c5868",
     "billId": "bill-221-shugiin-3bb208b3beca88ca",
     "title": "議案要旨",
@@ -9639,6 +9669,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-10-06T01:41:30.393Z"
+  },
+  {
+    "id": "doc-sangiin-50720499e7bed738",
+    "billId": "bill-221-sangiin-7ee6e626b8ad694e",
+    "title": "提出法律案",
+    "type": "bill_text",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/t0902220082220.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-17T01:43:55.815Z"
   },
   {
     "id": "doc-sangiin-507e8d98a243c766",

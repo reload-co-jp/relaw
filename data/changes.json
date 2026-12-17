@@ -1395,6 +1395,15 @@
     "detectedAt": "2026-12-10T09:14:49.140Z"
   },
   {
+    "id": "change-bill-222-shugiin-baddb61ccd1b933b-promulgatedAt-2026-12-17T01:44:41.836Z",
+    "entityType": "bill",
+    "entityId": "bill-222-shugiin-baddb61ccd1b933b",
+    "field": "promulgatedAt",
+    "before": null,
+    "after": "2026-12-16",
+    "detectedAt": "2026-12-17T01:44:41.836Z"
+  },
+  {
     "id": "change-bill-222-shugiin-baddb61ccd1b933b-status-2026-12-02T16:36:27.528Z",
     "entityType": "bill",
     "entityId": "bill-222-shugiin-baddb61ccd1b933b",
@@ -1411,6 +1420,15 @@
     "before": "passed_lower_house",
     "after": "passed_diet",
     "detectedAt": "2026-12-10T09:14:49.140Z"
+  },
+  {
+    "id": "change-bill-222-shugiin-baddb61ccd1b933b-status-2026-12-17T01:44:41.836Z",
+    "entityType": "bill",
+    "entityId": "bill-222-shugiin-baddb61ccd1b933b",
+    "field": "status",
+    "before": "passed_diet",
+    "after": "promulgated",
+    "detectedAt": "2026-12-17T01:44:41.836Z"
   },
   {
     "id": "change-bill-222-shugiin-c2eb98d39746bd2c-enactedAt-2026-12-12T10:54:46.369Z",
@@ -1557,6 +1575,15 @@
     "detectedAt": "2026-12-10T09:14:49.140Z"
   },
   {
+    "id": "change-bill-222-shugiin-cbe682b3b50d4d8e-promulgatedAt-2026-12-17T01:44:41.836Z",
+    "entityType": "bill",
+    "entityId": "bill-222-shugiin-cbe682b3b50d4d8e",
+    "field": "promulgatedAt",
+    "before": null,
+    "after": "2026-12-16",
+    "detectedAt": "2026-12-17T01:44:41.836Z"
+  },
+  {
     "id": "change-bill-222-shugiin-cbe682b3b50d4d8e-status-2026-11-25T03:59:20.087Z",
     "entityType": "bill",
     "entityId": "bill-222-shugiin-cbe682b3b50d4d8e",
@@ -1573,6 +1600,15 @@
     "before": "passed_lower_house",
     "after": "passed_diet",
     "detectedAt": "2026-12-10T09:14:49.140Z"
+  },
+  {
+    "id": "change-bill-222-shugiin-cbe682b3b50d4d8e-status-2026-12-17T01:44:41.836Z",
+    "entityType": "bill",
+    "entityId": "bill-222-shugiin-cbe682b3b50d4d8e",
+    "field": "status",
+    "before": "passed_diet",
+    "after": "promulgated",
+    "detectedAt": "2026-12-17T01:44:41.836Z"
   },
   {
     "id": "change-law-506M60000002115-title-2026-10-20T00:09:23.149Z",
