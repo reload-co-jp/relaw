@@ -47,6 +47,17 @@ import { PublicCommentList } from "components/blocks/public-comment-list"
 export const generateStaticParams = () =>
   getLaws().map((law) => ({ id: law.id }))
 
+// 同名の法令 (毎年出る同題の省令など) はタイトルが重複するため法令番号で区別する
+const duplicateTitles = (): Set<string> => {
+  const seen = new Set<string>()
+  const duplicates = new Set<string>()
+  for (const law of getLaws()) {
+    if (seen.has(law.title)) duplicates.add(law.title)
+    seen.add(law.title)
+  }
+  return duplicates
+}
+
 export const generateMetadata = async ({
   params,
 }: {
@@ -60,7 +71,11 @@ export const generateMetadata = async ({
       path: "/laws/",
     })
   return pageMetadata({
-    title: `${law.title}とは？公布日・施行日・条文・改正履歴`,
+    title: `${law.title}${
+      law.lawNumber && duplicateTitles().has(law.title)
+        ? `（${law.lawNumber}）`
+        : ""
+    }とは？公布日・施行日・条文・改正履歴`,
     description: compactText(lawDescription(law)),
     path: `/laws/${law.id}/`,
   })

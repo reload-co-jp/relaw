@@ -10,6 +10,13 @@ export const siteUrl = (
 export const absoluteUrl = (path: string): string =>
   `${siteUrl}${path.startsWith("/") ? path : `/${path}`}`
 
+export const ogImage = {
+  url: "/og.png",
+  width: 1200,
+  height: 630,
+  alt: `${siteName} — 法案・法令ライフサイクルモニタリング`,
+}
+
 export const compactText = (text: string, maxLength = 155): string => {
   const normalized = text.replace(/\s+/g, " ").trim()
   if (normalized.length <= maxLength) return normalized
@@ -38,11 +45,13 @@ export const pageMetadata = ({
       siteName,
       locale: "ja_JP",
       type: "website",
+      images: [ogImage],
     },
     twitter: {
       card: "summary_large_image",
       title: fullTitle,
       description,
+      images: [ogImage.url],
     },
   }
 }

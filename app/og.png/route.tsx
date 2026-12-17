@@ -1,12 +1,12 @@
 import { ImageResponse } from "next/og"
-import { siteName } from "lib/seo"
+import { ogImage, siteName } from "lib/seo"
 import { colors } from "lib/design"
 
+// opengraph-image.tsx は拡張子なしで静的出力され、GitHub Pages では
+// application/octet-stream として配信されるため、.png のルートで出力する
 export const dynamic = "force-static"
 
-export const alt = `${siteName} — 法案・法令ライフサイクルモニタリング`
-export const size = { width: 1200, height: 630 }
-export const contentType = "image/png"
+const size = { width: ogImage.width, height: ogImage.height }
 
 const tagline = "法案・法令ライフサイクルモニタリング"
 const stages = ["提出", "審議", "成立", "公布", "施行"]
@@ -30,7 +30,7 @@ const loadNotoSansJP = async (text: string): Promise<ArrayBuffer | null> => {
   }
 }
 
-const Image = async () => {
+export const GET = async () => {
   const fontText = `${siteName}${tagline}${stages.join("")}→`
   const fontData = await loadNotoSansJP(fontText)
   return new ImageResponse(
@@ -85,5 +85,3 @@ const Image = async () => {
     }
   )
 }
-
-export default Image
