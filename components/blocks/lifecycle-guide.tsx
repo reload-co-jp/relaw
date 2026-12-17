@@ -1,7 +1,11 @@
 import { FC } from "react"
+import Link from "next/link"
 
 const steps: [string, string][] = [
-  ["提出", "内閣や国会議員が「こういう法律を作りたい」という案を国会に出します"],
+  [
+    "提出",
+    "内閣や国会議員が「こういう法律を作りたい」という案を国会に出します",
+  ],
   [
     "審議",
     "担当の委員会で内容を詳しく検討したあと、衆議院と参議院それぞれの本会議で賛成・反対を決めます",
@@ -27,6 +31,11 @@ export const LifecycleGuide: FC = () => (
     <p className="guide-note">
       途中で反対多数になったり（否決）、会期が終わって結論が出なかったり（廃案）すると、その法案は法律になりません。
       各法案のバッジやチャートに用語の説明が表示されるので、マウスを重ねてみてください。
+      用語の詳しい意味は
+      <Link href="/glossary/" className="text-link">
+        用語集
+      </Link>
+      で確認できます。
     </p>
   </details>
 )

@@ -1,6 +1,12 @@
 import Link from "next/link"
 import Script from "next/script"
-import { siteDescription, siteName, siteUrl, websiteJsonLd } from "lib/seo"
+import {
+  ogImage,
+  siteDescription,
+  siteName,
+  siteUrl,
+  websiteJsonLd,
+} from "lib/seo"
 import { JsonLd } from "components/elements/json-ld"
 import { cssVariables } from "lib/design"
 import "./reset.css"
@@ -33,11 +39,13 @@ export const metadata = {
     siteName,
     locale: "ja_JP",
     type: "website",
+    images: [ogImage],
   },
   twitter: {
     card: "summary_large_image",
     title: siteName,
     description: siteDescription,
+    images: [ogImage.url],
   },
   formatDetection: {
     telephone: false,
@@ -51,6 +59,7 @@ const navLinks = [
   { href: "/laws/", label: "法令" },
   { href: "/public-comments/", label: "パブリックコメント" },
   { href: "/themes/", label: "テーマ" },
+  { href: "/glossary/", label: "用語集" },
   { href: "/search/", label: "検索" },
   { href: "/watchlist/", label: "ウォッチリスト" },
 ]

@@ -4,10 +4,12 @@ import {
   getDataUpdatedAt,
   getLaws,
   getLawsByEnforcementMonth,
+  getLawsByEnforcementYear,
   getLawsByPromulgationYear,
   getSessions,
 } from "lib/data"
 import { themes } from "lib/themes"
+import { glossary } from "lib/glossary"
 import { absoluteUrl } from "lib/seo"
 
 export const dynamic = "force-static"
@@ -16,6 +18,7 @@ const staticRoutes = [
   "/",
   "/bills/",
   "/gantt/",
+  "/glossary/",
   "/laws/",
   "/laws/enacted/",
   "/laws/enforced/",
@@ -29,6 +32,10 @@ const listRoutes = (): string[] => [
   ...themes.map((theme) => `/themes/${theme.slug}/`),
   ...[...getLawsByPromulgationYear().keys()].map(
     (year) => `/laws/enacted/${year}/`
+  ),
+  ...glossary.map((term) => `/glossary/${term.slug}/`),
+  ...[...getLawsByEnforcementYear().keys()].map(
+    (year) => `/laws/enforced/${year}/`
   ),
   ...[...getLawsByEnforcementMonth().keys()].map(
     (key) => `/laws/enforced/${key.replace("-", "/")}/`

@@ -10,6 +10,13 @@ export const siteUrl = (
 export const absoluteUrl = (path: string): string =>
   `${siteUrl}${path.startsWith("/") ? path : `/${path}`}`
 
+export const ogImage = {
+  url: "/og.png",
+  width: 1200,
+  height: 630,
+  alt: `${siteName} — 法案・法令ライフサイクルモニタリング`,
+}
+
 export const compactText = (text: string, maxLength = 155): string => {
   const normalized = text.replace(/\s+/g, " ").trim()
   if (normalized.length <= maxLength) return normalized
@@ -38,11 +45,13 @@ export const pageMetadata = ({
       siteName,
       locale: "ja_JP",
       type: "website",
+      images: [ogImage],
     },
     twitter: {
       card: "summary_large_image",
       title: fullTitle,
       description,
+      images: [ogImage.url],
     },
   }
 }
@@ -129,4 +138,38 @@ export const webPageJsonLd = ({
   inLanguage: "ja",
   ...(description && { description }),
   isPartOf: { "@type": "WebSite", name: siteName, url: `${siteUrl}/` },
+})
+
+export const faqPageJsonLd = (
+  faqs: { question: string; answer: string }[]
+): Record<string, unknown> => ({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((faq) => ({
+    "@type": "Question",
+    name: faq.question,
+    acceptedAnswer: { "@type": "Answer", text: faq.answer },
+  })),
+})
+
+export const definedTermJsonLd = ({
+  name,
+  description,
+  path,
+}: {
+  name: string
+  description: string
+  path: string
+}): Record<string, unknown> => ({
+  "@context": "https://schema.org",
+  "@type": "DefinedTerm",
+  name,
+  description,
+  url: absoluteUrl(path),
+  inLanguage: "ja",
+  inDefinedTermSet: {
+    "@type": "DefinedTermSet",
+    name: `${siteName} 法令用語集`,
+    url: absoluteUrl("/glossary/"),
+  },
 })

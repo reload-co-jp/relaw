@@ -1,5 +1,8 @@
 import { FC } from "react"
 import { InArticleAd } from "components/elements/in-article-ad"
+import { billStatusTermSlugs, termLinks } from "lib/glossary"
+import { billFaqs } from "lib/faq"
+import { FaqSection } from "components/elements/faq"
 import { notFound } from "next/navigation"
 import {
   getBill,
@@ -256,10 +259,21 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
         </p>
       </div>
       <LinkChips
-        links={matchThemes(bill.title).map((theme) => ({
-          label: `テーマ: ${theme.name}`,
-          href: `/themes/${theme.slug}/`,
-        }))}
+        links={[
+          ...matchThemes(bill.title).map((theme) => ({
+            label: `テーマ: ${theme.name}`,
+            href: `/themes/${theme.slug}/`,
+          })),
+          ...termLinks([
+            bill.proposerType === "cabinet"
+              ? "cabinet-bill"
+              : bill.proposerType === "representative" ||
+                  bill.proposerType === "councillor"
+                ? "member-bill"
+                : "bill",
+            billStatusTermSlugs[bill.status],
+          ]),
+        ]}
       />
       <Section title="現在の状況" id="status">
         <div className="detail-panel">
@@ -328,6 +342,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
       <Section title="審議経過・今後の予定" id="lifecycle">
         <Timeline items={timeline} />
       </Section>
+      <FaqSection faqs={billFaqs(bill, enforcementText)} />
       <Section title="関連法令" id="related">
         {!relations.enactedLaw && relations.amendedLaws.length === 0 ? (
           <EmptyMessage>公的データ上で確認できる関連法令なし</EmptyMessage>

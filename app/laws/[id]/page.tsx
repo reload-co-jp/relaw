@@ -31,6 +31,9 @@ import {
   getPurposeArticle,
 } from "lib/relations"
 import { matchThemes } from "lib/themes"
+import { lawTypeTermSlugs, termLinks } from "lib/glossary"
+import { lawFaqs } from "lib/faq"
+import { FaqSection } from "components/elements/faq"
 import { compactText, legislationJsonLd, pageMetadata } from "lib/seo"
 import { JsonLd } from "components/elements/json-ld"
 import { Badge } from "components/elements/badge"
@@ -47,6 +50,17 @@ import { PublicCommentList } from "components/blocks/public-comment-list"
 export const generateStaticParams = () =>
   getLaws().map((law) => ({ id: law.id }))
 
+// 同名の法令 (毎年出る同題の省令など) はタイトルが重複するため法令番号で区別する
+const duplicateTitles = (): Set<string> => {
+  const seen = new Set<string>()
+  const duplicates = new Set<string>()
+  for (const law of getLaws()) {
+    if (seen.has(law.title)) duplicates.add(law.title)
+    seen.add(law.title)
+  }
+  return duplicates
+}
+
 export const generateMetadata = async ({
   params,
 }: {
@@ -60,7 +74,11 @@ export const generateMetadata = async ({
       path: "/laws/",
     })
   return pageMetadata({
-    title: `${law.title}とは？公布日・施行日・条文・改正履歴`,
+    title: `${law.title}${
+      law.lawNumber && duplicateTitles().has(law.title)
+        ? `（${law.lawNumber}）`
+        : ""
+    }とは？公布日・施行日・条文・改正履歴`,
     description: compactText(lawDescription(law)),
     path: `/laws/${law.id}/`,
   })
@@ -177,10 +195,18 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
         <p className="status-note">{lawStatusDescriptions[law.status]}</p>
       </div>
       <LinkChips
-        links={matchThemes(law.title).map((theme) => ({
-          label: `テーマ: ${theme.name}`,
-          href: `/themes/${theme.slug}/`,
-        }))}
+        links={[
+          ...matchThemes(law.title).map((theme) => ({
+            label: `テーマ: ${theme.name}`,
+            href: `/themes/${theme.slug}/`,
+          })),
+          ...termLinks([
+            lawTypeTermSlugs[law.lawType],
+            "promulgation",
+            "enforcement",
+            law.title.includes("を改正する") ? "amendment" : undefined,
+          ]),
+        ]}
       />
       <Section title="現在の状況" id="status">
         <div className="detail-panel">
@@ -268,6 +294,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
       <Section title="経過・今後の予定" id="lifecycle">
         <Timeline items={lifecycle} />
       </Section>
+      <FaqSection faqs={lawFaqs(law)} />
       <Section title={`${law.title}の改正履歴`} id="history">
         {versions.length === 0 ? (
           <EmptyMessage>改正履歴なし</EmptyMessage>
