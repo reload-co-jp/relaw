@@ -59,6 +59,7 @@ const navLinks = [
   { href: "/laws/", label: "法令" },
   { href: "/public-comments/", label: "パブリックコメント" },
   { href: "/themes/", label: "テーマ" },
+  { href: "/glossary/", label: "用語集" },
   { href: "/search/", label: "検索" },
   { href: "/watchlist/", label: "ウォッチリスト" },
 ]

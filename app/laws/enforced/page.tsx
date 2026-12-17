@@ -1,8 +1,8 @@
 import { InArticleAd } from "components/elements/in-article-ad"
 import { FC } from "react"
-import { getLawsByEnforcementMonth } from "lib/data"
+import { getLawsByEnforcementMonth, getLawsByEnforcementYear } from "lib/data"
 import { pageMetadata } from "lib/seo"
-import { Breadcrumbs } from "components/elements/breadcrumbs"
+import { Breadcrumbs, LinkChips } from "components/elements/breadcrumbs"
 import { Section } from "components/elements/section"
 import { EntryList } from "components/blocks/entry-list"
 
@@ -24,6 +24,12 @@ const Page: FC = () => {
         ]}
       />
       <Section title="施行された法令一覧（月別）" titleAs="h1">
+        <LinkChips
+          links={[...getLawsByEnforcementYear().keys()].map((year) => ({
+            label: `${year}年施行の法令`,
+            href: `/laws/enforced/${year}/`,
+          }))}
+        />
         <InArticleAd />
         <EntryList
           entries={months.map(([key, laws]) => {

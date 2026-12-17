@@ -139,3 +139,37 @@ export const webPageJsonLd = ({
   ...(description && { description }),
   isPartOf: { "@type": "WebSite", name: siteName, url: `${siteUrl}/` },
 })
+
+export const faqPageJsonLd = (
+  faqs: { question: string; answer: string }[]
+): Record<string, unknown> => ({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((faq) => ({
+    "@type": "Question",
+    name: faq.question,
+    acceptedAnswer: { "@type": "Answer", text: faq.answer },
+  })),
+})
+
+export const definedTermJsonLd = ({
+  name,
+  description,
+  path,
+}: {
+  name: string
+  description: string
+  path: string
+}): Record<string, unknown> => ({
+  "@context": "https://schema.org",
+  "@type": "DefinedTerm",
+  name,
+  description,
+  url: absoluteUrl(path),
+  inLanguage: "ja",
+  inDefinedTermSet: {
+    "@type": "DefinedTermSet",
+    name: `${siteName} 法令用語集`,
+    url: absoluteUrl("/glossary/"),
+  },
+})

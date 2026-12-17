@@ -209,6 +209,18 @@ export const getLawsByEnforcementMonth = (): Map<string, Law[]> => {
   return new Map([...groups].sort(([a], [b]) => b.localeCompare(a)))
 }
 
+/** 施行日のある法令を施行年 ("2027") ごとに (施行予定を含む・新しい年順、年内は施行日順) */
+export const getLawsByEnforcementYear = (): Map<string, Law[]> => {
+  const groups = new Map<string, Law[]>()
+  for (const law of getLaws()
+    .filter((law) => law.enforcedAt)
+    .sort((a, b) => (a.enforcedAt ?? "").localeCompare(b.enforcedAt ?? ""))) {
+    const year = (law.enforcedAt as string).slice(0, 4)
+    groups.set(year, [...(groups.get(year) ?? []), law])
+  }
+  return new Map([...groups].sort(([a], [b]) => b.localeCompare(a)))
+}
+
 /** 施行日が未来の法令 (施行日の近い順) */
 export const getUpcomingLaws = (): Law[] =>
   getLaws()

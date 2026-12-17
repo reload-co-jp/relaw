@@ -36,6 +36,7 @@ const Page: FC<{ params: Params }> = async ({ params }) => {
         items={[
           { name: "法令一覧", path: "/laws/" },
           { name: "施行月別", path: "/laws/enforced/" },
+          { name: `${year}年`, path: `/laws/enforced/${year}/` },
           { name: label, path: `/laws/enforced/${year}/${month}/` },
         ]}
       />

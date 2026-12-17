@@ -31,6 +31,9 @@ import {
   getPurposeArticle,
 } from "lib/relations"
 import { matchThemes } from "lib/themes"
+import { lawTypeTermSlugs, termLinks } from "lib/glossary"
+import { lawFaqs } from "lib/faq"
+import { FaqSection } from "components/elements/faq"
 import { compactText, legislationJsonLd, pageMetadata } from "lib/seo"
 import { JsonLd } from "components/elements/json-ld"
 import { Badge } from "components/elements/badge"
@@ -192,10 +195,18 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
         <p className="status-note">{lawStatusDescriptions[law.status]}</p>
       </div>
       <LinkChips
-        links={matchThemes(law.title).map((theme) => ({
-          label: `テーマ: ${theme.name}`,
-          href: `/themes/${theme.slug}/`,
-        }))}
+        links={[
+          ...matchThemes(law.title).map((theme) => ({
+            label: `テーマ: ${theme.name}`,
+            href: `/themes/${theme.slug}/`,
+          })),
+          ...termLinks([
+            lawTypeTermSlugs[law.lawType],
+            "promulgation",
+            "enforcement",
+            law.title.includes("を改正する") ? "amendment" : undefined,
+          ]),
+        ]}
       />
       <Section title="現在の状況" id="status">
         <div className="detail-panel">
@@ -283,6 +294,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
       <Section title="経過・今後の予定" id="lifecycle">
         <Timeline items={lifecycle} />
       </Section>
+      <FaqSection faqs={lawFaqs(law)} />
       <Section title={`${law.title}の改正履歴`} id="history">
         {versions.length === 0 ? (
           <EmptyMessage>改正履歴なし</EmptyMessage>
