@@ -662,6 +662,17 @@
     "updatedAt": "2026-12-11T10:49:06.088Z"
   },
   {
+    "id": "pc-141000251",
+    "title": "児童福祉法に基づく指定通所支援の事業等の人員、設備及び運営に関する基準等の一部を改正する内閣府令案に関する御意見の募集について",
+    "ministry": "こども家庭庁",
+    "status": "open",
+    "startAt": "2026-12-17",
+    "endAt": "2027-01-15",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=141000251&Mode=0",
+    "createdAt": "2026-12-18T00:14:03.131Z",
+    "updatedAt": "2026-12-18T00:14:03.131Z"
+  },
+  {
     "id": "pc-145210712",
     "title": "電波法施行規則の一部を改正する省令案等に係る意見募集 ー公共ブロードバンド移動通信システムの周波数拡張に係る制度整備ー",
     "ministry": "総務省",
@@ -3136,6 +3147,17 @@
     "updatedAt": "2026-12-15T15:18:22.853Z"
   },
   {
+    "id": "pc-195260090",
+    "title": "「今後の土壌汚染対策の在り方について（答申案）」に関する意見募集（パブリック・コメント）について",
+    "ministry": "環境省",
+    "status": "open",
+    "startAt": "2026-12-18",
+    "endAt": "2027-01-17",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=195260090&Mode=0",
+    "createdAt": "2026-12-18T00:14:03.130Z",
+    "updatedAt": "2026-12-18T00:14:03.130Z"
+  },
+  {
     "id": "pc-198026102",
     "title": "運転責任者に係る基準等に関する規程の改正案に対する意見公募について",
     "ministry": "原子力規制庁",
@@ -3564,6 +3586,17 @@
     "updatedAt": "2026-12-07T02:17:19.252Z"
   },
   {
+    "id": "pc-235110038",
+    "title": "「食品、添加物等の規格基準の一部を改正する告示（案）」（農薬（スルホキサフロル等３品目）の残留基準の改正）に関する御意見の募集について",
+    "ministry": "消費者庁",
+    "status": "open",
+    "startAt": "2026-12-18",
+    "endAt": "2027-01-22",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235110038&Mode=0",
+    "createdAt": "2026-12-18T00:14:03.130Z",
+    "updatedAt": "2026-12-18T00:14:03.130Z"
+  },
+  {
     "id": "pc-240000127",
     "title": "個人情報の保護に関する法律施行規則第八条第三項第一号及び第二号並びに第四十四条第三項並びに行政手続における特定の個人を識別するための番号の利用等に関する法律第二十九条の四第一項及び第二項に基づく特定個人情報の漏えい等に関する報告等に関する規則第三条第三項に規定する個人情報保護委員会が別に定める場合及びその方法を定める件の一部を改正する告示（案）に関する意見募集について",
     "ministry": "個人情報保護委員会",
@@ -3718,6 +3751,17 @@
     "relatedLawTitle": "譲渡担保契約及び所有権留保契約に関する法律",
     "createdAt": "2026-12-12T10:54:46.361Z",
     "updatedAt": "2026-12-12T10:54:46.361Z"
+  },
+  {
+    "id": "pc-300080362",
+    "title": "後見登記等に関する省令の一部を改正する省令案に対する意見募集",
+    "ministry": "法務省",
+    "status": "open",
+    "startAt": "2026-12-18",
+    "endAt": "2027-01-19",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=300080362&Mode=0",
+    "createdAt": "2026-12-18T00:14:03.130Z",
+    "updatedAt": "2026-12-18T00:14:03.130Z"
   },
   {
     "id": "pc-300090077",
@@ -5368,6 +5412,39 @@
     "updatedAt": "2026-12-09T05:21:53.842Z"
   },
   {
+    "id": "pc-495260294",
+    "title": "社会福祉法施行令の一部を改正する政令案に関する御意見の募集について",
+    "ministry": "厚生労働省",
+    "status": "open",
+    "startAt": "2026-12-17",
+    "endAt": "2027-01-15",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260294&Mode=0",
+    "createdAt": "2026-12-18T00:14:03.131Z",
+    "updatedAt": "2026-12-18T00:14:03.131Z"
+  },
+  {
+    "id": "pc-495260295",
+    "title": "障害者の日常生活及び社会生活を総合的に支援するための法律に基づく指定障害福祉サービスの事業等の人員、設備及び運営に関する基準等の一部を改正する命令案について",
+    "ministry": "厚生労働省",
+    "status": "open",
+    "startAt": "2026-12-17",
+    "endAt": "2027-01-15",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260295&Mode=0",
+    "createdAt": "2026-12-18T00:14:03.131Z",
+    "updatedAt": "2026-12-18T00:14:03.131Z"
+  },
+  {
+    "id": "pc-495260296",
+    "title": "障害者の日常生活及び社会生活を総合的に支援するための法律に基づく指定障害者支援施設等の人員、設備及び運営に関する基準等の一部を改正する省令案について",
+    "ministry": "厚生労働省",
+    "status": "open",
+    "startAt": "2026-12-17",
+    "endAt": "2027-01-15",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260296&Mode=0",
+    "createdAt": "2026-12-18T00:14:03.131Z",
+    "updatedAt": "2026-12-18T00:14:03.131Z"
+  },
+  {
     "id": "pc-495260298",
     "title": "生活保護システム及びレセプト管理システムに関して厚生労働大臣が定める機能要件の標準の細目並びに実装区分及び適合基準日並びに帳票要件の標準の細目並びに実装区分及び適合基準日その他書面の出力に際し必要な事項の一部を改正する件について",
     "ministry": "厚生労働省",
@@ -6199,6 +6276,30 @@
     "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004451&Mode=0",
     "createdAt": "2026-12-15T15:18:22.852Z",
     "updatedAt": "2026-12-15T15:18:22.852Z"
+  },
+  {
+    "id": "pc-550004452",
+    "title": "種苗法施行規則の一部を改正する省令案についての意見・情報の募集について",
+    "ministry": "農林水産省",
+    "status": "open",
+    "startAt": "2026-12-18",
+    "endAt": "2027-01-18",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004452&Mode=0",
+    "billId": "bill-221-shugiin-b2e04dc4061d4a81",
+    "createdAt": "2026-12-18T00:14:03.129Z",
+    "updatedAt": "2026-12-18T00:14:03.129Z"
+  },
+  {
+    "id": "pc-550004453",
+    "title": "種苗法第二条第七項の規定に基づく重要な形質を定める件の一部を改正する告示案についての意見・情報募集について",
+    "ministry": "農林水産省",
+    "status": "open",
+    "startAt": "2026-12-18",
+    "endAt": "2027-01-18",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004453&Mode=0",
+    "billId": "bill-221-shugiin-b2e04dc4061d4a81",
+    "createdAt": "2026-12-18T00:14:03.130Z",
+    "updatedAt": "2026-12-18T00:14:03.130Z"
   },
   {
     "id": "pc-595126108",
@@ -7233,6 +7334,29 @@
     "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=630300002&Mode=0",
     "createdAt": "2026-09-18T23:03:42.933Z",
     "updatedAt": "2026-09-18T23:03:42.934Z"
+  },
+  {
+    "id": "pc-630300104",
+    "title": "「産業技術力強化法の一部を改正する法律の施行に伴う経済産業省関係省令の整備に関する省令案」に対する意見募集について",
+    "ministry": "特許庁",
+    "status": "open",
+    "startAt": "2026-12-18",
+    "endAt": "2027-01-17",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=630300104&Mode=0",
+    "billId": "bill-221-shugiin-949e8478953b2810",
+    "createdAt": "2026-12-18T00:14:03.130Z",
+    "updatedAt": "2026-12-18T00:14:03.130Z"
+  },
+  {
+    "id": "pc-630300105",
+    "title": "「内閣府・経済産業省関係経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律に基づく特許出願の非公開に関する命令の一部を改正する命令案」に対する意見募集について",
+    "ministry": "特許庁",
+    "status": "open",
+    "startAt": "2026-12-18",
+    "endAt": "2027-01-17",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=630300105&Mode=0",
+    "createdAt": "2026-12-18T00:14:03.130Z",
+    "updatedAt": "2026-12-18T00:14:03.130Z"
   },
   {
     "id": "pc-640230000",
