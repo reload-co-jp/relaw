@@ -2640,6 +2640,18 @@
     "createdAt": "2026-09-15T23:23:46.548Z"
   },
   {
+    "id": "version-508AC0000000033_20261218_508AC0000000098",
+    "lawId": "law-508AC0000000033",
+    "versionLabel": "令和八年法律第九十八号による改正",
+    "amendmentLawNumber": "令和八年法律第九十八号",
+    "amendmentLawTitle": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+    "promulgatedAt": "2026-12-18",
+    "enforcedAt": "2026-12-18",
+    "current": true,
+    "sourceUrl": "https://laws.e-gov.go.jp/law/508AC0000000033",
+    "createdAt": "2026-12-19T00:06:00.925Z"
+  },
+  {
     "id": "version-508AC0000000040_20270401_000000000000000",
     "lawId": "law-508AC0000000040",
     "versionLabel": "制定時",
@@ -2758,6 +2770,30 @@
     "current": true,
     "sourceUrl": "https://laws.e-gov.go.jp/law/508AC0000000093",
     "createdAt": "2026-12-09T05:19:05.466Z"
+  },
+  {
+    "id": "version-508AC0000000097_20261218_000000000000000",
+    "lawId": "law-508AC0000000097",
+    "versionLabel": "制定時",
+    "amendmentLawNumber": null,
+    "amendmentLawTitle": null,
+    "promulgatedAt": "2026-12-18",
+    "enforcedAt": "2026-12-18",
+    "current": true,
+    "sourceUrl": "https://laws.e-gov.go.jp/law/508AC0000000097",
+    "createdAt": "2026-12-19T00:06:00.926Z"
+  },
+  {
+    "id": "version-508AC0000000102_20261218_000000000000000",
+    "lawId": "law-508AC0000000102",
+    "versionLabel": "制定時",
+    "amendmentLawNumber": null,
+    "amendmentLawTitle": null,
+    "promulgatedAt": "2026-12-18",
+    "enforcedAt": "2026-12-18",
+    "current": true,
+    "sourceUrl": "https://laws.e-gov.go.jp/law/508AC0000000102",
+    "createdAt": "2026-12-19T00:06:00.926Z"
   },
   {
     "id": "version-508AC1000000069_20260813_000000000000000",
