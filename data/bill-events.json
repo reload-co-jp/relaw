@@ -215,7 +215,7 @@
     "description": "提出",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/220/meisai/m220090219002.htm",
     "createdAt": "2026-07-07T00:36:58.401Z",
-    "updatedAt": "2026-12-19T00:06:41.710Z"
+    "updatedAt": "2026-12-19T23:44:07.517Z"
   },
   {
     "id": "event-bill-219-sangiin-6be4b454ee392ea0-committee-decision-lower",
@@ -3526,7 +3526,7 @@
     "description": "提出",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222007.htm",
     "createdAt": "2026-07-16T22:04:28.510Z",
-    "updatedAt": "2026-12-19T00:07:45.952Z"
+    "updatedAt": "2026-12-19T23:45:23.172Z"
   },
   {
     "id": "event-bill-221-sangiin-aa450085671c87c1-expired",
@@ -4555,7 +4555,7 @@
     "description": "提出",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221100221014.htm",
     "createdAt": "2026-07-07T00:37:53.244Z",
-    "updatedAt": "2026-12-19T00:07:24.606Z"
+    "updatedAt": "2026-12-19T23:44:58.026Z"
   },
   {
     "id": "event-bill-221-shugiin-1eff17954bf8d9a4-committee-decision-upper",
@@ -4645,7 +4645,7 @@
     "description": "衆議院 政治改革に関する特別委員会に付託",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221014.htm",
     "createdAt": "2026-07-07T00:37:46.346Z",
-    "updatedAt": "2026-12-19T00:07:12.045Z"
+    "updatedAt": "2026-12-19T23:44:43.279Z"
   },
   {
     "id": "event-bill-221-shugiin-229a14dd24fc7402-expired",
@@ -4674,7 +4674,7 @@
     "description": "提出",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221100221012.htm",
     "createdAt": "2026-07-07T00:37:46.346Z",
-    "updatedAt": "2026-12-19T00:07:23.947Z"
+    "updatedAt": "2026-12-19T23:44:57.248Z"
   },
   {
     "id": "event-bill-221-shugiin-237a4a7683c70d22-committee-decision-lower",
@@ -4744,7 +4744,7 @@
     "description": "提出",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221100221018.htm",
     "createdAt": "2026-07-07T00:37:52.062Z",
-    "updatedAt": "2026-12-19T00:07:25.928Z"
+    "updatedAt": "2026-12-19T23:44:59.580Z"
   },
   {
     "id": "event-bill-221-shugiin-277efad5ec7df88c-committee-decision-lower",
@@ -8909,7 +8909,7 @@
     "description": "衆議院 法務委員会に付託",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221009.htm",
     "createdAt": "2026-07-07T00:37:45.382Z",
-    "updatedAt": "2026-12-19T00:07:10.390Z"
+    "updatedAt": "2026-12-19T23:44:41.331Z"
   },
   {
     "id": "event-bill-221-shugiin-7d0cda2f0fd926d0-committee-referral-upper",
@@ -8978,7 +8978,7 @@
     "description": "提出",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221009.htm",
     "createdAt": "2026-07-07T00:37:45.382Z",
-    "updatedAt": "2026-12-19T00:07:10.390Z"
+    "updatedAt": "2026-12-19T23:44:41.331Z"
   },
   {
     "id": "event-bill-221-shugiin-7dcb74ca384a6d94-committee-decision-lower",
@@ -13728,7 +13728,7 @@
     "description": "提出",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222010.htm",
     "createdAt": "2026-11-19T02:17:46.683Z",
-    "updatedAt": "2026-12-19T00:07:46.946Z"
+    "updatedAt": "2026-12-19T23:45:24.341Z"
   },
   {
     "id": "event-bill-222-sangiin-4ace47251fe8ed9e-committee-referral-upper",
@@ -14641,7 +14641,7 @@
     "description": "衆議院 政治改革に関する特別委員会に付託",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221014.htm",
     "createdAt": "2026-10-06T01:41:29.724Z",
-    "updatedAt": "2026-12-19T00:07:38.688Z"
+    "updatedAt": "2026-12-19T23:45:14.635Z"
   },
   {
     "id": "event-bill-222-shugiin-229a14dd24fc7402-committee-referral-upper",
@@ -14671,7 +14671,7 @@
     "description": "提出",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222009.htm",
     "createdAt": "2026-10-06T01:41:29.724Z",
-    "updatedAt": "2026-12-19T00:07:46.617Z"
+    "updatedAt": "2026-12-19T23:45:23.952Z"
   },
   {
     "id": "event-bill-222-shugiin-2c8aa1987c606e45-passed-lower",
@@ -14827,7 +14827,7 @@
     "description": "提出",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222003.htm",
     "createdAt": "2026-10-21T23:55:09.663Z",
-    "updatedAt": "2026-12-19T00:07:44.630Z"
+    "updatedAt": "2026-12-19T23:45:21.625Z"
   },
   {
     "id": "event-bill-222-shugiin-610d548176f67d68-committee-referral-upper",
