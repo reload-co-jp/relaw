@@ -498,7 +498,7 @@
     "format": "pdf",
     "source": "内閣官房",
     "createdAt": "2026-10-23T23:44:48.311Z",
-    "updatedAt": "2026-12-19T23:43:39.468Z"
+    "updatedAt": "2026-12-21T00:11:51.153Z"
   },
   {
     "id": "doc-cas-ad09f9c9329e1fe3",
@@ -949,7 +949,7 @@
     "source": "官報",
     "publishedAt": "2026-12-16",
     "createdAt": "2026-12-16T09:25:40.729Z",
-    "updatedAt": "2026-12-19T23:43:30.128Z"
+    "updatedAt": "2026-12-21T00:11:41.651Z"
   },
   {
     "id": "doc-kanpo-1408dff1da229f0c",
@@ -1416,6 +1416,16 @@
     "createdAt": "2026-09-30T00:03:53.554Z"
   },
   {
+    "id": "doc-kanpo-2dc696759b485159",
+    "title": "地方公務員災害補償法施行規則の一部を改正する省令（総務一三〇）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261221/20261221h01853/20261221h018530002f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-21",
+    "createdAt": "2026-12-21T00:11:40.238Z"
+  },
+  {
     "id": "doc-kanpo-2dd7888301b27f33",
     "title": "社会福祉士及び介護福祉士法施行令及び精神保健福祉士法施行令の一部を改正する政令（二二九）",
     "type": "kanpo",
@@ -1699,7 +1709,7 @@
     "source": "官報",
     "publishedAt": "2026-12-18",
     "createdAt": "2026-12-18T00:11:54.155Z",
-    "updatedAt": "2026-12-19T23:43:29.176Z"
+    "updatedAt": "2026-12-21T00:11:40.711Z"
   },
   {
     "id": "doc-kanpo-47f6479ab9dea4f5",
@@ -1822,7 +1832,7 @@
     "source": "官報",
     "publishedAt": "2026-12-16",
     "createdAt": "2026-12-16T09:25:40.729Z",
-    "updatedAt": "2026-12-19T23:43:30.128Z"
+    "updatedAt": "2026-12-21T00:11:41.651Z"
   },
   {
     "id": "doc-kanpo-4c44bd5216155fad",
@@ -2005,7 +2015,7 @@
     "source": "官報",
     "publishedAt": "2026-12-18",
     "createdAt": "2026-12-18T00:11:54.153Z",
-    "updatedAt": "2026-12-19T23:43:29.175Z"
+    "updatedAt": "2026-12-21T00:11:40.710Z"
   },
   {
     "id": "doc-kanpo-56fe6fae2b5e9c5d",
@@ -2046,7 +2056,7 @@
     "source": "官報",
     "publishedAt": "2026-12-18",
     "createdAt": "2026-12-18T00:11:54.154Z",
-    "updatedAt": "2026-12-19T23:43:29.175Z"
+    "updatedAt": "2026-12-21T00:11:40.711Z"
   },
   {
     "id": "doc-kanpo-588f4cbf71f92510",
@@ -2148,6 +2158,16 @@
     "source": "官報",
     "publishedAt": "2026-11-16",
     "createdAt": "2026-11-16T00:45:26.287Z"
+  },
+  {
+    "id": "doc-kanpo-5b3bdb19f602ac59",
+    "title": "特定輸入事業者の輸入に係る特定製品関係報告規則等の一部を改正する省令（経済産業九六）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261221/20261221g00274/20261221g002740002f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-21",
+    "createdAt": "2026-12-21T00:11:40.238Z"
   },
   {
     "id": "doc-kanpo-5bf4383ae3bb53ad",
@@ -2951,6 +2971,16 @@
     "createdAt": "2026-07-23T22:03:02.348Z"
   },
   {
+    "id": "doc-kanpo-958af99dd6ab92bc",
+    "title": "危険物の規制に関する規則の一部を改正する省令（同一三一）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261221/20261221h01853/20261221h018530003f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-21",
+    "createdAt": "2026-12-21T00:11:40.238Z"
+  },
+  {
     "id": "doc-kanpo-959b371c04e4f79f",
     "title": "輸出貿易管理令の一部を改正する政令（三二五）",
     "type": "kanpo",
@@ -3541,7 +3571,7 @@
     "source": "官報",
     "publishedAt": "2026-12-16",
     "createdAt": "2026-12-16T09:25:40.728Z",
-    "updatedAt": "2026-12-19T23:43:30.128Z"
+    "updatedAt": "2026-12-21T00:11:41.651Z"
   },
   {
     "id": "doc-kanpo-b5347c0351cdf802",
@@ -3665,7 +3695,7 @@
     "source": "官報",
     "publishedAt": "2026-12-16",
     "createdAt": "2026-12-16T09:25:40.728Z",
-    "updatedAt": "2026-12-19T23:43:30.128Z"
+    "updatedAt": "2026-12-21T00:11:41.651Z"
   },
   {
     "id": "doc-kanpo-bb05a2788ee74b7e",
@@ -3869,6 +3899,16 @@
     "createdAt": "2026-08-25T21:25:47.557Z"
   },
   {
+    "id": "doc-kanpo-c2e60123a21675cd",
+    "title": "経済産業省関係経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律に基づく供給確保計画の認定等に関する省令の一部を改正する省令（同九七）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261221/20261221g00274/20261221g002740003f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-21",
+    "createdAt": "2026-12-21T00:11:40.238Z"
+  },
+  {
     "id": "doc-kanpo-c491124f3060be53",
     "title": "不正競争防止法第十六条第一項及び第三項並びに第十七条に規定する外国の国旗又は国の紋章その他の記章及び外国の政府若しくは地方公共団体の監督用若しくは証明用の印章又は記号並びに国際機関及び国際機関を表示する標章を定める省令の一部を改正する省令（経済産業六二）",
     "type": "kanpo",
@@ -3887,7 +3927,7 @@
     "source": "官報",
     "publishedAt": "2026-12-18",
     "createdAt": "2026-12-18T00:11:54.155Z",
-    "updatedAt": "2026-12-19T23:43:29.176Z"
+    "updatedAt": "2026-12-21T00:11:40.711Z"
   },
   {
     "id": "doc-kanpo-c58208403c6ee8b7",
@@ -4104,7 +4144,7 @@
     "source": "官報",
     "publishedAt": "2026-12-18",
     "createdAt": "2026-12-18T00:11:54.154Z",
-    "updatedAt": "2026-12-19T23:43:29.175Z"
+    "updatedAt": "2026-12-21T00:11:40.711Z"
   },
   {
     "id": "doc-kanpo-d25ab177fa7c4856",
@@ -4857,7 +4897,7 @@
     "source": "官報",
     "publishedAt": "2026-12-18",
     "createdAt": "2026-12-18T00:11:54.154Z",
-    "updatedAt": "2026-12-19T23:43:29.175Z"
+    "updatedAt": "2026-12-21T00:11:40.711Z"
   },
   {
     "id": "doc-kanpo-f49fde8069dbc699",
