@@ -215,7 +215,7 @@
     "description": "提出",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/220/meisai/m220090219002.htm",
     "createdAt": "2026-07-07T00:36:58.401Z",
-    "updatedAt": "2026-12-21T00:12:19.620Z"
+    "updatedAt": "2026-12-22T02:33:12.689Z"
   },
   {
     "id": "event-bill-219-sangiin-6be4b454ee392ea0-committee-decision-lower",
@@ -3526,7 +3526,7 @@
     "description": "提出",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222007.htm",
     "createdAt": "2026-07-16T22:04:28.510Z",
-    "updatedAt": "2026-12-21T00:13:39.738Z"
+    "updatedAt": "2026-12-22T02:34:17.344Z"
   },
   {
     "id": "event-bill-221-sangiin-aa450085671c87c1-expired",
@@ -4555,7 +4555,7 @@
     "description": "提出",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221100221014.htm",
     "createdAt": "2026-07-07T00:37:53.244Z",
-    "updatedAt": "2026-12-21T00:13:13.139Z"
+    "updatedAt": "2026-12-22T02:33:55.708Z"
   },
   {
     "id": "event-bill-221-shugiin-1eff17954bf8d9a4-committee-decision-upper",
@@ -4645,7 +4645,7 @@
     "description": "衆議院 政治改革に関する特別委員会に付託",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221014.htm",
     "createdAt": "2026-07-07T00:37:46.346Z",
-    "updatedAt": "2026-12-21T00:12:57.492Z"
+    "updatedAt": "2026-12-22T02:33:43.086Z"
   },
   {
     "id": "event-bill-221-shugiin-229a14dd24fc7402-expired",
@@ -4674,7 +4674,7 @@
     "description": "提出",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221100221012.htm",
     "createdAt": "2026-07-07T00:37:46.346Z",
-    "updatedAt": "2026-12-21T00:13:12.290Z"
+    "updatedAt": "2026-12-22T02:33:55.047Z"
   },
   {
     "id": "event-bill-221-shugiin-237a4a7683c70d22-committee-decision-lower",
@@ -4730,11 +4730,11 @@
     "id": "event-bill-221-shugiin-237a4a7683c70d22-rejected",
     "billId": "bill-221-shugiin-237a4a7683c70d22",
     "type": "rejected",
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "description": "否決",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221025.htm",
     "createdAt": "2026-07-15T22:01:09.960Z",
-    "updatedAt": "2026-12-21T00:13:02.009Z"
+    "updatedAt": "2026-12-22T02:33:46.725Z"
   },
   {
     "id": "event-bill-221-shugiin-237a4a7683c70d22-submitted",
@@ -4744,7 +4744,7 @@
     "description": "提出",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221100221018.htm",
     "createdAt": "2026-07-07T00:37:52.062Z",
-    "updatedAt": "2026-12-21T00:13:14.781Z"
+    "updatedAt": "2026-12-22T02:33:57.027Z"
   },
   {
     "id": "event-bill-221-shugiin-277efad5ec7df88c-committee-decision-lower",
@@ -6108,6 +6108,16 @@
     "description": "衆議院 審議経過: 撤回",
     "sourceUrl": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/kaiji222.htm",
     "createdAt": "2026-12-21T00:11:53.341Z"
+  },
+  {
+    "id": "event-bill-221-shugiin-426ee0047ccd63e6-withdrawn-2026-12-22",
+    "billId": "bill-221-shugiin-426ee0047ccd63e6",
+    "type": "withdrawn",
+    "date": "2026-12-22",
+    "chamber": "lower",
+    "description": "衆議院 審議経過: 撤回",
+    "sourceUrl": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/kaiji222.htm",
+    "createdAt": "2026-12-22T02:32:50.829Z"
   },
   {
     "id": "event-bill-221-shugiin-43b37848703981c2-committee-decision-lower",
@@ -7806,6 +7816,16 @@
     "createdAt": "2026-12-21T00:11:53.341Z"
   },
   {
+    "id": "event-bill-221-shugiin-5c47cfc1e5147636-withdrawn-2026-12-22",
+    "billId": "bill-221-shugiin-5c47cfc1e5147636",
+    "type": "withdrawn",
+    "date": "2026-12-22",
+    "chamber": "lower",
+    "description": "衆議院 審議経過: 撤回",
+    "sourceUrl": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/kaiji222.htm",
+    "createdAt": "2026-12-22T02:32:50.829Z"
+  },
+  {
     "id": "event-bill-221-shugiin-60cddd18e694f54d-committee-decision-lower",
     "billId": "bill-221-shugiin-60cddd18e694f54d",
     "type": "committee_passed",
@@ -8791,6 +8811,16 @@
     "createdAt": "2026-12-21T00:11:53.341Z"
   },
   {
+    "id": "event-bill-221-shugiin-738becd622201f8c-withdrawn-2026-12-22",
+    "billId": "bill-221-shugiin-738becd622201f8c",
+    "type": "withdrawn",
+    "date": "2026-12-22",
+    "chamber": "lower",
+    "description": "衆議院 審議経過: 撤回",
+    "sourceUrl": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/kaiji222.htm",
+    "createdAt": "2026-12-22T02:32:50.828Z"
+  },
+  {
     "id": "event-bill-221-shugiin-74074571e2932353-committee-decision-lower",
     "billId": "bill-221-shugiin-74074571e2932353",
     "type": "committee_passed",
@@ -8939,7 +8969,7 @@
     "description": "衆議院 法務委員会に付託",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221009.htm",
     "createdAt": "2026-07-07T00:37:45.382Z",
-    "updatedAt": "2026-12-21T00:12:55.401Z"
+    "updatedAt": "2026-12-22T02:33:41.433Z"
   },
   {
     "id": "event-bill-221-shugiin-7d0cda2f0fd926d0-committee-referral-upper",
@@ -9008,7 +9038,7 @@
     "description": "提出",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221009.htm",
     "createdAt": "2026-07-07T00:37:45.382Z",
-    "updatedAt": "2026-12-21T00:12:55.401Z"
+    "updatedAt": "2026-12-22T02:33:41.433Z"
   },
   {
     "id": "event-bill-221-shugiin-7dcb74ca384a6d94-committee-decision-lower",
@@ -12606,11 +12636,11 @@
     "id": "event-bill-221-shugiin-e0c53f273ded8377-rejected",
     "billId": "bill-221-shugiin-e0c53f273ded8377",
     "type": "rejected",
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "description": "否決",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221003.htm",
     "createdAt": "2026-07-07T00:37:46.817Z",
-    "updatedAt": "2026-12-21T00:12:52.929Z"
+    "updatedAt": "2026-12-22T02:33:39.447Z"
   },
   {
     "id": "event-bill-221-shugiin-e0c53f273ded8377-submitted",
@@ -13758,7 +13788,7 @@
     "description": "提出",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222010.htm",
     "createdAt": "2026-11-19T02:17:46.683Z",
-    "updatedAt": "2026-12-21T00:13:40.971Z"
+    "updatedAt": "2026-12-22T02:34:18.620Z"
   },
   {
     "id": "event-bill-222-sangiin-4ace47251fe8ed9e-committee-referral-upper",
@@ -13846,6 +13876,16 @@
     "description": "衆議院 文部科学委員会に付託",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222080222008.htm",
     "createdAt": "2026-10-28T00:15:59.484Z"
+  },
+  {
+    "id": "event-bill-222-sangiin-5f3e8f18fb6b11b5-committee-referral-upper",
+    "billId": "bill-222-sangiin-5f3e8f18fb6b11b5",
+    "type": "committee_referral",
+    "date": "2026-12-21",
+    "chamber": "upper",
+    "description": "参議院 文教科学委員会に付託",
+    "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222080222008.htm",
+    "createdAt": "2026-12-22T02:34:00.795Z"
   },
   {
     "id": "event-bill-222-sangiin-5f3e8f18fb6b11b5-passed-lower",
@@ -14113,11 +14153,11 @@
     "id": "event-bill-222-sangiin-8daed5a4768566d0-rejected",
     "billId": "bill-222-sangiin-8daed5a4768566d0",
     "type": "rejected",
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "description": "否決",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222008.htm",
     "createdAt": "2026-12-15T15:17:47.866Z",
-    "updatedAt": "2026-12-21T00:13:40.155Z"
+    "updatedAt": "2026-12-22T02:34:17.680Z"
   },
   {
     "id": "event-bill-222-sangiin-8daed5a4768566d0-submitted",
@@ -14671,7 +14711,7 @@
     "description": "衆議院 政治改革に関する特別委員会に付託",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090221014.htm",
     "createdAt": "2026-10-06T01:41:29.724Z",
-    "updatedAt": "2026-12-21T00:13:30.698Z"
+    "updatedAt": "2026-12-22T02:34:09.900Z"
   },
   {
     "id": "event-bill-222-shugiin-229a14dd24fc7402-committee-referral-upper",
@@ -14701,7 +14741,7 @@
     "description": "提出",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222009.htm",
     "createdAt": "2026-10-06T01:41:29.724Z",
-    "updatedAt": "2026-12-21T00:13:40.562Z"
+    "updatedAt": "2026-12-22T02:34:18.011Z"
   },
   {
     "id": "event-bill-222-shugiin-2c8aa1987c606e45-passed-lower",
@@ -14843,11 +14883,11 @@
     "id": "event-bill-222-shugiin-610b3412dfcc25ea-rejected",
     "billId": "bill-222-shugiin-610b3412dfcc25ea",
     "type": "rejected",
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "description": "否決",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090222001.htm",
     "createdAt": "2026-11-07T00:38:37.133Z",
-    "updatedAt": "2026-12-21T00:13:25.360Z"
+    "updatedAt": "2026-12-22T02:34:05.595Z"
   },
   {
     "id": "event-bill-222-shugiin-610b3412dfcc25ea-submitted",
@@ -14857,7 +14897,7 @@
     "description": "提出",
     "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222003.htm",
     "createdAt": "2026-10-21T23:55:09.663Z",
-    "updatedAt": "2026-12-21T00:13:38.097Z"
+    "updatedAt": "2026-12-22T02:34:16.024Z"
   },
   {
     "id": "event-bill-222-shugiin-610d548176f67d68-committee-referral-upper",
