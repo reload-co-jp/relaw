@@ -498,7 +498,7 @@
     "format": "pdf",
     "source": "内閣官房",
     "createdAt": "2026-10-23T23:44:48.311Z",
-    "updatedAt": "2026-12-22T02:32:48.903Z"
+    "updatedAt": "2026-12-23T01:02:35.039Z"
   },
   {
     "id": "doc-cas-ad09f9c9329e1fe3",
@@ -921,6 +921,16 @@
     "createdAt": "2026-12-09T05:19:16.512Z"
   },
   {
+    "id": "doc-kanpo-1131b0562dcbb185",
+    "title": "情報通信技術の進展等に対応するための刑事訴訟法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令（三九四）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261223/20261223g00276/20261223g002760003f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-23",
+    "createdAt": "2026-12-23T01:02:24.488Z"
+  },
+  {
     "id": "doc-kanpo-11f1125876c08bde",
     "title": "一般職の職員の給与に関する法律等の一部を改正する法律（七九）",
     "type": "kanpo",
@@ -949,7 +959,7 @@
     "source": "官報",
     "publishedAt": "2026-12-16",
     "createdAt": "2026-12-16T09:25:40.729Z",
-    "updatedAt": "2026-12-22T02:32:40.444Z"
+    "updatedAt": "2026-12-23T01:02:26.950Z"
   },
   {
     "id": "doc-kanpo-1408dff1da229f0c",
@@ -1063,6 +1073,16 @@
     "source": "官報",
     "publishedAt": "2026-12-17",
     "createdAt": "2026-12-17T01:42:15.284Z"
+  },
+  {
+    "id": "doc-kanpo-16f3af15d4f8cb29",
+    "title": "著作権法施行規則の一部を改正する省令（文部科学三四）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261223/20261223g00276/20261223g002760008f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-23",
+    "createdAt": "2026-12-23T01:02:24.488Z"
   },
   {
     "id": "doc-kanpo-17148ca81d144784",
@@ -1709,7 +1729,7 @@
     "source": "官報",
     "publishedAt": "2026-12-18",
     "createdAt": "2026-12-18T00:11:54.155Z",
-    "updatedAt": "2026-12-22T02:32:39.607Z"
+    "updatedAt": "2026-12-23T01:02:25.981Z"
   },
   {
     "id": "doc-kanpo-47f6479ab9dea4f5",
@@ -1832,7 +1852,7 @@
     "source": "官報",
     "publishedAt": "2026-12-16",
     "createdAt": "2026-12-16T09:25:40.729Z",
-    "updatedAt": "2026-12-22T02:32:40.444Z"
+    "updatedAt": "2026-12-23T01:02:26.950Z"
   },
   {
     "id": "doc-kanpo-4c44bd5216155fad",
@@ -1945,7 +1965,7 @@
     "source": "官報",
     "publishedAt": "2026-12-22",
     "createdAt": "2026-12-22T02:32:38.764Z",
-    "updatedAt": "2026-12-22T02:32:38.765Z"
+    "updatedAt": "2026-12-23T01:02:25.011Z"
   },
   {
     "id": "doc-kanpo-5220dcacced3364f",
@@ -1986,7 +2006,7 @@
     "source": "官報",
     "publishedAt": "2026-12-22",
     "createdAt": "2026-12-22T02:32:38.765Z",
-    "updatedAt": "2026-12-22T02:32:38.765Z"
+    "updatedAt": "2026-12-23T01:02:25.011Z"
   },
   {
     "id": "doc-kanpo-55995de75e97e751",
@@ -2037,7 +2057,7 @@
     "source": "官報",
     "publishedAt": "2026-12-18",
     "createdAt": "2026-12-18T00:11:54.153Z",
-    "updatedAt": "2026-12-22T02:32:39.607Z"
+    "updatedAt": "2026-12-23T01:02:25.981Z"
   },
   {
     "id": "doc-kanpo-56fe6fae2b5e9c5d",
@@ -2078,7 +2098,7 @@
     "source": "官報",
     "publishedAt": "2026-12-18",
     "createdAt": "2026-12-18T00:11:54.154Z",
-    "updatedAt": "2026-12-22T02:32:39.607Z"
+    "updatedAt": "2026-12-23T01:02:25.981Z"
   },
   {
     "id": "doc-kanpo-588f4cbf71f92510",
@@ -3593,7 +3613,7 @@
     "source": "官報",
     "publishedAt": "2026-12-16",
     "createdAt": "2026-12-16T09:25:40.728Z",
-    "updatedAt": "2026-12-22T02:32:40.444Z"
+    "updatedAt": "2026-12-23T01:02:26.950Z"
   },
   {
     "id": "doc-kanpo-b5347c0351cdf802",
@@ -3648,6 +3668,17 @@
     "updatedAt": "2026-08-05T22:11:33.446Z"
   },
   {
+    "id": "doc-kanpo-b6e0cd4229874023",
+    "title": "建築士法施行規則の一部を改正する省令（国土交通九五）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261223/20261223h01855/20261223h018550002f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-23",
+    "createdAt": "2026-12-23T01:02:24.488Z",
+    "updatedAt": "2026-12-23T01:02:24.488Z"
+  },
+  {
     "id": "doc-kanpo-b6f86f69b4862066",
     "title": "下水道法第四十条第二項の規定により地方環境事務所長に委任する権限を定める省令の一部を改正する省令の一部を改正する省令（同三二）",
     "type": "kanpo",
@@ -3666,6 +3697,17 @@
     "source": "官報",
     "publishedAt": "2026-08-07",
     "createdAt": "2026-08-07T01:00:33.129Z"
+  },
+  {
+    "id": "doc-kanpo-b8446b3ddd755488",
+    "title": "廃棄物の処理及び清掃に関する法律施行令の一部を改正する政令（三九六）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261223/20261223g00276/20261223g002760006f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-23",
+    "createdAt": "2026-12-23T01:02:24.488Z",
+    "updatedAt": "2026-12-23T01:02:24.488Z"
   },
   {
     "id": "doc-kanpo-b9655d7c014c47bf",
@@ -3717,7 +3759,7 @@
     "source": "官報",
     "publishedAt": "2026-12-16",
     "createdAt": "2026-12-16T09:25:40.728Z",
-    "updatedAt": "2026-12-22T02:32:40.444Z"
+    "updatedAt": "2026-12-23T01:02:26.950Z"
   },
   {
     "id": "doc-kanpo-bb05a2788ee74b7e",
@@ -3949,7 +3991,7 @@
     "source": "官報",
     "publishedAt": "2026-12-18",
     "createdAt": "2026-12-18T00:11:54.155Z",
-    "updatedAt": "2026-12-22T02:32:39.608Z"
+    "updatedAt": "2026-12-23T01:02:25.982Z"
   },
   {
     "id": "doc-kanpo-c58208403c6ee8b7",
@@ -4166,7 +4208,7 @@
     "source": "官報",
     "publishedAt": "2026-12-18",
     "createdAt": "2026-12-18T00:11:54.154Z",
-    "updatedAt": "2026-12-22T02:32:39.607Z"
+    "updatedAt": "2026-12-23T01:02:25.981Z"
   },
   {
     "id": "doc-kanpo-d25ab177fa7c4856",
@@ -4353,6 +4395,17 @@
     "source": "官報",
     "publishedAt": "2026-10-30",
     "createdAt": "2026-10-30T00:36:41.882Z"
+  },
+  {
+    "id": "doc-kanpo-d971f1ae3d08da4c",
+    "title": "介護保険の国庫負担金の算定等に関する政令の一部を改正する政令（三九八）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261223/20261223g00276/20261223g002760007f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-23",
+    "createdAt": "2026-12-23T01:02:24.488Z",
+    "updatedAt": "2026-12-23T01:02:24.488Z"
   },
   {
     "id": "doc-kanpo-d9dc60b5f2f87524",
@@ -4929,7 +4982,17 @@
     "source": "官報",
     "publishedAt": "2026-12-18",
     "createdAt": "2026-12-18T00:11:54.154Z",
-    "updatedAt": "2026-12-22T02:32:39.607Z"
+    "updatedAt": "2026-12-23T01:02:25.981Z"
+  },
+  {
+    "id": "doc-kanpo-f4830a04d27a6d2c",
+    "title": "廃棄物の処理及び清掃に関する法律施行規則及び平成二十三年三月十一日に発生した東北地方太平洋沖地震に伴う原子力発電所の事故により放出された放射性物質による環境の汚染への対処に関する特別措置法施行規則の一部を改正する省令（環境三三）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261223/20261223g00276/20261223g002760012f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-23",
+    "createdAt": "2026-12-23T01:02:24.489Z"
   },
   {
     "id": "doc-kanpo-f49fde8069dbc699",
@@ -5147,6 +5210,27 @@
     "source": "官報",
     "publishedAt": "2026-08-05",
     "createdAt": "2026-08-05T22:11:31.054Z"
+  },
+  {
+    "id": "doc-kanpo-ff254f73ebe5c88c",
+    "title": "原子力規制検査等に関する規則の一部を改正する規則（原子力規制委一〇）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261223/20261223g00276/20261223g002760031f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-23",
+    "createdAt": "2026-12-23T01:02:24.489Z"
+  },
+  {
+    "id": "doc-kanpo-ff415f5eaa42c07e",
+    "title": "情報通信技術の進展等に対応するための刑事訴訟法等の一部を改正する法律の施行期日を定める政令（三九三）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261223/20261223g00276/20261223g002760002f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-23",
+    "createdAt": "2026-12-23T01:02:24.488Z",
+    "updatedAt": "2026-12-23T01:02:24.488Z"
   },
   {
     "id": "doc-kanpo-ff7014ccdea10dd2",
