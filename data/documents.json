@@ -498,7 +498,7 @@
     "format": "pdf",
     "source": "内閣官房",
     "createdAt": "2026-10-23T23:44:48.311Z",
-    "updatedAt": "2026-12-23T01:02:35.039Z"
+    "updatedAt": "2026-12-24T01:10:45.523Z"
   },
   {
     "id": "doc-cas-ad09f9c9329e1fe3",
@@ -959,7 +959,7 @@
     "source": "官報",
     "publishedAt": "2026-12-16",
     "createdAt": "2026-12-16T09:25:40.729Z",
-    "updatedAt": "2026-12-23T01:02:26.950Z"
+    "updatedAt": "2026-12-24T01:10:38.011Z"
   },
   {
     "id": "doc-kanpo-1408dff1da229f0c",
@@ -1729,7 +1729,7 @@
     "source": "官報",
     "publishedAt": "2026-12-18",
     "createdAt": "2026-12-18T00:11:54.155Z",
-    "updatedAt": "2026-12-23T01:02:25.981Z"
+    "updatedAt": "2026-12-24T01:10:37.211Z"
   },
   {
     "id": "doc-kanpo-47f6479ab9dea4f5",
@@ -1852,7 +1852,7 @@
     "source": "官報",
     "publishedAt": "2026-12-16",
     "createdAt": "2026-12-16T09:25:40.729Z",
-    "updatedAt": "2026-12-23T01:02:26.950Z"
+    "updatedAt": "2026-12-24T01:10:38.011Z"
   },
   {
     "id": "doc-kanpo-4c44bd5216155fad",
@@ -1965,7 +1965,7 @@
     "source": "官報",
     "publishedAt": "2026-12-22",
     "createdAt": "2026-12-22T02:32:38.764Z",
-    "updatedAt": "2026-12-23T01:02:25.011Z"
+    "updatedAt": "2026-12-24T01:10:36.410Z"
   },
   {
     "id": "doc-kanpo-5220dcacced3364f",
@@ -2006,7 +2006,7 @@
     "source": "官報",
     "publishedAt": "2026-12-22",
     "createdAt": "2026-12-22T02:32:38.765Z",
-    "updatedAt": "2026-12-23T01:02:25.011Z"
+    "updatedAt": "2026-12-24T01:10:36.410Z"
   },
   {
     "id": "doc-kanpo-55995de75e97e751",
@@ -2057,7 +2057,7 @@
     "source": "官報",
     "publishedAt": "2026-12-18",
     "createdAt": "2026-12-18T00:11:54.153Z",
-    "updatedAt": "2026-12-23T01:02:25.981Z"
+    "updatedAt": "2026-12-24T01:10:37.211Z"
   },
   {
     "id": "doc-kanpo-56fe6fae2b5e9c5d",
@@ -2098,7 +2098,7 @@
     "source": "官報",
     "publishedAt": "2026-12-18",
     "createdAt": "2026-12-18T00:11:54.154Z",
-    "updatedAt": "2026-12-23T01:02:25.981Z"
+    "updatedAt": "2026-12-24T01:10:37.211Z"
   },
   {
     "id": "doc-kanpo-588f4cbf71f92510",
@@ -2475,6 +2475,16 @@
     "publishedAt": "2026-07-31",
     "createdAt": "2026-07-31T22:03:58.764Z",
     "updatedAt": "2026-08-11T21:43:23.538Z"
+  },
+  {
+    "id": "doc-kanpo-6a8e66fc6cda6b0d",
+    "title": "医療法施行規則の一部を改正する省令（厚生労働一六九）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261224/20261224g00278/20261224g002780001f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-24",
+    "createdAt": "2026-12-24T01:10:35.609Z"
   },
   {
     "id": "doc-kanpo-6b66494990266d32",
@@ -3514,6 +3524,17 @@
     "createdAt": "2026-12-01T09:43:15.041Z"
   },
   {
+    "id": "doc-kanpo-b0896a73edae8f08",
+    "title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行規則の一部を改正する省令（厚生労働一六八）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261224/20261224h01856/20261224h018560002f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-24",
+    "createdAt": "2026-12-24T01:10:35.609Z",
+    "updatedAt": "2026-12-24T01:10:35.609Z"
+  },
+  {
     "id": "doc-kanpo-b1d86379b77c81d6",
     "title": "私立学校教職員共済法施行規則の一部を改正する省令（同三一）",
     "type": "kanpo",
@@ -3613,7 +3634,7 @@
     "source": "官報",
     "publishedAt": "2026-12-16",
     "createdAt": "2026-12-16T09:25:40.728Z",
-    "updatedAt": "2026-12-23T01:02:26.950Z"
+    "updatedAt": "2026-12-24T01:10:38.011Z"
   },
   {
     "id": "doc-kanpo-b5347c0351cdf802",
@@ -3676,7 +3697,7 @@
     "source": "官報",
     "publishedAt": "2026-12-23",
     "createdAt": "2026-12-23T01:02:24.488Z",
-    "updatedAt": "2026-12-23T01:02:24.488Z"
+    "updatedAt": "2026-12-24T01:10:36.009Z"
   },
   {
     "id": "doc-kanpo-b6f86f69b4862066",
@@ -3707,7 +3728,7 @@
     "source": "官報",
     "publishedAt": "2026-12-23",
     "createdAt": "2026-12-23T01:02:24.488Z",
-    "updatedAt": "2026-12-23T01:02:24.488Z"
+    "updatedAt": "2026-12-24T01:10:36.009Z"
   },
   {
     "id": "doc-kanpo-b9655d7c014c47bf",
@@ -3759,7 +3780,7 @@
     "source": "官報",
     "publishedAt": "2026-12-16",
     "createdAt": "2026-12-16T09:25:40.728Z",
-    "updatedAt": "2026-12-23T01:02:26.950Z"
+    "updatedAt": "2026-12-24T01:10:38.011Z"
   },
   {
     "id": "doc-kanpo-bb05a2788ee74b7e",
@@ -3991,7 +4012,7 @@
     "source": "官報",
     "publishedAt": "2026-12-18",
     "createdAt": "2026-12-18T00:11:54.155Z",
-    "updatedAt": "2026-12-23T01:02:25.982Z"
+    "updatedAt": "2026-12-24T01:10:37.211Z"
   },
   {
     "id": "doc-kanpo-c58208403c6ee8b7",
@@ -4208,7 +4229,7 @@
     "source": "官報",
     "publishedAt": "2026-12-18",
     "createdAt": "2026-12-18T00:11:54.154Z",
-    "updatedAt": "2026-12-23T01:02:25.981Z"
+    "updatedAt": "2026-12-24T01:10:37.211Z"
   },
   {
     "id": "doc-kanpo-d25ab177fa7c4856",
@@ -4405,7 +4426,7 @@
     "source": "官報",
     "publishedAt": "2026-12-23",
     "createdAt": "2026-12-23T01:02:24.488Z",
-    "updatedAt": "2026-12-23T01:02:24.488Z"
+    "updatedAt": "2026-12-24T01:10:36.009Z"
   },
   {
     "id": "doc-kanpo-d9dc60b5f2f87524",
@@ -4982,7 +5003,7 @@
     "source": "官報",
     "publishedAt": "2026-12-18",
     "createdAt": "2026-12-18T00:11:54.154Z",
-    "updatedAt": "2026-12-23T01:02:25.981Z"
+    "updatedAt": "2026-12-24T01:10:37.211Z"
   },
   {
     "id": "doc-kanpo-f4830a04d27a6d2c",
@@ -5230,7 +5251,7 @@
     "source": "官報",
     "publishedAt": "2026-12-23",
     "createdAt": "2026-12-23T01:02:24.488Z",
-    "updatedAt": "2026-12-23T01:02:24.488Z"
+    "updatedAt": "2026-12-24T01:10:36.009Z"
   },
   {
     "id": "doc-kanpo-ff7014ccdea10dd2",
@@ -8143,6 +8164,16 @@
     "createdAt": "2026-07-07T04:48:27.795Z"
   },
   {
+    "id": "doc-sangiin-021f8bc972375293",
+    "billId": "bill-221-shugiin-f77c391b584d5af4",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210602210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:30.194Z"
+  },
+  {
     "id": "doc-sangiin-02c31f64fdb1f65d",
     "billId": "bill-221-shugiin-69f00a49966571ff",
     "title": "成立法律",
@@ -8151,6 +8182,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:49:25.237Z"
+  },
+  {
+    "id": "doc-sangiin-0320af16dfd5cc1f",
+    "billId": "bill-221-shugiin-029d887418758572",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210172210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:16.799Z"
   },
   {
     "id": "doc-sangiin-0400a99b6450ccd2",
@@ -8253,6 +8294,16 @@
     "createdAt": "2026-07-21T22:04:05.492Z"
   },
   {
+    "id": "doc-sangiin-07902220a85ef3cb",
+    "billId": "bill-221-shugiin-35963f1520cd4962",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210322210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:21.459Z"
+  },
+  {
     "id": "doc-sangiin-0805f6186d0b4380",
     "billId": "bill-221-cas-dfc6ce6332f6bfec",
     "title": "提出法律案",
@@ -8271,6 +8322,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:48:35.715Z"
+  },
+  {
+    "id": "doc-sangiin-089276255674679d",
+    "billId": "bill-221-shugiin-481e56ad85b4ecce",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210072210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:14.006Z"
   },
   {
     "id": "doc-sangiin-08c083001c22da4f",
@@ -8342,6 +8403,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:49:13.320Z"
+  },
+  {
+    "id": "doc-sangiin-0adeb893039ad68a",
+    "billId": "bill-221-shugiin-2d61e5f947844a95",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210522210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:27.708Z"
   },
   {
     "id": "doc-sangiin-0bb810bc121cc4db",
@@ -8675,6 +8746,16 @@
     "createdAt": "2026-07-07T04:49:23.320Z"
   },
   {
+    "id": "doc-sangiin-1719b5d5ee5c92dc",
+    "billId": "bill-221-shugiin-5823d70eadb6c8b5",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0902210042210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:32.669Z"
+  },
+  {
     "id": "doc-sangiin-17db4dd59c27ba4d",
     "billId": "bill-221-shugiin-5c47cfc1e5147636",
     "title": "提出法律案",
@@ -8713,6 +8794,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:49:08.775Z"
+  },
+  {
+    "id": "doc-sangiin-184c95eed2da77c9",
+    "billId": "bill-221-shugiin-949e8478953b2810",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210262210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:19.598Z"
   },
   {
     "id": "doc-sangiin-18aeb7aca9606ac4",
@@ -8805,6 +8896,16 @@
     "createdAt": "2026-07-07T04:48:55.573Z"
   },
   {
+    "id": "doc-sangiin-1cdf921362fa135d",
+    "billId": "bill-221-shugiin-b2e04dc4061d4a81",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210472210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:26.146Z"
+  },
+  {
     "id": "doc-sangiin-1e7fcdfb413e7394",
     "billId": "bill-221-shugiin-f8a7a40301921654",
     "title": "成立法律",
@@ -8875,6 +8976,16 @@
     "createdAt": "2026-07-30T22:06:02.574Z"
   },
   {
+    "id": "doc-sangiin-20a8c24bcbced31c",
+    "billId": "bill-221-shugiin-ab99b092ab2bfaf7",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210412210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:24.282Z"
+  },
+  {
     "id": "doc-sangiin-210c6a748d09ff0b",
     "billId": "bill-221-shugiin-f2949c5cdc79a147",
     "title": "成立法律",
@@ -8925,6 +9036,16 @@
     "createdAt": "2026-07-24T22:05:17.395Z"
   },
   {
+    "id": "doc-sangiin-23a191a19c65c7a4",
+    "billId": "bill-221-shugiin-6acf47077b50e55e",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210512210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:27.397Z"
+  },
+  {
     "id": "doc-sangiin-241716381b0c7aa5",
     "billId": "bill-221-shugiin-ac21fef8653bf992",
     "title": "提出法律案",
@@ -8973,6 +9094,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:48:35.241Z"
+  },
+  {
+    "id": "doc-sangiin-261e5e332c154959",
+    "billId": "bill-221-cas-36789f84bb3a795f",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210242210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:18.979Z"
   },
   {
     "id": "doc-sangiin-2671f67894d81743",
@@ -9055,6 +9186,16 @@
     "createdAt": "2026-07-15T22:00:49.652Z"
   },
   {
+    "id": "doc-sangiin-28b25c9c0e6afdc0",
+    "billId": "bill-221-shugiin-2eb937a1da5faf16",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0902210082210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:33.900Z"
+  },
+  {
     "id": "doc-sangiin-28e24c6616f18689",
     "billId": "bill-221-shugiin-94ca35289fa8a2ac",
     "title": "議案要旨",
@@ -9083,6 +9224,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:48:33.336Z"
+  },
+  {
+    "id": "doc-sangiin-29a4c56e0a6131f4",
+    "billId": "bill-221-shugiin-bd89e32750e1fcf0",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210122210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:15.559Z"
   },
   {
     "id": "doc-sangiin-29e7b48cf06422e4",
@@ -9245,6 +9396,26 @@
     "createdAt": "2026-10-06T01:41:32.492Z"
   },
   {
+    "id": "doc-sangiin-30e4a81a5c95df68",
+    "billId": "bill-221-shugiin-9e8b223ab69b0539",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210192210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:17.427Z"
+  },
+  {
+    "id": "doc-sangiin-30f9248aa837477a",
+    "billId": "bill-221-shugiin-a5ecbdfafcb05ca9",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0902210112210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:35.084Z"
+  },
+  {
     "id": "doc-sangiin-31945ef41c1429f6",
     "billId": "bill-221-shugiin-1d61dfc890624cf6",
     "title": "提出法律案",
@@ -9273,6 +9444,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:48:28.274Z"
+  },
+  {
+    "id": "doc-sangiin-31fa492af4686463",
+    "billId": "bill-221-shugiin-fd73ab4e63190c8b",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210252210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:19.289Z"
   },
   {
     "id": "doc-sangiin-3205b75a0febfa56",
@@ -9403,6 +9584,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-12-03T20:53:06.989Z"
+  },
+  {
+    "id": "doc-sangiin-36fffae55dc2c442",
+    "billId": "bill-221-sangiin-3aaafb08104e214f",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0902210382210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:43.536Z"
   },
   {
     "id": "doc-sangiin-3756cdd941d2baad",
@@ -9595,6 +9786,26 @@
     "createdAt": "2026-07-07T04:49:20.166Z"
   },
   {
+    "id": "doc-sangiin-3e4f8b2e10a26a3b",
+    "billId": "bill-221-shugiin-f1e8341af1f02bd8",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0902210132210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:35.707Z"
+  },
+  {
+    "id": "doc-sangiin-3f156c6789b4469c",
+    "billId": "bill-221-shugiin-cf712f15118a45f6",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210282210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:20.221Z"
+  },
+  {
     "id": "doc-sangiin-402aff1c7c3722fd",
     "billId": "bill-221-shugiin-ac21fef8653bf992",
     "title": "議案要旨",
@@ -9663,6 +9874,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:49:06.810Z"
+  },
+  {
+    "id": "doc-sangiin-4254c2f1936c11eb",
+    "billId": "bill-222-shugiin-978379fe3ca88d89",
+    "title": "議案要旨",
+    "type": "summary",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/59022230.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:57.867Z"
   },
   {
     "id": "doc-sangiin-42fa473b9b83c253",
@@ -9855,6 +10076,16 @@
     "createdAt": "2026-07-07T04:49:14.584Z"
   },
   {
+    "id": "doc-sangiin-48f53d51eaf9e6b6",
+    "billId": "bill-221-shugiin-976160b83eafd7c1",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210432210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:24.902Z"
+  },
+  {
     "id": "doc-sangiin-4969563870960652",
     "billId": "bill-222-sangiin-8804df8bf3434c4b",
     "title": "成立法律",
@@ -9863,6 +10094,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-12-11T10:48:05.210Z"
+  },
+  {
+    "id": "doc-sangiin-49ff89c0d8ed0419",
+    "billId": "bill-221-shugiin-55576ec34fbc6496",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0902210232210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:38.800Z"
   },
   {
     "id": "doc-sangiin-4b2d8cf2e2e5f873",
@@ -10125,6 +10366,16 @@
     "createdAt": "2026-07-24T22:05:15.834Z"
   },
   {
+    "id": "doc-sangiin-5360c829b725d985",
+    "billId": "bill-221-shugiin-9d40d32ff479bfb5",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210112210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:15.251Z"
+  },
+  {
     "id": "doc-sangiin-53bb94da46c6d574",
     "billId": "bill-221-shugiin-c2bab6c9c7d6f04d",
     "title": "提出法律案",
@@ -10143,6 +10394,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:49:26.883Z"
+  },
+  {
+    "id": "doc-sangiin-53e9e2e5671249a0",
+    "billId": "bill-221-shugiin-74074571e2932353",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210052210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:13.388Z"
   },
   {
     "id": "doc-sangiin-541d4ac80a7c0827",
@@ -10175,6 +10436,16 @@
     "createdAt": "2026-07-17T21:54:13.989Z"
   },
   {
+    "id": "doc-sangiin-54a487f9ac8986e9",
+    "billId": "bill-221-shugiin-01a48ba35812b8a9",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210092210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:14.630Z"
+  },
+  {
     "id": "doc-sangiin-553448b6f70bdfe1",
     "billId": "bill-219-shugiin-dbe2e90243f5c6f4",
     "title": "成立法律",
@@ -10193,6 +10464,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:49:28.261Z"
+  },
+  {
+    "id": "doc-sangiin-56492b60eca2c2a2",
+    "billId": "bill-221-shugiin-a8b4b31f9b075a52",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210632210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:31.124Z"
   },
   {
     "id": "doc-sangiin-565f9b981ec76c13",
@@ -10335,6 +10616,16 @@
     "createdAt": "2026-12-03T20:53:07.407Z"
   },
   {
+    "id": "doc-sangiin-5f17fb0a5a2e4633",
+    "billId": "bill-221-shugiin-0b8a8c7f0619dce1",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210162210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:16.489Z"
+  },
+  {
     "id": "doc-sangiin-5ff3bacdc2043b96",
     "billId": "bill-219-shugiin-7ce93c6bd8bc5825",
     "title": "提出法律案",
@@ -10425,6 +10716,16 @@
     "createdAt": "2026-07-07T04:48:52.366Z"
   },
   {
+    "id": "doc-sangiin-623e0dbc531df42f",
+    "billId": "bill-221-shugiin-f28f90980f592a7e",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210462210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:25.832Z"
+  },
+  {
     "id": "doc-sangiin-62458fe152156717",
     "billId": "bill-221-shugiin-4700f1a7e8350247",
     "title": "提出法律案",
@@ -10475,6 +10776,16 @@
     "createdAt": "2026-07-07T04:48:29.485Z"
   },
   {
+    "id": "doc-sangiin-64511b9e74e2eb0b",
+    "billId": "bill-221-shugiin-309f53132a385f85",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210042210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:13.077Z"
+  },
+  {
     "id": "doc-sangiin-646fe453ead8f01e",
     "billId": "bill-219-shugiin-5a5ec28fa0326c09",
     "title": "議案要旨",
@@ -10523,6 +10834,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-24T22:04:55.126Z"
+  },
+  {
+    "id": "doc-sangiin-6670398549949122",
+    "billId": "bill-221-shugiin-0fc104439a54c428",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210272210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:19.912Z"
   },
   {
     "id": "doc-sangiin-66cae0be0c2ab2e2",
@@ -10615,6 +10936,26 @@
     "createdAt": "2026-12-12T10:54:01.906Z"
   },
   {
+    "id": "doc-sangiin-6a9682cd130adf23",
+    "billId": "bill-221-shugiin-507b23f3c61af710",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210362210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:22.713Z"
+  },
+  {
+    "id": "doc-sangiin-6abbfa6611ac1aac",
+    "billId": "bill-221-shugiin-4d4f27acb15d1461",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210492210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:26.766Z"
+  },
+  {
     "id": "doc-sangiin-6af1746b3c6ef70a",
     "billId": "bill-219-shugiin-5a5ec28fa0326c09",
     "title": "衆議院厚生労働委員会の修正案（可決）",
@@ -10695,6 +11036,16 @@
     "createdAt": "2026-10-06T01:41:33.163Z"
   },
   {
+    "id": "doc-sangiin-6fafed925c806955",
+    "billId": "bill-221-shugiin-6cad989e3dbe4ed5",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210012210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:12.131Z"
+  },
+  {
     "id": "doc-sangiin-706f216908cca41a",
     "billId": "bill-222-shugiin-3dc68adcad738b86",
     "title": "提出法律案",
@@ -10735,6 +11086,16 @@
     "createdAt": "2026-07-07T04:49:14.071Z"
   },
   {
+    "id": "doc-sangiin-750cf6769852d54d",
+    "billId": "bill-221-shugiin-bde0688a158ba07d",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210212210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:18.047Z"
+  },
+  {
     "id": "doc-sangiin-7511694ad63f570c",
     "billId": "bill-219-shugiin-1610844969b50e23",
     "title": "提出法律案",
@@ -10763,6 +11124,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:49:13.320Z"
+  },
+  {
+    "id": "doc-sangiin-76b5f70055e8a1b5",
+    "billId": "bill-221-shugiin-60cddd18e694f54d",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210032210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:12.752Z"
   },
   {
     "id": "doc-sangiin-76bd8634705456a8",
@@ -10845,6 +11216,16 @@
     "createdAt": "2026-10-27T00:15:41.228Z"
   },
   {
+    "id": "doc-sangiin-790a417167f6d398",
+    "billId": "bill-221-shugiin-f49bb5f2fe9ce68f",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210182210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:17.109Z"
+  },
+  {
     "id": "doc-sangiin-794bcbe09bf681eb",
     "billId": "bill-221-shugiin-55576ec34fbc6496",
     "title": "成立法律",
@@ -10893,6 +11274,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:49:29.453Z"
+  },
+  {
+    "id": "doc-sangiin-7b5bfd6d5f878327",
+    "billId": "bill-221-shugiin-115635ee0d08d6f1",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210402210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:23.972Z"
   },
   {
     "id": "doc-sangiin-7badb7ce449ba26c",
@@ -11093,6 +11484,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-12-18T00:13:18.230Z"
+  },
+  {
+    "id": "doc-sangiin-83660baff2bdb004",
+    "billId": "bill-221-shugiin-db693801bd5d6db5",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0902210262210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:39.751Z"
   },
   {
     "id": "doc-sangiin-83c164e2523cbd9f",
@@ -11355,6 +11756,16 @@
     "createdAt": "2026-10-22T23:54:49.247Z"
   },
   {
+    "id": "doc-sangiin-8e077cbf674ee295",
+    "billId": "bill-222-shugiin-2c8aa1987c606e45",
+    "title": "議案要旨",
+    "type": "summary",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/59022270.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:59.106Z"
+  },
+  {
     "id": "doc-sangiin-8e27c2d86cce303b",
     "billId": "bill-221-cas-3d8bbc482b24dcb3",
     "title": "提出法律案",
@@ -11413,6 +11824,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:48:29.963Z"
+  },
+  {
+    "id": "doc-sangiin-9001d3f37b809629",
+    "billId": "bill-221-shugiin-1eff17954bf8d9a4",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0902210292210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:40.678Z"
   },
   {
     "id": "doc-sangiin-910b09ad96fb4ce3",
@@ -11545,6 +11966,26 @@
     "createdAt": "2026-07-07T04:49:23.079Z"
   },
   {
+    "id": "doc-sangiin-95477d5353a02bcd",
+    "billId": "bill-221-shugiin-b62813a5546b98ea",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210302210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:20.841Z"
+  },
+  {
+    "id": "doc-sangiin-9584116a535fb813",
+    "billId": "bill-221-shugiin-d889124a4f6f1a36",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0902210152210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:36.327Z"
+  },
+  {
     "id": "doc-sangiin-95d986c6cc794fb5",
     "billId": "bill-222-shugiin-775b509548767cdd",
     "title": "提出法律案",
@@ -11573,6 +12014,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-16T22:04:35.304Z"
+  },
+  {
+    "id": "doc-sangiin-969f98f1d2ab08a9",
+    "billId": "bill-221-shugiin-08c41f1e354d346a",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0902210102210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:34.774Z"
   },
   {
     "id": "doc-sangiin-96b971dec04c3ccc",
@@ -11625,6 +12076,26 @@
     "createdAt": "2026-07-07T04:49:14.585Z"
   },
   {
+    "id": "doc-sangiin-9869002a111707b4",
+    "billId": "bill-221-shugiin-483f8f170fb53b09",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210392210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:23.663Z"
+  },
+  {
+    "id": "doc-sangiin-9884ed42e6c7c961",
+    "billId": "bill-221-shugiin-3a0b7ec63fd223f5",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210572210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:29.264Z"
+  },
+  {
     "id": "doc-sangiin-99a51c0e08596ec6",
     "billId": "bill-222-sangiin-054775081ea50f13",
     "title": "成立法律",
@@ -11633,6 +12104,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-12-22T02:34:04.266Z"
+  },
+  {
+    "id": "doc-sangiin-99e8fa50b6dacf10",
+    "billId": "bill-221-shugiin-489e5a4ca1d1cf85",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210372210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:23.023Z"
   },
   {
     "id": "doc-sangiin-9a46b1a8e4e774a0",
@@ -11674,6 +12155,16 @@
     "source": "参議院",
     "createdAt": "2026-07-07T04:48:51.649Z",
     "updatedAt": "2026-07-07T22:12:35.604Z"
+  },
+  {
+    "id": "doc-sangiin-9d0af8d29ce16686",
+    "billId": "bill-221-shugiin-43b37848703981c2",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210222210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:18.357Z"
   },
   {
     "id": "doc-sangiin-9d3fefee9c48fdfa",
@@ -11756,6 +12247,16 @@
     "createdAt": "2026-12-03T20:53:01.051Z"
   },
   {
+    "id": "doc-sangiin-9f7742982203f3ed",
+    "billId": "bill-221-cas-8d0bef80280e32d1",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210532210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:28.018Z"
+  },
+  {
     "id": "doc-sangiin-a0271c37d69c5a7d",
     "billId": "bill-219-shugiin-b920060b17752cd9",
     "title": "提出法律案",
@@ -11784,6 +12285,36 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:49:15.541Z"
+  },
+  {
+    "id": "doc-sangiin-a239dccf4af0bda2",
+    "billId": "bill-221-shugiin-571a71dccedfd753",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210552210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:28.643Z"
+  },
+  {
+    "id": "doc-sangiin-a25058fe486289ce",
+    "billId": "bill-221-shugiin-cdc0fddbcbe9095b",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0902210182210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:37.257Z"
+  },
+  {
+    "id": "doc-sangiin-a2d4430a67088e12",
+    "billId": "bill-221-shugiin-cf91b8d6f87f4db2",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210292210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:20.532Z"
   },
   {
     "id": "doc-sangiin-a2fbcaf139a16fef",
@@ -11824,6 +12355,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:49:10.692Z"
+  },
+  {
+    "id": "doc-sangiin-a4bf65e5fc50af55",
+    "billId": "bill-221-cas-3d8bbc482b24dcb3",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210642210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:31.433Z"
   },
   {
     "id": "doc-sangiin-a55b5609166fefa0",
@@ -11964,6 +12505,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:49:10.928Z"
+  },
+  {
+    "id": "doc-sangiin-abd4f43abb6da613",
+    "billId": "bill-221-shugiin-3bb208b3beca88ca",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210202210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:17.737Z"
   },
   {
     "id": "doc-sangiin-ac65a8ec97c2b426",
@@ -12116,6 +12667,16 @@
     "createdAt": "2026-07-07T04:49:23.560Z"
   },
   {
+    "id": "doc-sangiin-b30172d9dd29d477",
+    "billId": "bill-221-shugiin-c2bab6c9c7d6f04d",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210352210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:22.399Z"
+  },
+  {
     "id": "doc-sangiin-b33dd59b19adc7ac",
     "billId": "bill-222-shugiin-3dc68adcad738b86",
     "title": "議案要旨",
@@ -12266,6 +12827,16 @@
     "createdAt": "2026-08-03T22:09:39.824Z"
   },
   {
+    "id": "doc-sangiin-b9488f417a906e8a",
+    "billId": "bill-221-shugiin-7dcb74ca384a6d94",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210622210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:30.815Z"
+  },
+  {
     "id": "doc-sangiin-b981b55da90c1f78",
     "billId": "bill-219-shugiin-aa8e6ecb1bb1c68a",
     "title": "提出法律案",
@@ -12304,6 +12875,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-10-22T23:54:47.674Z"
+  },
+  {
+    "id": "doc-sangiin-bb5230d5ce22f0f7",
+    "billId": "bill-221-shugiin-f2949c5cdc79a147",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210342210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:22.081Z"
   },
   {
     "id": "doc-sangiin-bb6bae9952565b8c",
@@ -12376,6 +12957,16 @@
     "createdAt": "2026-07-07T04:49:08.775Z"
   },
   {
+    "id": "doc-sangiin-bcd1fd94f74df194",
+    "billId": "bill-222-sangiin-5f3e8f18fb6b11b5",
+    "title": "議案要旨",
+    "type": "summary",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/58022280.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:52.720Z"
+  },
+  {
     "id": "doc-sangiin-bcfc88d62e6b8096",
     "billId": "bill-221-shugiin-3f3b2d2174275f42",
     "title": "提出法律案",
@@ -12406,6 +12997,16 @@
     "createdAt": "2026-10-06T01:41:35.507Z"
   },
   {
+    "id": "doc-sangiin-bded52622c0557c3",
+    "billId": "bill-221-shugiin-6ad386ba34fe1f02",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210022210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:12.443Z"
+  },
+  {
     "id": "doc-sangiin-be89c47a8072f506",
     "billId": "bill-221-shugiin-5823d70eadb6c8b5",
     "title": "議案要旨",
@@ -12424,6 +13025,36 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:49:03.979Z"
+  },
+  {
+    "id": "doc-sangiin-bf3fac14bf750ef4",
+    "billId": "bill-221-shugiin-cbfd5f01f7cc469a",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0902210222210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:38.491Z"
+  },
+  {
+    "id": "doc-sangiin-c08fad5d05f25f27",
+    "billId": "bill-221-shugiin-8ea2a0902c7f55ba",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210062210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:13.696Z"
+  },
+  {
+    "id": "doc-sangiin-c09d459bfe389c4d",
+    "billId": "bill-221-shugiin-9c4ce3dbebcdbc1d",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210422210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:24.594Z"
   },
   {
     "id": "doc-sangiin-c0a46a81f6d23055",
@@ -12496,6 +13127,26 @@
     "createdAt": "2026-07-07T04:48:33.572Z"
   },
   {
+    "id": "doc-sangiin-c2163d6d8db25800",
+    "billId": "bill-221-shugiin-f8a7a40301921654",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210482210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:26.456Z"
+  },
+  {
+    "id": "doc-sangiin-c2c02b0d747013b5",
+    "billId": "bill-221-shugiin-7d0cda2f0fd926d0",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210612210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:30.504Z"
+  },
+  {
     "id": "doc-sangiin-c2d51fbe35eee57c",
     "billId": "bill-219-cas-6307f77d6021d601",
     "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
@@ -12566,6 +13217,16 @@
     "createdAt": "2026-07-07T04:49:23.561Z"
   },
   {
+    "id": "doc-sangiin-c5461c9f7c97b3e6",
+    "billId": "bill-221-shugiin-277efad5ec7df88c",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0902210272210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:40.061Z"
+  },
+  {
     "id": "doc-sangiin-c54b3903cc4aeb48",
     "billId": "bill-219-shugiin-8acdcb3d7d3c9cbc",
     "title": "提出法律案",
@@ -12574,6 +13235,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:48:50.423Z"
+  },
+  {
+    "id": "doc-sangiin-c5761586411c89c8",
+    "billId": "bill-221-shugiin-8348dfab82d9870c",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210332210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:21.770Z"
   },
   {
     "id": "doc-sangiin-c5af54d21b132b71",
@@ -12696,6 +13367,16 @@
     "createdAt": "2026-11-12T02:08:20.765Z"
   },
   {
+    "id": "doc-sangiin-ca0d31deae1227e3",
+    "billId": "bill-221-shugiin-5151a3a6ba683d23",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210502210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:27.076Z"
+  },
+  {
     "id": "doc-sangiin-ca1011a3b7b0d2b2",
     "billId": "bill-221-shugiin-9c4ce3dbebcdbc1d",
     "title": "提出法律案",
@@ -12714,6 +13395,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:49:15.781Z"
+  },
+  {
+    "id": "doc-sangiin-cb72811f1b39e349",
+    "billId": "bill-221-shugiin-62d148d52d69e135",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210592210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:29.883Z"
   },
   {
     "id": "doc-sangiin-cbc24addaed15800",
@@ -12906,6 +13597,16 @@
     "createdAt": "2026-07-07T04:49:20.645Z"
   },
   {
+    "id": "doc-sangiin-d2d9dca73c67de7c",
+    "billId": "bill-221-shugiin-9698ac0653e46498",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210312210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:21.150Z"
+  },
+  {
     "id": "doc-sangiin-d3fda10dd40c0b72",
     "billId": "bill-221-shugiin-483f8f170fb53b09",
     "title": "議案要旨",
@@ -12914,6 +13615,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-24T22:04:55.522Z"
+  },
+  {
+    "id": "doc-sangiin-d46b60d9c5bc6ff2",
+    "billId": "bill-221-shugiin-6f78b160e942f61d",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210082210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:14.317Z"
   },
   {
     "id": "doc-sangiin-d5010b12af355408",
@@ -12944,6 +13655,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:49:32.253Z"
+  },
+  {
+    "id": "doc-sangiin-d63c9283e1007f30",
+    "billId": "bill-221-shugiin-5371ce93cd499661",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210382210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:23.350Z"
   },
   {
     "id": "doc-sangiin-d6a81c5c4a57415e",
@@ -13114,6 +13835,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:48:28.754Z"
+  },
+  {
+    "id": "doc-sangiin-dca8e427ccf738e1",
+    "billId": "bill-221-shugiin-5b923d6083005566",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210582210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:29.573Z"
   },
   {
     "id": "doc-sangiin-dd7f1554c20531a5",
@@ -13436,6 +14167,16 @@
     "createdAt": "2026-07-07T04:49:07.285Z"
   },
   {
+    "id": "doc-sangiin-ecca7a104af7abe0",
+    "billId": "bill-221-shugiin-69f00a49966571ff",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0902210052210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:32.977Z"
+  },
+  {
     "id": "doc-sangiin-ecd8ec6ba8cc8aff",
     "billId": "bill-219-shugiin-c606f4e09b051f87",
     "title": "提出法律案",
@@ -13446,6 +14187,16 @@
     "createdAt": "2026-07-07T04:49:02.541Z"
   },
   {
+    "id": "doc-sangiin-ef68fc165696cfbc",
+    "billId": "bill-221-shugiin-ac21fef8653bf992",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210442210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:25.212Z"
+  },
+  {
     "id": "doc-sangiin-efa831224903b6fa",
     "billId": "bill-221-shugiin-3bb208b3beca88ca",
     "title": "成立法律",
@@ -13454,6 +14205,26 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:49:13.086Z"
+  },
+  {
+    "id": "doc-sangiin-efb4db75f8a50ce4",
+    "billId": "bill-221-shugiin-9f91fba7e5a8cf01",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210102210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:14.940Z"
+  },
+  {
+    "id": "doc-sangiin-efd50e5b9b2d7871",
+    "billId": "bill-221-shugiin-10f985b02910d91e",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210152210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:16.179Z"
   },
   {
     "id": "doc-sangiin-f00de4be9f6e1471",
@@ -13524,6 +14295,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:49:05.630Z"
+  },
+  {
+    "id": "doc-sangiin-f236bdcb3c95a17a",
+    "billId": "bill-221-shugiin-94ca35289fa8a2ac",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210542210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:28.332Z"
   },
   {
     "id": "doc-sangiin-f24102578e472253",
@@ -13606,6 +14387,16 @@
     "createdAt": "2026-07-07T04:48:56.518Z"
   },
   {
+    "id": "doc-sangiin-f553a35865773ff2",
+    "billId": "bill-221-shugiin-41674abdb4f95582",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210562210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:28.955Z"
+  },
+  {
     "id": "doc-sangiin-f610a79e8ddfeac9",
     "billId": "bill-222-cas-78140543f49075cc",
     "title": "議案要旨",
@@ -13644,6 +14435,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-27T22:06:52.320Z"
+  },
+  {
+    "id": "doc-sangiin-f8f90b41a72072dc",
+    "billId": "bill-221-cas-dfc6ce6332f6bfec",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210142210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:15.869Z"
   },
   {
     "id": "doc-sangiin-f93d6d01c73fa9a0",
@@ -13706,6 +14507,16 @@
     "createdAt": "2026-07-07T04:48:49.717Z"
   },
   {
+    "id": "doc-sangiin-fcdeea4c9f40c8bf",
+    "billId": "bill-221-shugiin-1369ec0907eddf30",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210452210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:25.522Z"
+  },
+  {
     "id": "doc-sangiin-fcfbe0598497c48d",
     "billId": "bill-221-shugiin-01a48ba35812b8a9",
     "title": "議案要旨",
@@ -13714,6 +14525,16 @@
     "format": "pdf",
     "source": "参議院",
     "createdAt": "2026-07-07T04:49:10.692Z"
+  },
+  {
+    "id": "doc-sangiin-fe69e2d8c0bc3e5b",
+    "billId": "bill-221-shugiin-0c539a8a81090265",
+    "title": "関連資料（提案理由、各院委員長報告、附帯決議）",
+    "type": "reason",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/pdf/k0802210232210.pdf",
+    "format": "pdf",
+    "source": "参議院",
+    "createdAt": "2026-12-24T01:11:18.669Z"
   },
   {
     "id": "doc-sangiin-fe808ed4462af3bc",

@@ -720,6 +720,17 @@
     "updatedAt": "2026-12-23T01:04:48.971Z"
   },
   {
+    "id": "pc-141000254",
+    "title": "児童福祉法施行規則の一部を改正する内閣府令案に関する御意見の募集について",
+    "ministry": "こども家庭庁",
+    "status": "open",
+    "startAt": "2026-12-23",
+    "endAt": "2027-01-21",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=141000254&Mode=0",
+    "createdAt": "2026-12-24T01:12:39.993Z",
+    "updatedAt": "2026-12-24T01:12:39.993Z"
+  },
+  {
     "id": "pc-145210712",
     "title": "電波法施行規則の一部を改正する省令案等に係る意見募集 ー公共ブロードバンド移動通信システムの周波数拡張に係る制度整備ー",
     "ministry": "総務省",
@@ -5796,6 +5807,39 @@
     "updatedAt": "2026-12-23T01:04:48.971Z"
   },
   {
+    "id": "pc-495260316",
+    "title": "職業能力開発促進法施行規則の一部を改正する省令案に関する御意見の募集について",
+    "ministry": "厚生労働省",
+    "status": "open",
+    "startAt": "2026-12-24",
+    "endAt": "2027-01-24",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260316&Mode=0",
+    "createdAt": "2026-12-24T01:12:39.992Z",
+    "updatedAt": "2026-12-24T01:12:39.992Z"
+  },
+  {
+    "id": "pc-495260324",
+    "title": "障害者の雇用の促進等に関する法律施行規則の一部を改正する省令案及び障害者就労支援士検定実施要領（仮称）案に関する御意見の募集について",
+    "ministry": "厚生労働省",
+    "status": "open",
+    "startAt": "2026-12-24",
+    "endAt": "2027-01-25",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260324&Mode=0",
+    "createdAt": "2026-12-24T01:12:39.993Z",
+    "updatedAt": "2026-12-24T01:12:39.993Z"
+  },
+  {
+    "id": "pc-495260325",
+    "title": "障害者の雇用の促進等に関する法律施行規則の一部を改正する省令案に関する御意見の募集について",
+    "ministry": "厚生労働省",
+    "status": "open",
+    "startAt": "2026-12-24",
+    "endAt": "2027-01-25",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260325&Mode=0",
+    "createdAt": "2026-12-24T01:12:39.993Z",
+    "updatedAt": "2026-12-24T01:12:39.993Z"
+  },
+  {
     "id": "pc-550004376",
     "title": "農業信用保証保険法施行規則の一部を改正する命令案についての意見・情報の募集について",
     "ministry": "農林水産省",
@@ -6562,6 +6606,17 @@
     "billId": "bill-221-shugiin-b2e04dc4061d4a81",
     "createdAt": "2026-12-18T00:14:03.130Z",
     "updatedAt": "2026-12-18T00:14:03.130Z"
+  },
+  {
+    "id": "pc-550004455",
+    "title": "米穀の出荷販売事業者が遵守すべき事項を定める省令及び米穀等の取引等に係る情報の記録に関する省令の一部を改正する省令案についての意見・情報の募集について",
+    "ministry": "農林水産省",
+    "status": "open",
+    "startAt": "2026-12-23",
+    "endAt": "2027-01-22",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004455&Mode=0",
+    "createdAt": "2026-12-24T01:12:39.993Z",
+    "updatedAt": "2026-12-24T01:12:39.993Z"
   },
   {
     "id": "pc-595126108",
@@ -7574,6 +7629,17 @@
     "billId": "bill-221-shugiin-507b23f3c61af710",
     "createdAt": "2026-12-12T10:54:46.362Z",
     "updatedAt": "2026-12-12T10:54:46.362Z"
+  },
+  {
+    "id": "pc-620340109",
+    "title": "海洋再生可能エネルギー発電設備整備促進区域指定ガイドライン（改訂案）に対する意見募集について",
+    "ministry": "経済産業省",
+    "status": "open",
+    "startAt": "2026-12-23",
+    "endAt": "2027-01-29",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=620340109&Mode=0",
+    "createdAt": "2026-12-24T01:12:39.993Z",
+    "updatedAt": "2026-12-24T01:12:39.993Z"
   },
   {
     "id": "pc-630300000",
