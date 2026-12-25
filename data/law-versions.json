@@ -1512,6 +1512,18 @@
     "createdAt": "2026-07-07T00:35:39.815Z"
   },
   {
+    "id": "version-507M60000002001_20261225_507M60000002104",
+    "lawId": "law-507M60000002001",
+    "versionLabel": "令和七年内閣府令第百四号による改正",
+    "amendmentLawNumber": "令和七年内閣府令第百四号",
+    "amendmentLawTitle": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律施行規則",
+    "promulgatedAt": "2025-12-25",
+    "enforcedAt": "2026-12-25",
+    "current": true,
+    "sourceUrl": "https://laws.e-gov.go.jp/law/507M60000002001",
+    "createdAt": "2026-12-25T01:04:13.850Z"
+  },
+  {
     "id": "version-507M60000002021_20250401_000000000000000",
     "lawId": "law-507M60000002021",
     "versionLabel": "制定時",
@@ -1666,6 +1678,18 @@
     "current": true,
     "sourceUrl": "https://laws.e-gov.go.jp/law/507M60000002104",
     "createdAt": "2026-07-07T00:35:39.815Z"
+  },
+  {
+    "id": "version-507M60000002104_20261225_508M60000002097",
+    "lawId": "law-507M60000002104",
+    "versionLabel": "令和八年内閣府令第九十七号による改正",
+    "amendmentLawNumber": "令和八年内閣府令第九十七号",
+    "amendmentLawTitle": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律施行規則の一部を改正する内閣府令",
+    "promulgatedAt": "2026-11-27",
+    "enforcedAt": "2026-12-25",
+    "current": true,
+    "sourceUrl": "https://laws.e-gov.go.jp/law/507M60000002104",
+    "createdAt": "2026-12-25T01:04:13.850Z"
   },
   {
     "id": "version-507M60000008016_20260401_000000000000000",
