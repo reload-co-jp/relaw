@@ -418,14 +418,25 @@
   },
   {
     "id": "pc-095261030",
-    "title": "経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律施行令の一部を改正する政令案に関する御意見の募集について",
+    "title": "経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律施行令の一部を改正する政令案(法第50条及び第66条関係)に関する御意見の募集について",
     "ministry": "内閣府",
     "status": "open",
     "startAt": "2026-12-25",
     "endAt": "2027-01-23",
     "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=095261030&Mode=0",
     "createdAt": "2026-12-25T01:06:48.660Z",
-    "updatedAt": "2026-12-25T01:06:48.660Z"
+    "updatedAt": "2026-12-26T00:56:51.108Z"
+  },
+  {
+    "id": "pc-095261040",
+    "title": "経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律施行令の一部を改正する政令案（法第７条関係）に関する御意見の募集について",
+    "ministry": "内閣府",
+    "status": "open",
+    "startAt": "2026-12-25",
+    "endAt": "2027-01-24",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=095261040&Mode=0",
+    "createdAt": "2026-12-26T00:56:51.108Z",
+    "updatedAt": "2026-12-26T00:56:51.108Z"
   },
   {
     "id": "pc-110200065",
@@ -2470,6 +2481,40 @@
     "updatedAt": "2026-12-23T01:04:48.971Z"
   },
   {
+    "id": "pc-155261041",
+    "title": "「安定的な国際海上輸送を確保するための造船業の基盤整備に向けた方策について」（案）（交通政策審議会海事分科会答申（案））に対する意見募集について",
+    "ministry": "国土交通省",
+    "status": "open",
+    "startAt": "2026-12-25",
+    "endAt": "2027-01-07",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261041&Mode=0",
+    "createdAt": "2026-12-26T00:56:51.109Z",
+    "updatedAt": "2026-12-26T00:56:51.109Z"
+  },
+  {
+    "id": "pc-155261042",
+    "title": "「安定的な国際海上輸送の確保に向けた方策について」（案）（交通政策審議会海事分科会答申（案））に対する意見募集について",
+    "ministry": "国土交通省",
+    "status": "open",
+    "startAt": "2026-12-25",
+    "endAt": "2027-01-07",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261042&Mode=0",
+    "createdAt": "2026-12-26T00:56:51.109Z",
+    "updatedAt": "2026-12-26T00:56:51.109Z"
+  },
+  {
+    "id": "pc-155261043",
+    "title": "特定タンカーに係る特定賠償義務履行担保契約等に関する特別措置法の一部を改正する法律の施行に伴う関係政令の整備に関する政令案について",
+    "ministry": "国土交通省",
+    "status": "open",
+    "startAt": "2026-12-25",
+    "endAt": "2027-01-24",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261043&Mode=0",
+    "billId": "bill-222-sangiin-dc1da4a58422661c",
+    "createdAt": "2026-12-26T00:56:51.109Z",
+    "updatedAt": "2026-12-26T00:56:51.109Z"
+  },
+  {
     "id": "pc-155261105",
     "title": "「国土交通省関係経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律に基づく特定社会基盤事業者等に関する省令の一部を改正する省令案」に関する意見募集について",
     "ministry": "国土交通省",
@@ -2678,6 +2723,28 @@
     "updatedAt": "2026-11-17T03:25:58.044Z"
   },
   {
+    "id": "pc-155261244",
+    "title": "「国土交通大臣が設置し、及び管理する空港の使用料に関する告示」、「国土交通大臣が設置し、及び管理する空港の使用料に関する告示の特例に関する告示」、「航行援助施設利用料に関する告示」及び「航行援助施設利用料に関する告示の特例に関する告示」の一部改正（案）に関する意見募集について",
+    "ministry": "国土交通省",
+    "status": "open",
+    "startAt": "2026-12-26",
+    "endAt": "2027-01-24",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261244&Mode=0",
+    "createdAt": "2026-12-26T00:56:51.107Z",
+    "updatedAt": "2026-12-26T00:56:51.107Z"
+  },
+  {
+    "id": "pc-155261245",
+    "title": "「開発中の小型無操縦者航空機を用いて行う有償実証飛行における航空運送事業及び航空機使用事業の許可及び事業計画変更の認可審査要領（安全関係）I.2.1における「同等な方法」を示す通達」、「開発中の小型無操縦者航空機を用いて行う有償実証飛行（航空運送事業）に関する運航規程審査要領細則第１章３.における「同等な方法」を示す通達」及び「開発中の小型無操縦者航空機を用いて行う有償実証飛行（航空運送事業）に関する整備規程審査実施要領細則 I.2.における「同等な方法」を示す通達」に関する意見募集について",
+    "ministry": "国土交通省",
+    "status": "open",
+    "startAt": "2026-12-26",
+    "endAt": "2027-01-25",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261245&Mode=0",
+    "createdAt": "2026-12-26T00:56:51.107Z",
+    "updatedAt": "2026-12-26T00:56:51.107Z"
+  },
+  {
     "id": "pc-170000250",
     "title": "予備自衛官等の職務の円滑な遂行を図るための国家公務員及び地方公務員の兼業の特例に関する法律第三条第一項の規定による予備自衛官等の兼業に関する規則案に関する意見の募集について",
     "ministry": "防衛省",
@@ -2866,6 +2933,36 @@
     "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=185001519&Mode=0",
     "createdAt": "2026-12-15T15:18:22.852Z",
     "updatedAt": "2026-12-15T15:18:22.852Z"
+  },
+  {
+    "id": "pc-185001521",
+    "title": "「教育情報セキュリティポリシーに関するガイドライン」（改訂案）に関する意見募集の実施について",
+    "status": "open",
+    "startAt": "2026-12-25",
+    "endAt": "2027-01-07",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=185001521&Mode=0",
+    "createdAt": "2026-12-26T00:56:51.108Z",
+    "updatedAt": "2026-12-26T00:56:51.108Z"
+  },
+  {
+    "id": "pc-185001522",
+    "title": "学校保健安全法施行規則の一部を改正する省令案に関するパブリック・コメント（意見公募手続）の実施について",
+    "status": "open",
+    "startAt": "2026-12-25",
+    "endAt": "2027-01-24",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=185001522&Mode=0",
+    "createdAt": "2026-12-26T00:56:51.109Z",
+    "updatedAt": "2026-12-26T00:56:51.109Z"
+  },
+  {
+    "id": "pc-185001523",
+    "title": "「学校の『危機管理マニュアル』等の評価・見直しガイドライン」改訂案に関するパブリック・コメント（意見公募手続）の実施について",
+    "status": "open",
+    "startAt": "2026-12-25",
+    "endAt": "2027-01-24",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=185001523&Mode=0",
+    "createdAt": "2026-12-26T00:56:51.109Z",
+    "updatedAt": "2026-12-26T00:56:51.109Z"
   },
   {
     "id": "pc-195260024",
@@ -5667,10 +5764,10 @@
     "title": "厚生労働大臣が定める現物給与の価額の一部を改正する件（案）に関する御意見の募集について",
     "status": "open",
     "startAt": "2026-12-24",
-    "endAt": "2027-01-23",
+    "endAt": "2027-01-24",
     "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260290&Mode=0",
     "createdAt": "2026-12-25T01:06:48.660Z",
-    "updatedAt": "2026-12-25T01:06:48.660Z"
+    "updatedAt": "2026-12-26T00:56:51.109Z"
   },
   {
     "id": "pc-495260291",
@@ -5894,6 +5991,17 @@
     "updatedAt": "2026-12-24T01:12:39.992Z"
   },
   {
+    "id": "pc-495260317",
+    "title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行令第八十条第二項第五号の規定に基づき厚生労働大臣が指定する医薬品の種類等の一部を改正する件（案）及び胃腸薬製造販売承認基準の一部を改正する件（案）について",
+    "ministry": "厚生労働省",
+    "status": "open",
+    "startAt": "2026-12-26",
+    "endAt": "2027-01-25",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260317&Mode=0",
+    "createdAt": "2026-12-26T00:56:51.107Z",
+    "updatedAt": "2026-12-26T00:56:51.107Z"
+  },
+  {
     "id": "pc-495260324",
     "title": "障害者の雇用の促進等に関する法律施行規則の一部を改正する省令案及び障害者就労支援士検定実施要領（仮称）案に関する御意見の募集について",
     "ministry": "厚生労働省",
@@ -5916,6 +6024,28 @@
     "updatedAt": "2026-12-24T01:12:39.993Z"
   },
   {
+    "id": "pc-495260326",
+    "title": "国民健康保険法施行令の一部を改正する政令案に関する御意見の募集について",
+    "ministry": "厚生労働省",
+    "status": "open",
+    "startAt": "2026-12-25",
+    "endAt": "2027-01-12",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260326&Mode=0",
+    "createdAt": "2026-12-26T00:56:51.109Z",
+    "updatedAt": "2026-12-26T00:56:51.109Z"
+  },
+  {
+    "id": "pc-495260328",
+    "title": "介護保険法施行規則及び東日本大震災に対処するための特別の財政援助及び助成に関する法律の厚生労働省関係規定の施行等に関する省令の一部を改正する省令案及び厚生労働大臣が定める地域案に関する御意見の募集について",
+    "ministry": "厚生労働省",
+    "status": "open",
+    "startAt": "2026-12-25",
+    "endAt": "2027-01-05",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260328&Mode=0",
+    "createdAt": "2026-12-26T00:56:51.109Z",
+    "updatedAt": "2026-12-26T00:56:51.109Z"
+  },
+  {
     "id": "pc-495260329",
     "title": "救済給付の現価に相当する額の算定方法の一部を改正する件（案）に関する御意見の募集について",
     "ministry": "厚生労働省",
@@ -5925,6 +6055,39 @@
     "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260329&Mode=0",
     "createdAt": "2026-12-25T01:06:48.660Z",
     "updatedAt": "2026-12-25T01:06:48.660Z"
+  },
+  {
+    "id": "pc-495260333",
+    "title": "健康保険法施行令の一部を改正する政令案に関する御意見の募集について",
+    "ministry": "厚生労働省",
+    "status": "open",
+    "startAt": "2026-12-26",
+    "endAt": "2027-01-25",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260333&Mode=0",
+    "createdAt": "2026-12-26T00:56:51.107Z",
+    "updatedAt": "2026-12-26T00:56:51.107Z"
+  },
+  {
+    "id": "pc-495260335",
+    "title": "「臓器の移植に関する法律」の運用に関する指針の一部改正及び「脳死下での臓器提供事例に係る検証会議」における検証方法の見直しについて",
+    "ministry": "厚生労働省",
+    "status": "open",
+    "startAt": "2026-12-25",
+    "endAt": "2027-01-24",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260335&Mode=0",
+    "createdAt": "2026-12-26T00:56:51.108Z",
+    "updatedAt": "2026-12-26T00:56:51.108Z"
+  },
+  {
+    "id": "pc-495260336",
+    "title": "医療法施行規則の一部を改正する省令案に関する御意見の募集について",
+    "ministry": "厚生労働省",
+    "status": "open",
+    "startAt": "2026-12-25",
+    "endAt": "2027-01-24",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260336&Mode=0",
+    "createdAt": "2026-12-26T00:56:51.108Z",
+    "updatedAt": "2026-12-26T00:56:51.108Z"
   },
   {
     "id": "pc-550004376",
@@ -7464,6 +7627,28 @@
     "updatedAt": "2026-12-15T15:18:22.853Z"
   },
   {
+    "id": "pc-595320135",
+    "title": "電気用品安全法施行令の一部を改正する政令案に対する意見公募",
+    "ministry": "経済産業省",
+    "status": "open",
+    "startAt": "2026-12-25",
+    "endAt": "2027-01-23",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320135&Mode=0",
+    "createdAt": "2026-12-26T00:56:51.108Z",
+    "updatedAt": "2026-12-26T00:56:51.108Z"
+  },
+  {
+    "id": "pc-595320136",
+    "title": "電気用品安全法施行規則の一部を改正する省令 （案）等に対する意見公募",
+    "ministry": "経済産業省",
+    "status": "open",
+    "startAt": "2026-12-25",
+    "endAt": "2027-01-23",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320136&Mode=0",
+    "createdAt": "2026-12-26T00:56:51.109Z",
+    "updatedAt": "2026-12-26T00:56:51.109Z"
+  },
+  {
     "id": "pc-595320137",
     "title": "NEDOの機能強化に向けた制度的対応（案）に対する意見公募",
     "ministry": "経済産業省",
@@ -7484,6 +7669,17 @@
     "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320139&Mode=0",
     "createdAt": "2026-12-21T00:14:16.336Z",
     "updatedAt": "2026-12-21T00:14:16.336Z"
+  },
+  {
+    "id": "pc-595320149",
+    "title": "電気用品の技術上の基準を定める省令の解釈について及び電気用品の範囲等の解釈についての一部を改正する通達（案）等に対する意見公募",
+    "ministry": "経済産業省",
+    "status": "open",
+    "startAt": "2026-12-25",
+    "endAt": "2027-01-23",
+    "sourceUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320149&Mode=0",
+    "createdAt": "2026-12-26T00:56:51.109Z",
+    "updatedAt": "2026-12-26T00:56:51.109Z"
   },
   {
     "id": "pc-620226018",
