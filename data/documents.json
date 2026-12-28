@@ -498,7 +498,7 @@
     "format": "pdf",
     "source": "内閣官房",
     "createdAt": "2026-10-23T23:44:48.311Z",
-    "updatedAt": "2026-12-27T00:22:53.975Z"
+    "updatedAt": "2026-12-28T00:34:36.082Z"
   },
   {
     "id": "doc-cas-ad09f9c9329e1fe3",
@@ -858,7 +858,7 @@
     "source": "官報",
     "publishedAt": "2026-12-25",
     "createdAt": "2026-12-25T01:04:20.986Z",
-    "updatedAt": "2026-12-27T00:22:43.119Z"
+    "updatedAt": "2026-12-28T00:34:26.556Z"
   },
   {
     "id": "doc-kanpo-0bb3d0cde236bf36",
@@ -990,7 +990,7 @@
     "source": "官報",
     "publishedAt": "2026-12-25",
     "createdAt": "2026-12-25T01:04:20.985Z",
-    "updatedAt": "2026-12-27T00:22:43.119Z"
+    "updatedAt": "2026-12-28T00:34:26.556Z"
   },
   {
     "id": "doc-kanpo-13c1ccbab6418d28",
@@ -1022,6 +1022,16 @@
     "source": "官報",
     "publishedAt": "2026-11-02",
     "createdAt": "2026-11-02T00:14:44.787Z"
+  },
+  {
+    "id": "doc-kanpo-149e090901c093cd",
+    "title": "国土交通大臣の所管に属する公益信託の引受けの許可及び監督に関する規則を廃止する省令（国土交通九八）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261228/20261228h01858/20261228h018580004f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-28",
+    "createdAt": "2026-12-28T00:34:26.085Z"
   },
   {
     "id": "doc-kanpo-15329c2aa9ef979e",
@@ -1791,7 +1801,7 @@
     "source": "官報",
     "publishedAt": "2026-12-18",
     "createdAt": "2026-12-18T00:11:54.155Z",
-    "updatedAt": "2026-12-27T00:22:45.477Z"
+    "updatedAt": "2026-12-28T00:34:28.888Z"
   },
   {
     "id": "doc-kanpo-47f6479ab9dea4f5",
@@ -1834,6 +1844,16 @@
     "createdAt": "2026-07-17T21:52:34.771Z"
   },
   {
+    "id": "doc-kanpo-48a17375cf6a65c0",
+    "title": "社会福祉法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備等に関する省令（同一七五）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261228/20261228g00282/20261228g002820007f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-28",
+    "createdAt": "2026-12-28T00:34:26.085Z"
+  },
+  {
     "id": "doc-kanpo-48f80f5072a8f1e8",
     "title": "外国為替及び外国貿易法の一部を改正する法律の施行期日を定める政令（二九五）",
     "type": "kanpo",
@@ -1874,7 +1894,7 @@
     "source": "官報",
     "publishedAt": "2026-12-25",
     "createdAt": "2026-12-25T01:04:20.986Z",
-    "updatedAt": "2026-12-27T00:22:43.119Z"
+    "updatedAt": "2026-12-28T00:34:26.556Z"
   },
   {
     "id": "doc-kanpo-4981404a1d773949",
@@ -2038,7 +2058,7 @@
     "source": "官報",
     "publishedAt": "2026-12-22",
     "createdAt": "2026-12-22T02:32:38.764Z",
-    "updatedAt": "2026-12-27T00:22:44.535Z"
+    "updatedAt": "2026-12-28T00:34:27.954Z"
   },
   {
     "id": "doc-kanpo-5220dcacced3364f",
@@ -2079,7 +2099,18 @@
     "source": "官報",
     "publishedAt": "2026-12-22",
     "createdAt": "2026-12-22T02:32:38.765Z",
-    "updatedAt": "2026-12-27T00:22:44.535Z"
+    "updatedAt": "2026-12-28T00:34:27.954Z"
+  },
+  {
+    "id": "doc-kanpo-5566bd695eacb869",
+    "title": "中小企業における経営の承継の円滑化に関する法律施行規則の一部を改正する省令（同一〇二）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261228/20261228h01858/20261228h018580003f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-28",
+    "createdAt": "2026-12-28T00:34:26.085Z",
+    "updatedAt": "2026-12-28T00:34:26.085Z"
   },
   {
     "id": "doc-kanpo-55995de75e97e751",
@@ -2130,7 +2161,7 @@
     "source": "官報",
     "publishedAt": "2026-12-18",
     "createdAt": "2026-12-18T00:11:54.153Z",
-    "updatedAt": "2026-12-27T00:22:45.476Z"
+    "updatedAt": "2026-12-28T00:34:28.888Z"
   },
   {
     "id": "doc-kanpo-56fe6fae2b5e9c5d",
@@ -2171,7 +2202,7 @@
     "source": "官報",
     "publishedAt": "2026-12-18",
     "createdAt": "2026-12-18T00:11:54.154Z",
-    "updatedAt": "2026-12-27T00:22:45.477Z"
+    "updatedAt": "2026-12-28T00:34:28.888Z"
   },
   {
     "id": "doc-kanpo-588f4cbf71f92510",
@@ -2527,7 +2558,7 @@
     "source": "官報",
     "publishedAt": "2026-12-25",
     "createdAt": "2026-12-25T01:04:20.986Z",
-    "updatedAt": "2026-12-27T00:22:43.119Z"
+    "updatedAt": "2026-12-28T00:34:26.556Z"
   },
   {
     "id": "doc-kanpo-68d5f97e0dfba667",
@@ -2589,6 +2620,17 @@
     "source": "官報",
     "publishedAt": "2026-07-24",
     "createdAt": "2026-07-24T22:03:16.531Z"
+  },
+  {
+    "id": "doc-kanpo-6cd3ecb554846143",
+    "title": "スポーツにおける使用を禁止すべき物質及び国際規約に違反する行為を定める省令の一部を改正する省令（文部科学三五）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261228/20261228h01858/20261228h018580002f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-28",
+    "createdAt": "2026-12-28T00:34:26.084Z",
+    "updatedAt": "2026-12-28T00:34:26.085Z"
   },
   {
     "id": "doc-kanpo-6d1380f7eaec0500",
@@ -2850,6 +2892,26 @@
     "createdAt": "2026-10-09T00:58:29.463Z"
   },
   {
+    "id": "doc-kanpo-7cd27ee5c229bfb0",
+    "title": "予防接種法施行規則及び予防接種実施規則の一部を改正する省令（厚生労働一七四）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261228/20261228g00282/20261228g002820006f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-28",
+    "createdAt": "2026-12-28T00:34:26.085Z"
+  },
+  {
+    "id": "doc-kanpo-7d21f520867f79e1",
+    "title": "出入国管理及び難民認定法施行規則の一部を改正する省令（法務五六）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261228/20261228g00282/20261228g002820002f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-28",
+    "createdAt": "2026-12-28T00:34:26.085Z"
+  },
+  {
     "id": "doc-kanpo-7d7e83761acb2172",
     "title": "農業協同組合法施行規則及び水産業協同組合法施行規則の一部を改正する省令（農林水産四八）",
     "type": "kanpo",
@@ -2952,7 +3014,7 @@
     "source": "官報",
     "publishedAt": "2026-12-25",
     "createdAt": "2026-12-25T01:04:20.986Z",
-    "updatedAt": "2026-12-27T00:22:43.119Z"
+    "updatedAt": "2026-12-28T00:34:26.556Z"
   },
   {
     "id": "doc-kanpo-88bafa86e78dcb18",
@@ -3554,7 +3616,7 @@
     "source": "官報",
     "publishedAt": "2026-12-25",
     "createdAt": "2026-12-25T01:04:20.985Z",
-    "updatedAt": "2026-12-27T00:22:43.119Z"
+    "updatedAt": "2026-12-28T00:34:26.556Z"
   },
   {
     "id": "doc-kanpo-ab9ad6ead10c3e2f",
@@ -3648,7 +3710,7 @@
     "source": "官報",
     "publishedAt": "2026-12-24",
     "createdAt": "2026-12-24T01:10:35.609Z",
-    "updatedAt": "2026-12-27T00:22:43.591Z"
+    "updatedAt": "2026-12-28T00:34:27.021Z"
   },
   {
     "id": "doc-kanpo-b1d86379b77c81d6",
@@ -3833,7 +3895,7 @@
     "source": "官報",
     "publishedAt": "2026-12-23",
     "createdAt": "2026-12-23T01:02:24.488Z",
-    "updatedAt": "2026-12-27T00:22:44.063Z"
+    "updatedAt": "2026-12-28T00:34:27.488Z"
   },
   {
     "id": "doc-kanpo-b6f86f69b4862066",
@@ -3864,7 +3926,7 @@
     "source": "官報",
     "publishedAt": "2026-12-23",
     "createdAt": "2026-12-23T01:02:24.488Z",
-    "updatedAt": "2026-12-27T00:22:44.063Z"
+    "updatedAt": "2026-12-28T00:34:27.488Z"
   },
   {
     "id": "doc-kanpo-b9655d7c014c47bf",
@@ -4148,7 +4210,7 @@
     "source": "官報",
     "publishedAt": "2026-12-18",
     "createdAt": "2026-12-18T00:11:54.155Z",
-    "updatedAt": "2026-12-27T00:22:45.477Z"
+    "updatedAt": "2026-12-28T00:34:28.888Z"
   },
   {
     "id": "doc-kanpo-c58208403c6ee8b7",
@@ -4367,6 +4429,16 @@
     "createdAt": "2026-10-01T00:21:24.637Z"
   },
   {
+    "id": "doc-kanpo-d048f0bfacbd769b",
+    "title": "医療法施行規則の一部を改正する省令（同一七六）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261228/20261228g00282/20261228g002820016f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-28",
+    "createdAt": "2026-12-28T00:34:26.085Z"
+  },
+  {
     "id": "doc-kanpo-d0af0bff1ac171fa",
     "title": "特定優良賃貸住宅の供給の促進に関する法律施行規則等の一部を改正する省令（同九七）",
     "type": "kanpo",
@@ -4395,7 +4467,7 @@
     "source": "官報",
     "publishedAt": "2026-12-18",
     "createdAt": "2026-12-18T00:11:54.154Z",
-    "updatedAt": "2026-12-27T00:22:45.477Z"
+    "updatedAt": "2026-12-28T00:34:28.888Z"
   },
   {
     "id": "doc-kanpo-d25ab177fa7c4856",
@@ -4592,7 +4664,7 @@
     "source": "官報",
     "publishedAt": "2026-12-23",
     "createdAt": "2026-12-23T01:02:24.488Z",
-    "updatedAt": "2026-12-27T00:22:44.063Z"
+    "updatedAt": "2026-12-28T00:34:27.488Z"
   },
   {
     "id": "doc-kanpo-d9dc60b5f2f87524",
@@ -5003,7 +5075,7 @@
     "source": "官報",
     "publishedAt": "2026-12-25",
     "createdAt": "2026-12-25T01:04:20.985Z",
-    "updatedAt": "2026-12-27T00:22:43.119Z"
+    "updatedAt": "2026-12-28T00:34:26.556Z"
   },
   {
     "id": "doc-kanpo-ec6ccfd7cb3f304c",
@@ -5120,6 +5192,16 @@
     "createdAt": "2026-09-30T00:03:53.554Z"
   },
   {
+    "id": "doc-kanpo-f06b1d9d2bdda739",
+    "title": "特定外来生物による生態系等に係る被害の防止に関する法律施行規則の一部を改正する省令（農林水産・環境九）",
+    "type": "kanpo",
+    "url": "https://www.kanpo.go.jp/20261228/20261228g00282/20261228g002820018f.html",
+    "format": "html",
+    "source": "官報",
+    "publishedAt": "2026-12-28",
+    "createdAt": "2026-12-28T00:34:26.085Z"
+  },
+  {
     "id": "doc-kanpo-f14be405f8da51e2",
     "title": "警察官職務執行法の一部を改正する法律（九一）",
     "type": "kanpo",
@@ -5180,7 +5262,7 @@
     "source": "官報",
     "publishedAt": "2026-12-18",
     "createdAt": "2026-12-18T00:11:54.154Z",
-    "updatedAt": "2026-12-27T00:22:45.477Z"
+    "updatedAt": "2026-12-28T00:34:28.888Z"
   },
   {
     "id": "doc-kanpo-f4830a04d27a6d2c",
@@ -5428,7 +5510,7 @@
     "source": "官報",
     "publishedAt": "2026-12-23",
     "createdAt": "2026-12-23T01:02:24.488Z",
-    "updatedAt": "2026-12-27T00:22:44.063Z"
+    "updatedAt": "2026-12-28T00:34:27.488Z"
   },
   {
     "id": "doc-kanpo-ff7014ccdea10dd2",
